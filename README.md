@@ -15,8 +15,9 @@ método em linguagem não técnica.
 > administrativo não é causalidade.
 
 **Em números (grafo geral):** 174,8 milhões de pacientes passaram pela auditoria de
-identidade, e 67,5 milhões deles têm ao menos um CID de doença. O grafo tem 1 435 doenças,
-102 242 ligações, 25 170 ligações com direção temporal e 13 comunidades.
+identidade, e 67,4 milhões deles têm ao menos um CID de doença. O grafo tem 1 435 doenças,
+102 244 ligações, 25 164 ligações com direção temporal e de 11 a 13 comunidades, conforme a
+semente do algoritmo (ver Comunidades).
 
 ## Metodologia
 
@@ -29,6 +30,10 @@ identidade, e 67,5 milhões deles têm ao menos um CID de doença. O grafo tem 1
 - **Diagnósticos:** vêm do BPA-I e das **APAC** (medicamentos de alto custo, quimioterapia,
   radioterapia e demais procedimentos), ligados ao paciente pelo mesmo identificador.
 - **O que não entra:** o BPA consolidado (PA), que não identifica o paciente.
+- **Meses republicados:** de maio/2023 a fevereiro/2024, o DATASUS mantém para MG, RJ e SP
+  o arquivo mensal antigo e a republicação dividida em partes. Só a republicação é usada; a
+  versão de outubro/2026 deste site contava esses meses duas vezes (6% dos registros), o que
+  quase não mudou as ligações (15 entraram e 13 saíram, de 102 mil).
 
 ### Critérios de entrada do paciente
 1. **Identificador consistente:** passa por uma auditoria de qualidade. Saem os
@@ -93,6 +98,10 @@ documentada (C40 × G46) cobre um padrão espalhado por vários serviços de fis
 ### Comunidades e pontes
 - **Comunidades:** algoritmo de Leiden com modularidade de Newman (resolução γ = 1),
   ponderado por φ. Os rótulos mostrados são as 3 doenças centrais de cada grupo.
+- **Estabilidade:** a partição varia com a semente do algoritmo. No grafo geral, duas
+  sementes concordam em média ARI 0,77 em γ = 1, e o número de comunidades fica entre 11 e
+  13. Leia as comunidades grandes como estáveis e as pequenas como indicativas; o número
+  exato de comunidades não é um resultado.
 - **Pontes:** betweenness com distância 1/φ, e participação de Guimerà–Amaral (o quanto as
   ligações de uma doença se dividem entre comunidades).
 - **Gatilho ↔ desfecho:** de −1 (só inicia trajetórias) a +1 (só encerra).

@@ -7,127 +7,127 @@
    "arquivo": "geral.json",
    "grupo": "Geral",
    "nome": "Todos os pacientes",
-   "n_pacientes": 67456248,
-   "arestas": 102242
+   "n_pacientes": 67449094,
+   "arestas": 102244
   },
   {
    "id": "sexo_F",
    "arquivo": "sexo_F.json",
    "grupo": "Sexo",
    "nome": "Mulheres",
-   "n_pacientes": 37700062,
-   "arestas": 80531
+   "n_pacientes": 37694887,
+   "arestas": 80525
   },
   {
    "id": "sexo_M",
    "arquivo": "sexo_M.json",
    "grupo": "Sexo",
    "nome": "Homens",
-   "n_pacientes": 29646402,
-   "arestas": 65209
+   "n_pacientes": 29640775,
+   "arestas": 65195
   },
   {
    "id": "idade_0-17",
    "arquivo": "idade_0-17.json",
    "grupo": "Faixa etária",
    "nome": "0 a 17 anos",
-   "n_pacientes": 11321584,
-   "arestas": 26522
+   "n_pacientes": 11320264,
+   "arestas": 26526
   },
   {
    "id": "idade_18-39",
    "arquivo": "idade_18-39.json",
    "grupo": "Faixa etária",
    "nome": "18 a 39 anos",
-   "n_pacientes": 20353176,
-   "arestas": 36243
+   "n_pacientes": 20350039,
+   "arestas": 36242
   },
   {
    "id": "idade_40-59",
    "arquivo": "idade_40-59.json",
    "grupo": "Faixa etária",
    "nome": "40 a 59 anos",
-   "n_pacientes": 21263563,
-   "arestas": 51491
+   "n_pacientes": 21261823,
+   "arestas": 51498
   },
   {
    "id": "idade_60-79",
    "arquivo": "idade_60-79.json",
    "grupo": "Faixa etária",
    "nome": "60 a 79 anos",
-   "n_pacientes": 15328812,
-   "arestas": 53673
+   "n_pacientes": 15327844,
+   "arestas": 53670
   },
   {
    "id": "idade_80mais",
    "arquivo": "idade_80mais.json",
    "grupo": "Faixa etária",
    "nome": "80 ou mais anos",
-   "n_pacientes": 2588982,
-   "arestas": 12832
+   "n_pacientes": 2588793,
+   "arestas": 12835
   },
   {
    "id": "regiao_Centro-Oeste",
    "arquivo": "regiao_Centro-Oeste.json",
    "grupo": "Região",
    "nome": "Centro-Oeste",
-   "n_pacientes": 5435662,
-   "arestas": 26167
+   "n_pacientes": 5438020,
+   "arestas": 26176
   },
   {
    "id": "regiao_Nordeste",
    "arquivo": "regiao_Nordeste.json",
    "grupo": "Região",
    "nome": "Nordeste",
-   "n_pacientes": 13839751,
-   "arestas": 33811
+   "n_pacientes": 13847581,
+   "arestas": 33817
   },
   {
    "id": "regiao_Norte",
    "arquivo": "regiao_Norte.json",
    "grupo": "Região",
    "nome": "Norte",
-   "n_pacientes": 3958810,
-   "arestas": 18030
+   "n_pacientes": 3959992,
+   "arestas": 18034
   },
   {
    "id": "regiao_Sudeste",
    "arquivo": "regiao_Sudeste.json",
    "grupo": "Região",
    "nome": "Sudeste",
-   "n_pacientes": 32721231,
-   "arestas": 79552
+   "n_pacientes": 32699562,
+   "arestas": 79544
   },
   {
    "id": "regiao_Sul",
    "arquivo": "regiao_Sul.json",
    "grupo": "Região",
    "nome": "Sul",
-   "n_pacientes": 11500794,
-   "arestas": 42177
+   "n_pacientes": 11503939,
+   "arestas": 42178
   },
   {
    "id": "raca_Amarela",
    "arquivo": "raca_Amarela.json",
    "grupo": "Raça/cor",
    "nome": "Amarela (registro inflado no SIA)",
-   "n_pacientes": 4722727,
-   "arestas": 24758
+   "n_pacientes": 4745755,
+   "arestas": 24889
   },
   {
    "id": "raca_Branca",
    "arquivo": "raca_Branca.json",
    "grupo": "Raça/cor",
    "nome": "Branca",
-   "n_pacientes": 28787995,
-   "arestas": 79023
+   "n_pacientes": 28799603,
+   "arestas": 79161
   },
   {
    "id": "raca_Indígena",
    "arquivo": "raca_Indígena.json",
    "grupo": "Raça/cor",
    "nome": "Indígena",
-   "n_pacientes": 63269,
+   "n_pacientes": 63245,
    "arestas": 448
   },
   {
@@ -135,16 +135,16 @@
    "arquivo": "raca_Parda.json",
    "grupo": "Raça/cor",
    "nome": "Parda",
-   "n_pacientes": 23022657,
-   "arestas": 58938
+   "n_pacientes": 22879139,
+   "arestas": 58724
   },
   {
    "id": "raca_Preta",
    "arquivo": "raca_Preta.json",
    "grupo": "Raça/cor",
    "nome": "Preta",
-   "n_pacientes": 3626549,
-   "arestas": 23827
+   "n_pacientes": 3612827,
+   "arestas": 23831
   }
  ]
 }
