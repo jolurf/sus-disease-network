@@ -1,0 +1,1386 @@
+icd10,name,name_pt,chapter,community,patients,prevalence_per_1000,degree,betweenness,participation,outcome_index
+A02,Other salmonella infections,Outras infecções por Salmonella,I,4,8973,0.31157,117,0.00060081,0.76468,-0.74539
+A03,Shigellosis,Shiguelose,I,4,2301,0.079897,47,1.0449e-06,0.59611,-0.86479
+A04,Other bacterial intestinal infections,Outras infecções intestinais bacterianas,I,1,25341,0.87991,211,0.0018996,0.66075,-0.14515
+A05,"Other bacterial foodborne intoxications, not elsewhere classified","Outras intoxicações alimentares bacterianas, não classificadas em outra parte",I,1,8493,0.2949,115,0,0.23999,0.30908
+A06,Amoebiasis,Amebíase,I,1,2022,0.070209,32,0,0.48977,-0.90714
+A07,Other protozoal intestinal diseases,Outras doenças intestinais por protozoários,I,1,2730,0.094793,31,0,0.65925,-1
+A08,Viral and other specified intestinal infections,"Infecções intestinais virais, outras e as não especificadas",I,1,59439,2.0639,208,0.013375,0.19934,0.63546
+A09,Other gastroenteritis and colitis of infectious and unspecified origin,Diarréia e gastroenterite de origem infecciosa presumível,I,1,667761,23.186,394,0.046288,0.21557,-0.25866
+A15,"Respiratory tuberculosis, bacteriologically and histologically confirmed","Tuberculose respiratória, com confirmação bacteriológica e histológica",I,4,21653,0.75185,107,0.003258,0.56025,-0.55992
+A16,"Respiratory tuberculosis, not confirmed bacteriologically or histologically","Tuberculose das vias respiratórias, sem confirmação bacteriológica ou histológica",I,4,7392,0.25667,57,0.00034481,0.60557,0.88015
+A17,Tuberculosis of nervous system,Tuberculose do sistema nervoso,I,3,1229,0.042674,35,3.2392e-05,0.14701,1
+A18,Tuberculosis of other organs,Tuberculose de outros órgãos,I,4,2025,0.070313,40,2.5077e-05,0.58294,-0.84459
+A19,Miliary tuberculosis,Tuberculose miliar,I,4,533,0.018507,10,0,0.37219,1
+A20,Plague,Peste,I,4,314,0.010903,2,0,0.16127,
+A22,Anthrax,Carbúnculo,I,6,497,0.017257,9,0,0.8067,
+A25,Rat-bite fevers,Febres transmitidas por mordedura de rato,I,2,318,0.011042,1,0,0,1
+A26,Erysipeloid,Erisipelóide,I,1,745,0.025868,22,0,0.44764,
+A27,Leptospirosis,Leptospirose,I,1,698,0.024236,16,0,0.20655,
+A28,"Other zoonotic bacterial diseases, not elsewhere classified",Outras doenças bacterianas zoonóticas não classificadas em outra parte,I,1,1203,0.041771,19,0,0.12394,
+A30,Leprosy [Hansen disease],Hanseníase [doença de Hansen] [lepra],I,3,115230,4.0011,319,0.0088502,0.49728,-0.60509
+A31,Infection due to other mycobacteria,Infecções devidas a outras micobactérias,I,4,6513,0.22615,59,0.0014284,0.58089,0.97422
+A37,Whooping cough,Coqueluche,I,1,598,0.020764,30,0,0.023202,-1
+A38,Scarlet fever,Escarlatina,I,1,4429,0.15379,71,0,0.040669,1
+A39,Meningococcal infection,Infecção meningogócica,I,1,304,0.010556,2,0,0,
+A40,Streptococcal sepsis,Septicemia estreptocócica,I,4,1949,0.067675,30,0,0.7435,-0.62154
+A41,Other sepsis,Outras septicemias,I,5,22859,0.79373,262,0.00026331,0.60673,0.48569
+A42,Actinomycosis,Actinomicose,I,3,1518,0.052709,27,0,0.23268,-0.028011
+A44,Bartonellosis,Bartonelose,I,1,568,0.019722,7,0.0001118,0.11152,-1
+A46,Erysipelas,Erisipela,I,1,23756,0.82487,243,0.0019748,0.67121,-0.090246
+A48,"Other bacterial diseases, not elsewhere classified",Outras doenças bacterianas não classificadas em outra parte,I,6,8843,0.30705,65,0.00017136,0.68825,0.86686
+A49,Bacterial infection of unspecified site,Infecção bacteriana de localização não especificada,I,4,45422,1.5772,307,0.0013678,0.76015,0.96781
+A50,Congenital syphilis,Sífilis congênita,I,7,5307,0.18427,29,0.0001118,0.76152,-0.92004
+A51,Early syphilis,Sífilis precoce,I,1,5387,0.18705,62,0.0010188,0.45748,0.10527
+A52,Late syphilis,Sífilis tardia,I,1,1494,0.051876,25,0,0.54634,1
+A53,Other and unspecified syphilis,Outras formas e as não especificadas da sífilis,I,7,32893,1.1421,38,0.0048493,0.40854,0.97667
+A54,Gonococcal infection,Infecção gonocócica,I,1,9260,0.32153,157,0.0038327,0.36884,-0.6119
+A55,Chlamydial lymphogranuloma (venereum),Linfogranuloma (venéreo) por clamídia,I,1,240,0.0083334,5,0,0.24725,
+A56,Other sexually transmitted chlamydial diseases,Outras infecções causadas por clamídias transmitidas por via sexual,I,1,1254,0.043542,23,0,0.31459,1
+A57,Chancroid,Cancro mole,I,1,879,0.030521,24,0,0.072457,
+A58,Granuloma inguinale,Granuloma inguinal,I,1,230,0.0079862,3,0,0.42539,
+A59,Trichomoniasis,Tricomoníase,I,1,927,0.032188,31,0,0.38571,1
+A60,Anogenital herpesviral [herpes simplex] infection,Infecções anogenitais pelo vírus do herpes [herpes simples],I,1,2838,0.098543,74,0.00038243,0.27995,1
+A63,"Other predominantly sexually transmitted diseases, not elsewhere classified","Outras doenças de transmissão predominantemente sexual, não classificadas em outra parte",I,7,9369,0.32532,78,0.0018474,0.70646,0.88059
+A64,Unspecified sexually transmitted disease,"Doenças sexualmente transmitidas, não especificadas",I,1,6927,0.24052,58,0,0.18338,1
+A65,Nonvenereal syphilis,Sífilis não-venérea,I,1,267,0.009271,6,0,0.22599,
+A66,Yaws,Bouba,I,4,610,0.021181,9,0,0.49739,
+A67,Pinta [carate],Pinta [carate],I,4,687,0.023854,3,0,0,
+A68,Relapsing fevers,Febres recorrentes [Borrelioses],I,1,9525,0.33073,77,0,0.064891,-0.31997
+A69,Other spirochaetal infections,Outras infecções por espiroquetas,I,5,865,0.030035,15,0,0.59044,
+A70,Chlamydia psittaci infection,Infecções causadas por Clamídia psittaci,I,1,218,0.0075695,1,0,0,
+A71,Trachoma,Tracoma,I,2,168,0.0058334,2,0,0,1
+A74,Other diseases caused by chlamydiae,Outras doenças causadas por Clamídias,I,1,351,0.012188,7,0,0,
+A77,Spotted fever [tick-borne rickettsioses],Febre maculosa [rickettsioses transmitidas por carrapatos],I,1,546,0.018959,14,0,0.13087,1
+A78,Q fever,Febre Q,I,1,2800,0.097224,46,0,0.026646,0.74322
+A80,Acute poliomyelitis,Poliomielite aguda,I,3,234,0.0081251,2,0,0,
+A81,Atypical virus infections of central nervous system,Infecções por vírus atípicos do sistema nervoso central,I,4,2616,0.090835,84,0.0014284,0.49609,0.59912
+A82,Rabies,Raiva,I,1,195,0.0067709,1,0,0,
+A85,"Other viral encephalitis, not elsewhere classified","Outras encefalites virais, não classificadas em outra parte",I,3,291,0.010104,7,0,0,1
+A86,Unspecified viral encephalitis,"Encefalite viral, não especificada",I,5,1265,0.043924,8,0,0.63924,
+A87,Viral meningitis,Meningite viral,I,1,632,0.021945,7,0,0.22917,
+A88,"Other viral infections of central nervous system, not elsewhere classified",Outras infecções virais do sistema nervoso central não classificadas em outra parte,I,1,2232,0.077501,62,0,0.30736,-0.40797
+A90,Dengue fever [classical dengue],Dengue [dengue clássico],I,1,248352,8.6235,281,0.012247,0.27262,0.84896
+A91,Dengue haemorrhagic fever,Febre hemorrágica devida ao vírus do dengue,I,1,690,0.023959,16,0,0.1026,1
+A92,Other mosquito-borne viral fevers,Outras febres virais transmitidas por mosquitos,I,1,11017,0.38254,99,0,0.22222,0.90823
+A93,"Other arthropod-borne viral fevers, not elsewhere classified",Outras febres por vírus transmitidas por artrópodes não classificadas em outra parte,I,1,220,0.007639,7,0,0.18671,1
+A94,Unspecified arthropod-borne viral fever,"Febre viral transmitida por artrópodes, não especificada",I,1,291,0.010104,14,0,0.21963,1
+A95,Yellow fever,Febre amarela,I,1,228,0.0079168,4,0,0,
+A98,"Other viral haemorrhagic fevers, not elsewhere classified","Outras febres hemorrágicas por vírus, não classificadas em outra parte",I,1,3222,0.11188,32,7.9412e-05,0.54922,-0.76897
+A99,Unspecified viral haemorrhagic fever,Febres hemorrágicas virais não especificadas,I,1,340,0.011806,9,0,0.074583,
+B00,Herpesviral [herpes simplex] infections,Infecções pelo vírus do herpes [herpes simples],I,1,13223,0.45914,151,0.0016562,0.21883,0.26154
+B01,Varicella [chickenpox],Varicela [Catapora],I,1,8078,0.28049,94,0,0.055022,-0.47035
+B02,Zoster [herpes zoster],Herpes zoster [Zona],I,1,17873,0.6206,212,0.00024346,0.57036,-0.44947
+B04,Monkeypox,Varíola dos macacos [Monkeypox],I,1,593,0.020591,19,0,0.13973,1
+B05,Measles,Sarampo,I,1,1011,0.035105,32,0,0.04821,-1
+B06,Rubella [German measles],Rubéola,I,1,342,0.011875,11,0,0,
+B07,Viral warts,Verrugas de origem viral,I,4,26026,0.90369,176,0,0.7159,0.23475
+B08,"Other viral infections characterized by skin and mucous membrane lesions, not elsewhere classified","Outras infecções virais caracterizadas por lesões da pele e das membranas mucosas, não classificadas em outra parte",I,1,31897,1.1075,143,0,0.085483,0.019984
+B09,Unspecified viral infection characterized by skin and mucous membrane lesions,Infecção viral não especificada caracterizada por lesões da pele e membranas mucosas,I,1,3688,0.12806,66,0,0.057917,-0.073904
+B15,Acute hepatitis A,Hepatite aguda A,I,5,1968,0.068334,4,0,0.47596,-1
+B16,Acute hepatitis B,Hepatite aguda B,I,7,2502,0.086876,10,0.0032716,0.15928,-0.64963
+B17,Other acute viral hepatitis,Outras hepatites virais agudas,I,7,498394,17.306,111,0.013278,0.62471,-0.76092
+B18,Chronic viral hepatitis,Hepatite viral crônica,I,7,1408591,48.91,194,0.0231,0.79123,-0.77546
+B19,Unspecified viral hepatitis,Hepatite viral não especificada,I,5,18057,0.62699,106,0.0015005,0.75785,-0.8929
+B20,Human immunodeficiency virus [HIV] disease resulting in infectious and parasitic diseases,"Doença pelo vírus da imunodeficiência humana [HIV], resultando em doenças infecciosas e parasitárias",I,7,61999,2.1528,34,0,0.28443,-0.27347
+B21,Human immunodeficiency virus [HIV] disease resulting in malignant neoplasms,"Doença pelo vírus da imunodeficiência humana [HIV], resultando em neoplasias malignas",I,7,3415,0.11858,9,0,0.3053,1
+B22,Human immunodeficiency virus [HIV] disease resulting in other specified diseases,Doença pelo vírus da imunodeficiência humana [HIV] resultando em outras doenças especificadas,I,3,1213,0.042119,29,0.0054042,0.25966,1
+B23,Human immunodeficiency virus [HIV] disease resulting in other conditions,Doença pelo vírus da imunodeficiência humana [HIV] resultando em outras doenças,I,7,8648,0.30028,15,0,0.16492,-0.4442
+B24,Unspecified human immunodeficiency virus [HIV] disease,Doença pelo vírus da imunodeficiência humana [HIV] não especificada,I,7,480686,16.691,56,0.0075305,0.43226,-0.92385
+B25,Cytomegaloviral disease,Doença por citomegalovírus,I,1,632,0.021945,4,0,0.63576,1
+B26,Mumps,Caxumba [Parotidite epidêmica],I,1,8049,0.27948,94,0.00058305,0.12939,0.4795
+B27,Infectious mononucleosis,Mononucleose infecciosa,I,1,1316,0.045695,33,0,0,1
+B30,Viral conjunctivitis,Conjuntivite viral,I,1,26647,0.92526,153,0,0.20261,0.3649
+B33,"Other viral diseases, not elsewhere classified",Outras doenças por vírus não classificada em outra parte,I,1,26759,0.92914,133,0.0073289,0.55818,0.56362
+B34,Viral infection of unspecified site,"Doenças por vírus, de localização não especificada",I,1,910080,31.6,306,0,0.23461,0.50666
+B35,Dermatophytosis,Dermatofitose,I,1,16267,0.56483,243,0.0012006,0.68789,0.1077
+B36,Other superficial mycoses,Outras micoses superficiais,I,1,14762,0.51258,168,0.0001442,0.63429,0.29258
+B37,Candidiasis,Candidíase,I,1,23477,0.81518,239,0.00076904,0.38691,-0.40711
+B38,Coccidioidomycosis,Coccidioidomicose,I,1,202,0.007014,8,0,0,
+B39,Histoplasmosis,Histoplasmose,I,1,699,0.024271,20,0,0.28788,
+B40,Blastomycosis,Blastomicose,I,4,368,0.012778,2,0,0.10412,
+B41,Paracoccidioidomycosis,Paracoccidioidomicose,I,4,941,0.032674,14,0.0014451,0.29358,1
+B42,Sporotrichosis,Esporotricose,I,4,1058,0.036737,6,0,0.57791,
+B43,Chromomycosis and phaeomycotic abscess,Cromomicose e abscesso feomicótico,I,1,2038,0.070765,31,0,0.51671,
+B44,Aspergillosis,Aspergilose,I,4,774,0.026875,16,0,0.59105,1
+B45,Cryptococcosis,Criptococose,I,7,441,0.015313,8,0,0.7252,1
+B48,"Other mycoses, not elsewhere classified","Outras micoses, não classificadas em outra parte",I,1,749,0.026007,19,0,0.26091,
+B49,Unspecified mycosis,Micose não especificada,I,1,6113,0.21226,143,0,0.60401,0.31405
+B50,Plasmodium falciparum malaria,Malária por Plasmodium falciparum,I,11,404,0.014028,4,0.0014451,0.057967,
+B51,Plasmodium vivax malaria,Malária por Plasmodium vivax,I,11,1077,0.037396,1,0,0,
+B55,Leishmaniasis,Leishmaniose,I,1,2349,0.081564,15,0,0.58431,-1
+B57,Chagas disease,Doença de Chagas,I,2,3802,0.13202,92,3.1347e-05,0.63531,1
+B58,Toxoplasmosis,Toxoplasmose,I,2,4397,0.15268,35,0.0014858,0.36649,1
+B59,Pneumocystosis,Pneumocistose,I,4,1216,0.042223,38,0.0028609,0.55179,0.45026
+B60,"Other protozoal diseases, not elsewhere classified","Outras doenças devidas a protozoários, não classificadas em outra parte",I,1,706,0.024514,2,0.0010909,0.43926,0.64522
+B65,Schistosomiasis [bilharziasis],Esquistossomose [bilharziose] [Schistosomíase],I,5,2249,0.078091,29,0,0.24654,-0.39716
+B69,Cysticercosis,Cisticercose,I,4,1911,0.066355,26,0,0.51385,1
+B70,Diphyllobothriasis and sparganosis,Difilobotríase e esparganose,I,1,162,0.0056251,3,0,0.49995,-1
+B71,Other cestode infections,Outras infestações por cestóides,I,7,316,0.010972,2,0,0,-1
+B72,Dracunculiasis,Dracontíase,I,3,157,0.0054515,9,0.00042632,0.096676,1
+B76,Hookworm diseases,Ancilostomíase,I,1,206,0.0071529,6,0,0,
+B77,Ascariasis,Ascaridíase,I,1,417,0.014479,13,0,0,
+B78,Strongyloidiasis,Estrongiloidíase,I,2,202,0.007014,9,0,0.55348,
+B80,Enterobiasis,Oxiuríase,I,1,1783,0.061911,52,0,0.026582,1
+B81,"Other intestinal helminthiases, not elsewhere classified","Outras helmintíases intestinais, não classificadas em outra parte",I,1,224,0.0077779,4,0,0.2029,
+B82,Unspecified intestinal parasitism,Parasitose intestinal não especificada,I,1,4314,0.14979,88,0,0.2067,0.28265
+B83,Other helminthiases,Outras helmintíases,I,1,2097,0.072814,49,0,0.05176,1
+B85,Pediculosis and phthiriasis,Pediculose e ftiríase,I,1,1828,0.063473,35,0,0,1
+B86,Scabies,Escabiose [sarna],I,1,36383,1.2633,201,0,0.13244,0.91252
+B87,Myiasis,Miíase,I,1,5772,0.20042,89,0,0.44166,1
+B88,Other infestations,Outras infestações,I,4,7950,0.27605,50,7.8367e-05,0.59786,0.96031
+B89,Unspecified parasitic disease,Doença parasitária não especificada,I,1,418,0.014514,11,0,0.058249,
+B90,Sequelae of tuberculosis,Seqüelas de tuberculose,I,3,2773,0.096286,70,0.0014346,0.31109,1
+B91,Sequelae of poliomyelitis,Seqüelas de poliomielite,I,3,20544,0.71334,174,0.020784,0.18781,-0.24532
+B92,Sequelae of leprosy,Seqüelas de hanseníase [lepra],I,3,9818,0.34091,148,0.0029853,0.36459,-0.33519
+B94,Sequelae of other and unspecified infectious and parasitic diseases,Seqüelas de outras doenças infecciosas e parasitárias e das não especificadas,I,3,1498,0.052015,47,5.12e-05,0.22939,-0.45409
+B95,Streptococcus and staphylococcus as the cause of diseases classified to other chapters,Estreptococos e estafilococos como causa de doenças classificadas em outros capítulos,I,1,1008,0.035,32,0,0.55423,
+B96,Other specified bacterial agents as the cause of diseases classified to other chapters,"Outros agentes bacterianos, como causa de doenças classificadas em outros capítulos",I,1,775,0.02691,15,0,0.1624,1
+B97,Viral agents as the cause of diseases classified to other chapters,Vírus como causa de doenças classificadas em outros capítulos,I,1,80616,2.7992,187,0.0034931,0.55527,-0.4159
+B99,Other and unspecified infectious diseases,"Doenças infecciosas, outras e as não especificadas",I,4,7624,0.26473,53,0,0.79423,0.18959
+C00,Malignant neoplasm of lip,Neoplasia maligna do lábio,II,4,18164,0.6307,184,0.0033489,0.40001,0.21543
+C01,Malignant neoplasm of base of tongue,Neoplasia maligna da base da língua,II,4,8981,0.31184,103,0,0.15654,0.73401
+C02,Malignant neoplasm of other and unspecified parts of tongue,Neoplasia maligna de outras partes e de partes não especificadas da língua,II,4,23872,0.8289,170,0.0080958,0.29455,-0.63382
+C03,Malignant neoplasm of gum,Neoplasia maligna da gengiva,II,4,1754,0.060904,60,0,0.14432,1
+C04,Malignant neoplasm of floor of mouth,Neoplasia maligna do assoalho da boca,II,4,8327,0.28914,117,0.001023,0.29202,0.6844
+C05,Malignant neoplasm of palate,Neoplasia maligna do palato,II,4,6129,0.21282,103,0.00027794,0.1753,-0.11174
+C06,Malignant neoplasm of other and unspecified parts of mouth,Neoplasia maligna de outras partes e de partes não especificadas da boca,II,4,23407,0.81275,158,0.004679,0.19125,-0.84388
+C07,Malignant neoplasm of parotid gland,Neoplasia maligna da glândula parótida,II,4,6047,0.20997,87,0.0011107,0.21321,0.75617
+C08,Malignant neoplasm of other and unspecified major salivary glands,Neoplasia maligna de outras glândulas salivares maiores e as não especificadas,II,4,3230,0.11215,87,1.2539e-05,0.19157,0.73043
+C09,Malignant neoplasm of tonsil,Neoplasia maligna da amígdala,II,4,6163,0.214,96,0.003911,0.37059,-0.41022
+C10,Malignant neoplasm of oropharynx,Neoplasia maligna da orofaringe,II,4,24236,0.84154,174,0.015755,0.19048,0.73717
+C11,Malignant neoplasm of nasopharynx,Neoplasia maligna da nasofaringe,II,4,6957,0.24157,119,0.0049706,0.36077,0.65521
+C12,Malignant neoplasm of piriform sinus,Neoplasia maligna do seio piriforme,II,4,2066,0.071737,49,0,0.11755,-0.72239
+C13,Malignant neoplasm of hypopharynx,Neoplasia maligna da hipofaringe,II,4,7634,0.26507,96,0.00032183,0.15094,-0.9013
+C14,"Malignant neoplasm of other and ill-defined sites in the lip, oral cavity and pharynx","Neoplasia maligna de outras localizações e de localizações mal definida, do lábio, cavidade oral e faringe",II,4,5830,0.20243,113,0.00089756,0.30525,0.53117
+C15,Malignant neoplasm of oesophagus,Neoplasia maligna do esôfago,II,4,34287,1.1905,157,0.0027,0.49132,-0.57577
+C16,Malignant neoplasm of stomach,Neoplasia maligna do estômago,II,4,76666,2.6621,219,0.00048796,0.55574,-0.21494
+C17,Malignant neoplasm of small intestine,Neoplasia maligna do intestino delgado,II,5,11134,0.3866,145,0.00069067,0.45558,0.44043
+C18,Malignant neoplasm of colon,Neoplasia maligna do cólon,II,5,132015,4.5839,272,0.035958,0.45876,-0.72202
+C19,Malignant neoplasm of rectosigmoid junction,Neoplasia maligna da junção retossigmóide,II,5,15032,0.52195,119,0,0.35414,0.18475
+C20,Malignant neoplasm of rectum,Neoplasia maligna do reto,II,5,94010,3.2643,210,0.035079,0.35291,-0.95573
+C21,Malignant neoplasm of anus and anal canal,Neoplasia maligna do ânus e do canal anal,II,5,19853,0.68935,202,0.0033771,0.51814,-0.49965
+C22,Malignant neoplasm of liver and intrahepatic bile ducts,Neoplasia maligna do fígado e das vias biliares intra-hepáticas,II,5,19889,0.6906,188,0.014701,0.50791,0.70181
+C23,Malignant neoplasm of gallbladder,Neoplasia maligna da vesícula biliar,II,5,3402,0.11813,42,0,0.30453,0.17934
+C24,Malignant neoplasm of other and unspecified parts of biliary tract,"Neoplasia maligna de outras partes, e de partes não especificadas das vias biliares",II,5,5990,0.20799,86,0.012401,0.59754,-0.0020474
+C25,Malignant neoplasm of pancreas,Neoplasia maligna do pâncreas,II,5,21259,0.73817,140,0.0043102,0.48483,-0.33788
+C26,Malignant neoplasm of other and ill-defined digestive organs,Neoplasia maligna de outros órgãos digestivos e de localizações mal definidas no aparelho digestivo,II,5,12305,0.42726,137,0.00030615,0.3994,0.57448
+C30,Malignant neoplasm of nasal cavity and middle ear,Neoplasia maligna da cavidade nasal e do ouvido médio,II,4,2754,0.095626,69,0.00041796,0.23905,-0.36466
+C31,Malignant neoplasm of accessory sinuses,Neoplasia maligna dos seios da face,II,4,4882,0.16952,84,0.0001536,0.18255,-0.67736
+C32,Malignant neoplasm of larynx,Neoplasia maligna da laringe,II,4,26845,0.93213,177,0.0083247,0.2826,-0.59448
+C33,Malignant neoplasm of trachea,Neoplasia maligna da traquéia,II,4,504,0.0175,18,0,0.24472,1
+C34,Malignant neoplasm of bronchus and lung,Neoplasia maligna dos brônquios e dos pulmões,II,4,94302,3.2744,267,0.041964,0.48337,0.43766
+C37,Malignant neoplasm of thymus,Neoplasia maligna do timo,II,4,946,0.032848,18,0.0024701,0.34725,
+C38,"Malignant neoplasm of heart, mediastinum and pleura","Neoplasia maligna do coração, mediastino e pleura",II,4,5041,0.17504,93,0.003328,0.29205,0.16729
+C39,Malignant neoplasm of other and ill-defined sites in the respiratory system and intrathoracic organs,Neoplasia maligna de outras localizações e de localizações mal definidas do aparelho respiratório e dos órgãos intratorácicos,II,4,2092,0.07264,54,0.0013563,0.48738,-0.23337
+C40,Malignant neoplasm of bone and articular cartilage of limbs,Neoplasia maligna dos ossos e cartilagens articulares dos membros,II,4,33362,1.1584,272,0.0055243,0.69021,-0.85925
+C41,Malignant neoplasm of bone and articular cartilage of other and unspecified sites,Neoplasia maligna dos ossos e das cartilagens articulares de outras localizações e de localizações não especificadas,II,4,18802,0.65286,250,0.0057156,0.56376,0.24265
+C43,Malignant melanoma of skin,Melanoma maligno da pele,II,4,31354,1.0887,190,0.0020323,0.30385,-0.67339
+C44,Other malignant neoplasms of skin,Outras neoplasias malignas da pele,II,4,275549,9.5678,422,0.048288,0.52281,-0.51131
+C45,Mesothelioma,Mesotelioma,II,4,648,0.0225,24,0,0.20178,1
+C46,Kaposi sarcoma,Sarcoma de Kaposi,II,4,2266,0.078682,63,5.0155e-05,0.34517,1
+C47,Malignant neoplasm of peripheral nerves and autonomic nervous system,Neoplasia maligna dos nervos periféricos e do sistema nervoso autônomo,II,4,2480,0.086112,95,0.00026122,0.50182,0.99664
+C48,Malignant neoplasm of retroperitoneum and peritoneum,Neoplasia maligna dos tecidos moles do retroperitônio e do peritônio,II,4,5252,0.18236,106,0.001466,0.59633,-0.41152
+C49,Malignant neoplasm of other connective and soft tissue,Neoplasia maligna do tecido conjuntivo e de outros tecidos moles,II,4,27868,0.96765,245,0.0089756,0.4638,-0.71069
+C50,Malignant neoplasm of breast,Neoplasia maligna da mama,II,4,420786,14.611,264,0.039514,0.50426,-0.76918
+C51,Malignant neoplasm of vulva,Neoplasia maligna da vulva,II,7,10347,0.35928,106,0.0075629,0.44109,0.84214
+C52,Malignant neoplasm of vagina,Neoplasia maligna da vagina,II,7,4489,0.15587,77,0.0007565,0.44187,0.95635
+C53,Malignant neoplasm of cervix uteri,Neoplasia maligna do colo do útero,II,7,112177,3.8951,170,0.015919,0.52031,-0.72098
+C54,Malignant neoplasm of corpus uteri,Neoplasia maligna do corpo do útero,II,7,34732,1.206,166,0.003607,0.58821,-0.28727
+C55,"Malignant neoplasm of uterus, part unspecified","Neoplasia maligna do útero, porção não especificada",II,7,2939,0.10205,65,0.0013719,0.6303,0.95777
+C56,Malignant neoplasm of ovary,Neoplasia maligna do ovário,II,7,26564,0.92237,156,0.0070374,0.66243,-0.74361
+C57,Malignant neoplasm of other and unspecified female genital organs,Neoplasia maligna de outros órgãos genitais femininos e dos não especificados,II,7,4767,0.16552,79,0.0016812,0.66775,0.92117
+C58,Malignant neoplasm of placenta,Neoplasia maligna da placenta,II,7,1389,0.04823,13,0.0014096,0.10609,1
+C60,Malignant neoplasm of penis,Neoplasia maligna do pênis,II,5,5380,0.18681,81,0.0011139,0.57391,0.35467
+C61,Malignant neoplasm of prostate,Neoplasia maligna da próstata,II,5,216729,7.5254,274,0.043698,0.65451,-0.29995
+C62,Malignant neoplasm of testis,Neoplasia maligna dos testículos,II,5,13279,0.46108,92,0.003048,0.46581,-0.63726
+C63,Malignant neoplasm of other and unspecified male genital organs,Neoplasia maligna de outros órgãos genitais masculinos e dos não especificados,II,5,11170,0.38785,54,0.0026206,0.44193,-0.046928
+C64,"Malignant neoplasm of kidney, except renal pelvis","Neoplasia maligna do rim, exceto pelve renal",II,5,22235,0.77206,208,0.0027512,0.60583,-0.85031
+C65,Malignant neoplasm of renal pelvis,Neoplasia maligna da pelve renal,II,5,1793,0.062258,39,0.00022361,0.39906,1
+C66,Malignant neoplasm of ureter,Neoplasia maligna dos ureteres,II,5,951,0.033021,22,0,0.22662,
+C67,Malignant neoplasm of bladder,Neoplasia maligna da bexiga,II,5,43071,1.4955,228,0.016504,0.49864,-0.89644
+C68,Malignant neoplasm of other and unspecified urinary organs,Neoplasia maligna de outros órgãos urinários e dos não especificados,II,5,1633,0.056702,32,0,0.33877,1
+C69,Malignant neoplasm of eye and adnexa,Neoplasia maligna do olho e anexos,II,4,9602,0.33341,106,2.7167e-05,0.58104,-0.29361
+C70,Malignant neoplasm of meninges,Neoplasia maligna das meninges,II,4,1304,0.045278,36,0,0.2391,1
+C71,Malignant neoplasm of brain,Neoplasia maligna do encéfalo,II,4,31636,1.0985,258,0.013068,0.56131,-0.52612
+C72,"Malignant neoplasm of spinal cord, cranial nerves and other parts of central nervous system","Neoplasia maligna da medula espinhal, dos nervos cranianos e de outras partes do sistema nervoso central",II,4,8829,0.30657,185,0.00050677,0.51093,0.66761
+C73,Malignant neoplasm of thyroid gland,Neoplasia maligna da glândula tireóide,II,4,29167,1.0128,197,0.0080112,0.62302,-0.20127
+C74,Malignant neoplasm of adrenal gland,Neoplasia maligna da glândula supra-renal [Glândula adrenal],II,4,3057,0.10615,66,0.0027313,0.51811,-1
+C75,Malignant neoplasm of other endocrine glands and related structures,Neoplasia maligna de outras glândulas endócrinas e de estruturas relacionadas,II,4,3416,0.11861,90,3.1347e-05,0.509,0.37759
+C76,Malignant neoplasm of other and ill-defined sites,Neoplasia maligna de outras localizações e de localizações mal definidas,II,4,90506,3.1426,274,0.011724,0.50032,-0.20836
+C77,Secondary and unspecified malignant neoplasm of lymph nodes,Neoplasia maligna secundária e não especificada dos gânglios linfáticos,II,4,19105,0.66338,199,0.0013333,0.4009,0.20705
+C78,Secondary malignant neoplasm of respiratory and digestive organs,Neoplasia maligna secundária dos órgãos respiratórios e digestivos,II,5,12323,0.42789,152,0.00050259,0.54853,0.85743
+C79,Secondary malignant neoplasm of other and unspecified sites,Neoplasia maligna secundária de outras localizações,II,4,72198,2.5069,276,0.056907,0.46314,0.79764
+C80,"Malignant neoplasm, without specification of site","Neoplasia maligna, sem especificação de localização",II,4,167473,5.8151,428,0.098323,0.5507,0.15349
+C81,Hodgkin lymphoma,Doença de Hodgkin,II,4,22271,0.77331,159,2.5077e-05,0.2355,-0.13288
+C82,Follicular lymphoma,"Linfoma não-Hodgkin, folicular (nodular)",II,4,11586,0.4023,144,0,0.16821,0.63763
+C83,Non-follicular lymphoma,Linfoma não-Hodgkin difuso,II,4,35094,1.2186,221,0.0074302,0.20912,-0.6417
+C84,Mature T/NK-cell lymphomas,Linfomas de células T cutâneas e periféricas,II,4,11319,0.39303,166,0.011371,0.2163,0.20961
+C85,Other and unspecified types of non-Hodgkin lymphoma,Linfoma não-Hodgkin de outros tipos e de tipo não especificado,II,4,15687,0.5447,198,0.0080248,0.20733,0.88858
+C88,Malignant immunoproliferative diseases,Doenças imunoproliferativas malignas,II,4,7132,0.24764,107,0.00010135,0.33996,1
+C90,Multiple myeloma and malignant plasma cell neoplasms,Mieloma múltiplo e neoplasias malignas de plasmócitos,II,4,26784,0.93001,226,0.029067,0.27952,-0.27167
+C91,Lymphoid leukaemia,Leucemia linfóide,II,4,32339,1.1229,210,0.0048013,0.18954,-0.92104
+C92,Myeloid leukaemia,Leucemia mielóide,II,4,36563,1.2696,164,0.0022601,0.14473,-0.65305
+C93,Monocytic leukaemia,Leucemia monocítica,II,4,1002,0.034792,25,0,0.031944,1
+C94,Other leukaemias of specified cell type,Outras leucemias de células de tipo especificado,II,4,6600,0.22917,120,0.0016948,0.2752,0.41371
+C95,Leukaemia of unspecified cell type,Leucemia de tipo celular não especificado,II,4,4184,0.14528,72,0,0.094828,-0.016867
+C96,"Other and unspecified malignant neoplasms of lymphoid, haematopoietic and related tissue","Outras neoplasias malignas e as não especificadas dos tecidos linfático, hematopoético e tecidos correlatos",II,4,12933,0.44907,172,0.017304,0.20375,-0.83003
+C97,Malignant neoplasms of independent (primary) multiple sites,Neoplasias malignas de localizações múltiplas independentes (primárias),II,4,1629,0.056563,33,0,0.56824,1
+D00,"Carcinoma in situ of oral cavity, oesophagus and stomach","Carcinoma in situ da cavidade oral, do esôfago e do estômago",II,4,6362,0.22091,101,0,0.64886,1
+D01,Carcinoma in situ of other and unspecified digestive organs,Carcinoma in situ de outros órgãos digestivos,II,5,13517,0.46935,179,7.4187e-05,0.54519,0.17437
+D02,Carcinoma in situ of middle ear and respiratory system,Carcinoma in situ do ouvido médio e do aparelho respiratório,II,4,1955,0.067883,47,0,0.24621,0.86812
+D03,Melanoma in situ,Melanoma in situ,II,4,4776,0.16584,73,0,0.33427,0.64504
+D04,Carcinoma in situ of skin,Carcinoma in situ da pele,II,4,79643,2.7654,211,4.5975e-05,0.5207,-0.22571
+D05,Carcinoma in situ of breast,Carcinoma in situ da mama,II,4,19973,0.69352,145,0.00044512,0.47857,-0.63663
+D06,Carcinoma in situ of cervix uteri,Carcinoma in situ do colo do útero (cérvix),II,7,47213,1.6394,61,0,0.11852,-0.58499
+D07,Carcinoma in situ of other and unspecified genital organs,Carcinoma in situ de outros órgãos genitais e dos não especificados,II,7,11959,0.41525,94,9.9265e-05,0.66299,-0.62461
+D09,Carcinoma in situ of other and unspecified sites,Carcinoma in situ de outras localizações e das não especificadas,II,4,12418,0.43119,131,0,0.67563,0.3539
+D10,Benign neoplasm of mouth and pharynx,Neoplasia benigna da boca e da faringe,II,4,53662,1.8633,133,0.004189,0.31646,-1
+D11,Benign neoplasm of major salivary glands,Neoplasia benigna de glândulas salivares maiores,II,4,12799,0.44442,96,0.0014723,0.31618,-0.68109
+D12,"Benign neoplasm of colon, rectum, anus and anal canal","Neoplasia benigna do cólon, reto, canal anal e ânus",II,5,37073,1.2873,249,0.0013563,0.47053,0.74032
+D13,Benign neoplasm of other and ill-defined parts of digestive system,Neoplasia benigna de outras partes e de partes mal definidas do aparelho digestivo,II,5,17671,0.61358,211,0.0019142,0.50633,0.80442
+D14,Benign neoplasm of middle ear and respiratory system,Neoplasia benigna do ouvido médio e do aparelho respiratório,II,4,23894,0.82966,217,0.0068796,0.45161,-0.57508
+D15,Benign neoplasm of other and unspecified intrathoracic organs,Neoplasia benigna de outros órgãos intratorácicos e dos não especificados,II,4,973,0.033785,22,0,0.35267,
+D16,Benign neoplasm of bone and articular cartilage,Neoplasia benigna de osso e de cartilagem articular,II,4,9432,0.3275,120,0.00083487,0.56774,0.17802
+D17,Benign lipomatous neoplasm,Neoplasia lipomatosa benigna,II,4,82052,2.8491,199,0.0024127,0.58555,-0.20415
+D18,"Haemangioma and lymphangioma, any site",Hemangioma e linfangioma de qualquer localização,II,4,16233,0.56365,100,0.00025286,0.72078,-0.91859
+D19,Benign neoplasm of mesothelial tissue,Neoplasia benigna de tecido mesotelial,II,7,509,0.017674,4,0,0.17951,-1
+D20,Benign neoplasm of soft tissue of retroperitoneum and peritoneum,Neoplasia benigna de tecido mole do retroperitônio e do peritônio,II,7,835,0.028993,26,0.0014451,0.55254,1
+D21,Other benign neoplasms of connective and other soft tissue,Outras neoplasias benignas do tecido conjuntivo e de outros tecidos moles,II,4,13229,0.45935,161,4.1796e-06,0.63671,-0.48865
+D22,Melanocytic naevi,Nevos melanocíticos,II,4,70441,2.4459,188,0.00057051,0.55588,-0.47734
+D23,Other benign neoplasms of skin,Outras neoplasias benignas da pele,II,4,84363,2.9293,272,0.0004493,0.64628,0.21601
+D24,Benign neoplasm of breast,Neoplasia benigna da mama,II,4,16641,0.57782,64,0,0.36999,-0.45212
+D25,Leiomyoma of uterus,Leiomioma do útero,II,7,51829,1.7996,137,0.0041534,0.64175,-0.0036553
+D26,Other benign neoplasms of uterus,Outras neoplasias benignas do útero,II,7,7790,0.27049,62,4.1796e-06,0.36271,0.1685
+D27,Benign neoplasm of ovary,Neoplasia benigna do ovário,II,7,3155,0.10955,45,0.00065933,0.47365,1
+D28,Benign neoplasm of other and unspecified female genital organs,Neoplasia benigna de outros órgãos genitais femininos e de órgãos não especificados,II,7,5559,0.19302,45,0,0.22128,0.2161
+D29,Benign neoplasm of male genital organs,Neoplasia benigna dos órgãos genitais masculinos,II,5,4937,0.17143,48,0,0.3953,-0.52016
+D30,Benign neoplasm of urinary organs,Neoplasia benigna dos órgãos urinários,II,5,10386,0.36063,132,0.0015569,0.68033,0.65481
+D31,Benign neoplasm of eye and adnexa,Neoplasia benigna do olho e anexos,II,2,15868,0.55098,66,0.00084323,0.78279,0.14419
+D32,Benign neoplasm of meninges,Neoplasia benigna das meninges,II,4,5504,0.19111,95,0.0015015,0.4399,0.97263
+D33,Benign neoplasm of brain and other parts of central nervous system,Neoplasia benigna do encéfalo e de outras partes do sistema nervoso central,II,4,14953,0.51921,200,0.0055567,0.61845,-0.87531
+D34,Benign neoplasm of thyroid gland,Neoplasia benigna da glândula tireóide,II,2,9713,0.33726,147,0,0.55404,0.61127
+D35,Benign neoplasm of other and unspecified endocrine glands,Neoplasia benigna de outras glândulas endócrinas e das não especificadas,II,2,11250,0.39063,152,0.0093319,0.60115,0.49364
+D36,Benign neoplasm of other and unspecified sites,Neoplasia benigna de outras localizações e de localizações não especificadas,II,4,38517,1.3374,282,4.1796e-05,0.63596,-0.58321
+D37,Neoplasm of uncertain or unknown behaviour of oral cavity and digestive organs,Neoplasia de comportamento incerto ou desconhecido da cavidade oral e dos órgãos digestivos,II,5,27835,0.96651,241,0.0013061,0.64442,-0.14665
+D38,Neoplasm of uncertain or unknown behaviour of middle ear and respiratory and intrathoracic organs,Neoplasia de comportamento incerto ou desconhecido do ouvido médio e dos órgãos respiratórios e intratorácicos,II,4,10784,0.37445,178,0.013434,0.6206,-0.45184
+D39,Neoplasm of uncertain or unknown behaviour of female genital organs,Neoplasia de comportamento incerto ou desconhecido dos órgãos genitais femininos,II,7,17017,0.59088,118,0.0038316,0.45535,-0.61784
+D40,Neoplasm of uncertain or unknown behaviour of male genital organs,Neoplasia de comportamento incerto ou desconhecido dos órgãos genitais masculinos,II,5,17053,0.59213,160,0.0048232,0.50246,0.060157
+D41,Neoplasm of uncertain or unknown behaviour of urinary organs,Neoplasia de comportamento incerto ou desconhecido dos órgãos urinários,II,5,6988,0.24264,138,0.00019957,0.52543,0.67458
+D42,Neoplasm of uncertain or unknown behaviour of meninges,Neoplasia de comportamento incerto ou desconhecido das meninges,II,4,985,0.034202,22,0,0.17278,
+D43,Neoplasm of uncertain or unknown behaviour of brain and central nervous system,Neoplasia de comportamento incerto ou desconhecido do encéfalo e do sistema nervoso central,II,4,20899,0.72567,216,0.00047125,0.56906,-0.13115
+D44,Neoplasm of uncertain or unknown behaviour of endocrine glands,Neoplasia de comportamento incerto ou desconhecido das glândulas endócrinas,II,2,20906,0.72591,251,0.0033322,0.65785,-0.24394
+D45,Polycythaemia vera,Policitemia vera,II,4,6988,0.24264,93,0,0.28634,0.50259
+D46,Myelodysplastic syndromes,Síndromes mielodisplásicas,II,4,25536,0.88668,292,0.024174,0.40991,0.22707
+D47,"Other neoplasms of uncertain or unknown behaviour of lymphoid, haematopoietic and related tissue","Outras neoplasias de comportamento incerto ou desconhecido dos tecidos linfático, hematopoético e tecidos correlatos",II,4,26708,0.92737,227,0.00084427,0.32088,0.24476
+D48,Neoplasm of uncertain or unknown behaviour of other and unspecified sites,Neoplasia de comportamento incerto ou desconhecido de outras localizações e de localizações não especificadas,II,4,340985,11.84,351,0.0075985,0.51703,-0.21721
+D50,Iron deficiency anaemia,Anemia por deficiência de ferro,III,4,22123,0.76817,310,0.0028996,0.72672,0.60179
+D51,Vitamin B 12 deficiency anaemia,Anemia por deficiência de vitamina B12,III,4,1398,0.048542,52,0,0.53185,1
+D52,Folate deficiency anaemia,Anemia por deficiência de folato,III,4,220,0.007639,1,0,0,
+D53,Other nutritional anaemias,Outras anemias nutricionais,III,4,5672,0.19695,81,3.4481e-05,0.54628,0.35265
+D55,Anaemia due to enzyme disorders,Anemia devida a transtornos enzimáticos,III,4,341,0.01184,3,0,0,
+D56,Thalassaemia,Talassemia,III,4,2567,0.089133,28,0,0.15238,-0.73222
+D57,Sickle-cell disorders,Transtornos falciformes,III,4,18145,0.63004,70,0.0014712,0.39295,-0.29725
+D58,Other hereditary haemolytic anaemias,Outras anemias hemolíticas hereditárias,III,4,2220,0.077084,36,2.0898e-06,0.179,0.96169
+D59,Acquired haemolytic anaemia,Anemia hemolítica adquirida,III,4,3591,0.12469,62,0.0015078,0.34156,1
+D60,Acquired pure red cell aplasia [erythroblastopenia],"Aplasia pura da série vermelha, adquirida [eritroblastopenia]",III,4,1596,0.055417,36,0,0.053654,0.80616
+D61,Other aplastic anaemias,Outras anemias aplásticas,III,4,13349,0.46351,153,0.0081334,0.1944,-0.67469
+D62,Acute posthaemorrhagic anaemia,Anemia aguda pós-hemorrágica,III,4,1703,0.059133,30,0,0.53911,1
+D63,Anaemia in chronic diseases classified elsewhere,Anemia em doenças crônicas classificadas em outra parte,III,4,7349,0.25518,134,0.0013719,0.50147,1
+D64,Other anaemias,Outras anemias,III,4,49881,1.732,334,0.0047689,0.64904,-0.2262
+D65,Disseminated intravascular coagulation [defibrination syndrome],Coagulação intravascular disseminada [síndrome de desfibrinação],III,4,115,0.0039931,1,0,0,
+D66,Hereditary factor VIII deficiency,Deficiência hereditária do fator VIII,III,3,1941,0.067397,30,0.0029393,0.37881,1
+D67,Hereditary factor IX deficiency,Deficiência hereditária do fator IX,III,3,350,0.012153,6,0,0.24341,
+D68,Other coagulation defects,Outros defeitos da coagulação,III,7,11927,0.41414,69,0.0007983,0.76889,0.58567
+D69,Purpura and other haemorrhagic conditions,Púrpura e outras afecções hemorrágicas,III,4,15658,0.54369,181,0.0022789,0.47583,-0.63444
+D70,Agranulocytosis,Agranulocitose,III,4,4034,0.14007,95,0.0024043,0.28348,0.71669
+D71,Functional disorders of polymorphonuclear neutrophils,Transtornos funcionais dos neutrófilos polimorfonucleares,III,4,268,0.0093057,4,0,0,
+D72,Other disorders of white blood cells,Outros transtornos dos glóbulos brancos,III,4,1937,0.067258,61,0,0.24301,1
+D73,Diseases of spleen,Doenças do baço,III,4,2095,0.072744,39,0,0.4617,
+D75,Other diseases of blood and blood-forming organs,Outras doenças do sangue e dos órgãos hematopoéticos,III,4,9791,0.33997,141,0.00013375,0.31373,-0.25295
+D76,Other specified diseases with participation of lymphoreticular and reticulohistiocytic tissue,Algumas doenças que envolvem o tecido linforreticular e o sistema reticulohistiocítico,III,4,1260,0.043751,28,0,0.091737,0.28502
+D77,Other disorders of blood and blood-forming organs in diseases classified elsewhere,Outros transtornos do sangue e dos órgãos hematopoéticos em doenças classificadas em outra parte,III,4,4678,0.16243,148,0.0012769,0.482,0.34938
+D80,Immunodeficiency with predominantly antibody defects,Imunodeficiência com predominância de defeitos de anticorpos,III,4,4505,0.15643,135,0.0040981,0.50174,1
+D81,Combined immunodeficiencies,Deficiências imunitárias combinadas,III,4,591,0.020521,15,0,0.17409,1
+D82,Immunodeficiency associated with other major defects,"Imunodeficiência associada com outros defeitos ""major""",III,4,1222,0.042431,31,4.702e-05,0.49878,-0.67301
+D83,Common variable immunodeficiency,Imunodeficiência comum variável,III,4,2179,0.075661,69,0.00027376,0.34658,0.42644
+D84,Other immunodeficiencies,Outras imunodeficiências,III,4,4412,0.1532,112,0.0031075,0.56867,0.1345
+D86,Sarcoidosis,Sarcoidose,III,2,1691,0.058716,51,0.00022988,0.72801,-1
+D89,"Other disorders involving the immune mechanism, not elsewhere classified",Outros transtornos que comprometem o mecanismo imunitário não classificados em outra parte,III,4,397,0.013785,21,0,0.48094,1
+E00,Congenital iodine-deficiency syndrome,Síndrome de deficiência congênita de iodo,IV,2,761,0.026424,12,2.7167e-05,0.23641,
+E01,Iodine-deficiency-related thyroid disorders and allied conditions,"Transtornos tireoidianos e afecções associadas, relacionados à deficiência de iodo",IV,2,3920,0.13611,88,5.329e-05,0.46783,-0.696
+E02,Subclinical iodine-deficiency hypothyroidism,Hipotireoidismo subclínico por deficiência de iodo,IV,2,2031,0.070522,52,0,0.55659,1
+E03,Other hypothyroidism,Outros hipotireoidismos,IV,2,80754,2.804,357,0.00952,0.64181,-0.92103
+E04,Other nontoxic goitre,Outros bócios não-tóxicos,IV,2,62011,2.1532,383,0.0065118,0.63374,-0.54953
+E05,Thyrotoxicosis [hyperthyroidism],Tireotoxicose [hipertireoidismo],IV,2,21674,0.75258,170,0.0042297,0.3924,-0.99019
+E06,Thyroiditis,Tireoidite,IV,2,23143,0.80359,173,0,0.68839,0.025039
+E07,Other disorders of thyroid,Outros transtornos da tireóide,IV,2,135946,4.7204,364,0.01611,0.68822,-0.43431
+E10,Type 1 diabetes mellitus,Diabetes mellitus insulino-dependente,IV,2,94801,3.2917,378,0.010366,0.61447,-0.1103
+E11,Type 2 diabetes mellitus,Diabetes mellitus não-insulino-dependente,IV,2,110055,3.8214,434,0.015856,0.62258,0.60647
+E12,Malnutrition-related diabetes mellitus,Diabetes mellitus relacionado com a desnutrição,IV,2,641,0.022257,19,0,0.17392,
+E13,Other specified diabetes mellitus,Outros tipos especificados de diabetes mellitus,IV,2,2453,0.085175,76,0,0.59212,-1
+E14,Unspecified diabetes mellitus,Diabetes mellitus não especificado,IV,2,47823,1.6605,430,0.016233,0.73322,-0.55837
+E15,Nondiabetic hypoglycaemic coma,Coma hipoglicêmico não-diabético,IV,2,186,0.0064584,4,0,0,
+E16,Other disorders of pancreatic internal secretion,Outros transtornos da secreção pancreática interna,IV,2,14995,0.52067,210,0.0015078,0.68936,0.57297
+E20,Hypoparathyroidism,Hipoparatireoidismo,IV,2,5020,0.17431,67,0.00056842,0.40041,1
+E21,Hyperparathyroidism and other disorders of parathyroid gland,Hiperparatireoidismo e outros transtornos da glândula paratireóide,IV,2,7484,0.25986,173,0.0016112,0.54673,-0.71851
+E22,Hyperfunction of pituitary gland,Hiperfunção da hipófise,IV,2,54092,1.8782,95,0.0016938,0.54367,0.070025
+E23,Hypofunction and other disorders of pituitary gland,Hipofunção e outros transtornos da hipófise,IV,2,24641,0.8556,124,0.0040928,0.63562,0.88867
+E24,Cushing syndrome,Síndrome de Cushing,IV,2,1237,0.042952,25,0,0.204,
+E25,Adrenogenital disorders,Transtornos adrenogenitais,IV,2,6340,0.22014,30,0.0021379,0.22795,-1
+E26,Hyperaldosteronism,Hiperaldosteronismo,IV,2,496,0.017222,12,0,0.17612,1
+E27,Other disorders of adrenal gland,Outros transtornos da glândula supra-renal,IV,2,2863,0.099411,52,0.0026958,0.48632,1
+E28,Ovarian dysfunction,Disfunção ovariana,IV,7,8966,0.31132,87,0.0029633,0.72263,0.93935
+E29,Testicular dysfunction,Disfunção testicular,IV,5,3698,0.1284,51,9.5085e-05,0.57367,
+E30,"Disorders of puberty, not elsewhere classified",Transtornos da puberdade não classificados em outra parte,IV,2,5687,0.19747,68,9.404e-06,0.6058,-0.91725
+E31,Polyglandular dysfunction,Disfunção poliglandular,IV,2,107,0.0037153,1,0,0,
+E32,Diseases of thymus,Doenças do timo,IV,4,313,0.010868,2,0,0.42937,
+E34,Other endocrine disorders,Outros transtornos endócrinos,IV,2,8428,0.29264,133,0.0017074,0.69755,-0.39446
+E35,Disorders of endocrine glands in diseases classified elsewhere,Transtornos das glândulas endócrinas em doenças classificadas em outra parte,IV,2,5364,0.18625,98,0,0.63052,1
+E40,Kwashiorkor,Kwashiorkor,IV,2,157,0.0054515,2,0,0.45446,
+E41,Nutritional marasmus,Marasmo nutricional,IV,2,388,0.013472,13,4.1796e-06,0.65974,1
+E43,Unspecified severe protein-energy malnutrition,Desnutrição protéico-calórica grave não especificada,IV,2,1082,0.03757,44,0.0013197,0.46958,1
+E44,Protein-energy malnutrition of moderate and mild degree,Desnutrição protéico-calórica de graus moderado e leve,IV,2,2613,0.09073,85,0.0012758,0.66713,1
+E45,Retarded development following protein-energy malnutrition,Atraso do desenvolvimento devido à desnutrição protéico-calórica,IV,3,504,0.0175,14,0,0.13387,-1
+E46,Unspecified protein-energy malnutrition,Desnutrição protéico-calórica não especificada,IV,2,1422,0.049376,43,0.00042005,0.61151,-0.9819
+E50,Vitamin A deficiency,Deficiência de vitamina A,IV,2,362,0.01257,5,0,0.46158,1
+E51,Thiamine deficiency,Deficiência de tiamina,IV,8,339,0.011771,3,0,0.4318,
+E52,Niacin deficiency [pellagra],Deficiência de niacina [pelagra],IV,8,129,0.0044792,1,0,0,
+E53,Deficiency of other B group vitamins,Deficiência de outras vitaminas do grupo B,IV,2,5584,0.19389,11,0.00092891,0.15983,-1
+E55,Vitamin D deficiency,Deficiência de vitamina D,IV,2,2157,0.074897,78,0.0008286,0.73891,0.759
+E56,Other vitamin deficiencies,Outras deficiências vitamínicas,IV,2,767,0.026632,28,0.0014482,0.58241,1
+E60,Dietary zinc deficiency,Deficiência de zinco da dieta,IV,2,132,0.0045834,1,0,0,1
+E61,Deficiency of other nutrient elements,Deficiência de outros elementos nutrientes,IV,4,267,0.009271,2,0,0.11995,
+E63,Other nutritional deficiencies,Outras deficiências nutricionais,IV,2,481,0.016702,11,0.00013897,0.12424,1
+E64,Sequelae of malnutrition and other nutritional deficiencies,Seqüelas de desnutrição e de outras deficiências nutricionais,IV,3,493,0.017118,19,8.0457e-05,0.54155,-0.34951
+E65,Localized adiposity,Adiposidade localizada,IV,2,402,0.013959,2,0,0.24966,
+E66,Obesity,Obesidade,IV,2,69158,2.4014,293,0.011506,0.77513,-0.69291
+E68,Sequelae of hyperalimentation,Seqüelas de hiperalimentação,IV,2,122,0.0042362,1,0,0,
+E70,Disorders of aromatic amino-acid metabolism,Distúrbios do metabolismo de aminoácidos aromáticos,IV,2,2911,0.10108,21,0.00035317,0.47474,-0.34123
+E71,Disorders of branched-chain amino-acid metabolism and fatty-acid metabolism,Distúrbios do metabolismo de aminoácidos de cadeia ramificada e do metabolismo dos ácidos graxos,IV,2,449,0.01559,9,0,0.40005,1
+E72,Other disorders of amino-acid metabolism,Outros distúrbios do metabolismo de aminoácidos,IV,2,1183,0.041077,48,0.0081439,0.52992,-0.96047
+E73,Lactose intolerance,Intolerância à lactose,IV,1,2424,0.084168,70,0,0.63867,1
+E74,Other disorders of carbohydrate metabolism,Outros distúrbios do metabolismo de carboidratos,IV,2,696,0.024167,17,0.0019738,0.31352,1
+E75,Disorders of sphingolipid metabolism and other lipid storage disorders,Distúrbios do metabolismo de esfingolípides e outros distúrbios de depósito de lípides,IV,2,1349,0.046841,27,1.9853e-05,0.63824,-0.60709
+E76,Disorders of glycosaminoglycan metabolism,Distúrbios do metabolismo do glicosaminoglicano,IV,3,1979,0.068716,59,0.0015255,0.072931,0.73965
+E77,Disorders of glycoprotein metabolism,Distúrbios do metabolismo de glicoproteínas,IV,2,280,0.0097224,7,0.0005423,0.29422,
+E78,Disorders of lipoprotein metabolism and other lipidaemias,Distúrbios do metabolismo de lipoproteínas e outras lipidemias,IV,2,573023,19.897,440,0.032938,0.61754,-0.22201
+E79,Disorders of purine and pyrimidine metabolism,Distúrbios do metabolismo de purina e pirimidina,IV,6,1134,0.039376,48,0,0.67091,
+E80,Disorders of porphyrin and bilirubin metabolism,Distúrbios do metabolismo da porfirina e da bilirrubina,IV,4,931,0.032327,18,0,0.43666,
+E83,Disorders of mineral metabolism,Distúrbios do metabolismo de minerais,IV,4,14370,0.49897,134,0.0056905,0.6215,0.93182
+E84,Cystic fibrosis,Fibrose cística,IV,3,20629,0.71629,109,0.00063321,0.65954,-1
+E85,Amyloidosis,Amiloidose,IV,4,1438,0.049931,45,0,0.57951,1
+E86,Volume depletion,Depleção de volume,IV,1,3993,0.13865,76,0,0.3109,0.55497
+E87,"Other disorders of fluid, electrolyte and acid-base balance",Outros transtornos do equilíbrio hidroeletrolítico e ácido-básico,IV,2,6928,0.24056,177,0,0.74006,1
+E88,Other metabolic disorders,Outros distúrbios metabólicos,IV,2,8982,0.31188,101,0.0013991,0.69287,1
+E89,"Postprocedural endocrine and metabolic disorders, not elsewhere classified","Transtornos endócrinos e metabólicos pós-procedimentos, não classificados em outra parte",IV,2,6611,0.22955,76,0.0021368,0.42103,1
+E90,Nutritional and metabolic disorders in diseases classified elsewhere,Transtornos nutricionais e metabólicos em doenças classificadas em outra parte,IV,2,746,0.025903,17,0.0020835,0.21053,1
+F00,Dementia in Alzheimer disease,Demência na doença de Alzheimer,V,3,25524,0.88626,222,0.000419,0.64244,0.85828
+F01,Vascular dementia,Demência vascular,V,3,7925,0.27518,152,3.5526e-05,0.53831,-0.3785
+F02,Dementia in other diseases classified elsewhere,Demência em outras doenças classificadas em outra parte,V,3,6529,0.2267,142,0.00015151,0.58547,1
+F03,Unspecified dementia,Demência não especificada,V,3,23613,0.81991,266,0.0017868,0.60735,-0.046341
+F04,"Organic amnesic syndrome, not induced by alcohol and other psychoactive substances",Síndrome amnésica orgânica não induzida pelo álcool ou por outras substâncias psicoativas,V,3,411,0.014271,7,0,0.35544,
+F05,"Delirium, not induced by alcohol and other psychoactive substances",Delirium não induzido pelo álcool ou por outras substâncias psicoativas,V,8,5798,0.20132,91,0,0.78384,1
+F06,Other mental disorders due to brain damage and dysfunction and to physical disease,Outros transtornos mentais devidos a lesão e disfunção cerebral e a doença física,V,8,31270,1.0858,275,0,0.80065,0.46115
+F07,"Personality and behavioural disorders due to brain disease, damage and dysfunction","Transtornos de personalidade e do comportamento devidos a doença, a lesão e a disfunção cerebral",V,3,10892,0.3782,152,0.00055902,0.70984,0.24479
+F09,Unspecified organic or symptomatic mental disorder,Transtorno mental orgânico ou sintomático não especificado,V,8,8572,0.29764,41,0,0.50024,-0.33809
+F10,Mental and behavioural disorders due to use of alcohol,Transtornos mentais e comportamentais devidos ao uso de álcool,V,8,98382,3.4161,147,0.0073508,0.61955,-0.95559
+F11,Mental and behavioural disorders due to use of opioids,Transtornos mentais e comportamentais devidos ao uso de opiáceos,V,8,2161,0.075036,30,0,0.49829,1
+F12,Mental and behavioural disorders due to use of cannabinoids,Transtornos mentais e comportamentais devidos ao uso de canabinóides,V,8,10972,0.38098,31,0,0.25976,-1
+F13,Mental and behavioural disorders due to use of sedatives or hypnotics,Transtornos mentais e comportamentais devidos ao uso de sedativos e hipnóticos,V,8,2085,0.072397,32,0,0.54434,1
+F14,Mental and behavioural disorders due to use of cocaine,Transtornos mentais e comportamentais devidos ao uso da cocaína,V,8,34025,1.1814,71,0.001443,0.45725,0.7516
+F15,"Mental and behavioural disorders due to use of other stimulants, including caffeine","Transtornos mentais e comportamentais devidos ao uso de outros estimulantes, inclusive a cafeína",V,8,559,0.01941,6,0,0.24547,
+F16,Mental and behavioural disorders due to use of hallucinogens,Transtornos mentais e comportamentais devidos ao uso de alucinógenos,V,8,424,0.014722,5,0,0.21975,
+F17,Mental and behavioural disorders due to use of tobacco,Transtornos mentais e comportamentais devidos ao uso de fumo,V,8,10293,0.3574,66,0,0.76728,-1
+F18,Mental and behavioural disorders due to use of volatile solvents,Transtornos mentais e comportamentais devidos ao uso de solventes voláteis,V,8,651,0.022604,30,0,0.58795,1
+F19,Mental and behavioural disorders due to multiple drug use and use of other psychoactive substances,Transtornos mentais e comportamentais devidos ao uso de múltiplas drogas e ao uso de outras substâncias psicoativas,V,8,133525,4.6363,98,0.014788,0.44365,-0.35261
+F20,Schizophrenia,Esquizofrenia,V,8,258864,8.9885,141,0.021375,0.56972,0.10577
+F21,Schizotypal disorder,Transtorno esquizotípico,V,8,1784,0.061945,15,0,0.20586,
+F22,Persistent delusional disorders,Transtornos delirantes persistentes,V,8,2879,0.099967,47,1.0449e-06,0.56695,0.10483
+F23,Acute and transient psychotic disorders,Transtornos psicóticos agudos e transitórios,V,8,8791,0.30525,91,0,0.57159,-0.089938
+F25,Schizoaffective disorders,Transtornos esquizoafetivos,V,8,19316,0.6707,78,0.0018683,0.51121,1
+F28,Other nonorganic psychotic disorders,Outros transtornos psicóticos não-orgânicos,V,8,1445,0.050174,18,0,0.55557,1
+F29,Unspecified nonorganic psychosis,Psicose não-orgânica não especificada,V,8,34712,1.2053,64,0.00075128,0.31469,-0.92838
+F30,Manic episode,Episódio maníaco,V,8,2746,0.095349,38,0,0.53577,1
+F31,Bipolar affective disorder,Transtorno afetivo bipolar,V,8,134115,4.6568,113,0.009473,0.44614,0.76757
+F32,Depressive episode,Episódios depressivos,V,8,190718,6.6222,200,0.0080509,0.66135,-0.87515
+F33,Recurrent depressive disorder,Transtorno depressivo recorrente,V,8,46648,1.6197,183,0.0026781,0.64931,-0.31959
+F34,Persistent mood [affective] disorders,Transtornos de humor [afetivos] persistentes,V,8,4416,0.15334,84,0,0.64688,1
+F38,Other mood [affective] disorders,Outros transtornos do humor [afetivos],V,8,1585,0.055035,20,0,0.23337,
+F39,Unspecified mood [affective] disorder,Transtorno do humor [afetivo] não especificado,V,8,7757,0.26934,57,0,0.55192,-0.47004
+F40,Phobic anxiety disorders,Transtornos fóbico-ansiosos,V,8,10509,0.3649,126,0.001467,0.75024,0.93515
+F41,Other anxiety disorders,Outros transtornos ansiosos,V,1,360457,12.516,368,0.035691,0.63466,0.32723
+F42,Obsessive-compulsive disorder,Transtorno obsessivo-compulsivo,V,8,5523,0.19177,42,0,0.58164,1
+F43,"Reaction to severe stress, and adjustment disorders","Reações ao ""stress"" grave e transtornos de adaptação",V,8,25876,0.89848,119,0.00094145,0.77328,0.53172
+F44,Dissociative [conversion] disorders,Transtornos dissociativos [de conversão],V,8,10075,0.34983,157,7.0008e-05,0.7803,0.73692
+F45,Somatoform disorders,Transtornos somatoformes,V,1,5667,0.19677,125,0,0.66808,-0.84254
+F48,Other neurotic disorders,Outros transtornos neuróticos,V,8,4429,0.15379,79,0.00014524,0.78173,0.96921
+F50,Eating disorders,Transtornos da alimentação,V,1,5638,0.19577,97,0,0.67625,0.34001
+F51,Nonorganic sleep disorders,Transtornos não-orgânicos do sono devidos a fatores emocionais,V,1,6899,0.23955,176,0.00014733,0.75259,-0.080441
+F52,"Sexual dysfunction, not caused by organic disorder or disease","Disfunção sexual, não causada por transtorno ou doença orgânica",V,5,5128,0.17806,91,0.00055902,0.74313,0.41623
+F53,"Mental and behavioural disorders associated with the puerperium, not elsewhere classified","Transtornos mentais e comportamentais associados ao puerpério, não classificados em outra parte",V,3,523,0.01816,6,1.0449e-06,0.36515,-1
+F54,Psychological and behavioural factors associated with disorders or diseases classified elsewhere,Fatores psicológicos ou comportamentais associados a doença ou a transtornos classificados em outra parte,V,2,3584,0.12445,72,0.0034325,0.78278,-0.66689
+F55,Abuse of non-dependence-producing substances,Abuso de substâncias que não produzem dependência,V,8,482,0.016736,4,0,0.17765,1
+F59,Unspecified behavioural syndromes associated with physiological disturbances and physical factors,"Síndromes comportamentais associados a transtornos das funções fisiológicas e a fatores físicos, não especificadas",V,5,426,0.014792,5,0,0.62261,1
+F60,Specific personality disorders,Transtornos específicos da personalidade,V,8,19770,0.68647,85,0.0017147,0.45644,0.97924
+F61,Mixed and other personality disorders,Transtornos mistos da personalidade e outros transtornos da personalidade,V,8,159,0.0055209,2,0,0.45649,
+F62,"Enduring personality changes, not attributable to brain damage and disease",Modificações duradouras da personalidade não atribuíveis a lesão ou doença cerebral,V,8,470,0.01632,11,0,0.44922,
+F63,Habit and impulse disorders,Transtornos dos hábitos e dos impulsos,V,3,1965,0.06823,25,0,0.60208,-0.65041
+F64,Gender identity disorders,Transtornos da identidade sexual,V,7,5772,0.20042,20,0.00098742,0.43416,-0.99305
+F66,Psychological and behavioural disorders associated with sexual development and orientation,Transtornos psicológicos e comportamentais associados ao desenvolvimento sexual e à sua orientação,V,7,435,0.015104,3,0.00019331,0.33814,
+F68,Other disorders of adult personality and behaviour,Outros transtornos da personalidade e do comportamento do adulto,V,6,1132,0.039306,41,0,0.74186,0.85881
+F69,Unspecified disorder of adult personality and behaviour,"Transtorno da personalidade e do comportamento do adulto, não especificado",V,8,1245,0.04323,24,0,0.59575,1
+F70,Mild mental retardation,Retardo mental leve,V,3,89551,3.1095,184,0.0005632,0.13699,-0.51962
+F71,Moderate mental retardation,Retardo mental moderado,V,3,93419,3.2438,149,0.00037407,0.11043,-0.42297
+F72,Severe mental retardation,Retardo mental grave,V,3,34692,1.2046,114,0.0010167,0.079047,-0.31791
+F73,Profound mental retardation,Retardo mental profundo,V,3,8759,0.30414,59,0,0.014903,0.21597
+F78,Other mental retardation,Outro retardo mental,V,3,10097,0.3506,94,0.00059559,0.062507,0.75106
+F79,Unspecified mental retardation,Retardo mental não especificado,V,3,52455,1.8214,157,0.0019613,0.11753,0.051184
+F80,Specific developmental disorders of speech and language,Transtornos específicos do desenvolvimento da fala e da linguagem,V,3,31550,1.0955,179,0.029829,0.67843,-0.28577
+F81,Specific developmental disorders of scholastic skills,Transtornos específicos do desenvolvimento das habilidades escolares,V,3,28152,0.97751,91,0,0.18456,0.092827
+F82,Specific developmental disorder of motor function,Transtorno específico do desenvolvimento motor,V,3,27488,0.95446,204,0.0033792,0.1847,-0.044322
+F83,Mixed specific developmental disorders,Transtornos específicos misto do desenvolvimento,V,3,97021,3.3688,192,0,0.15995,-0.60137
+F84,Pervasive developmental disorders,Transtornos globais do desenvolvimento,V,3,279943,9.7204,316,0.053924,0.20005,-0.29749
+F88,Other disorders of psychological development,Outros transtornos do desenvolvimento psicológico,V,3,10710,0.37188,117,5.2245e-06,0.14574,0.59004
+F89,Unspecified disorder of psychological development,Transtorno do desenvolvimento psicológico não especificado,V,3,22013,0.76435,100,0,0.21699,0.15564
+F90,Hyperkinetic disorders,Transtornos hipercinéticos,V,3,126247,4.3836,236,0.010834,0.20037,0.2318
+F91,Conduct disorders,Distúrbios de conduta,V,3,9917,0.34435,64,0.0013416,0.37227,0.86046
+F92,Mixed disorders of conduct and emotions,Transtornos mistos de conduta e das emoções,V,3,8149,0.28296,107,0.00062694,0.50866,0.90167
+F93,Emotional disorders with onset specific to childhood,Transtornos emocionais com início especificamente na infância,V,3,19126,0.66411,45,0,0.48961,0.17707
+F94,Disorders of social functioning with onset specific to childhood and adolescence,Transtornos do funcionamento social com início especificamente durante a infância ou a adolescência,V,3,1021,0.035452,20,0,0.1649,1
+F95,Tic disorders,Tiques,V,8,1065,0.03698,9,0,0.49021,-1
+F98,Other behavioural and emotional disorders with onset usually occurring in childhood and adolescence,Outros transtornos comportamentais e emocionais com início habitualmente durante a infância ou a adolescência,V,3,55784,1.937,108,0,0.48393,0.39935
+F99,"Mental disorder, not otherwise specified",Transtorno mental não especificado em outra parte,V,8,336607,11.688,99,0.010952,0.52985,-0.51886
+G00,"Bacterial meningitis, not elsewhere classified",Meningite bacteriana não classificada em outra parte,VI,3,9346,0.32452,205,0.0029058,0.44849,-0.66048
+G01,Meningitis in bacterial diseases classified elsewhere,Meningite em doenças bacterianas classificadas em outra parte,VI,3,4042,0.14035,52,0.00017868,0.23137,0.10553
+G02,Meningitis in other infectious and parasitic diseases classified elsewhere,Meningite em outras doenças infecciosas e parasitárias classificadas em outra parte,VI,3,1245,0.04323,53,0.0001327,0.14939,1
+G03,Meningitis due to other and unspecified causes,Meningite devida a outras causas e a causas não especificadas,VI,3,2327,0.0808,88,0,0.24987,1
+G04,"Encephalitis, myelitis and encephalomyelitis","Encefalite, mielite e encefalomielite",VI,3,24470,0.84966,223,0.003003,0.53558,-0.8585
+G05,"Encephalitis, myelitis and encephalomyelitis in diseases classified elsewhere","Encefalite, mielite e encefalomielite em doenças classificadas em outra parte",VI,3,1945,0.067536,80,7.3142e-06,0.29528,0.15686
+G06,Intracranial and intraspinal abscess and granuloma,Abscesso e granuloma intracranianos e intra-raquidianos,VI,3,5396,0.18736,142,0.00074187,0.66182,0.93135
+G07,Intracranial and intraspinal abscess and granuloma in diseases classified elsewhere,Abscesso e granuloma intracranianos e intraspinais em doenças classificadas em outra parte,VI,4,9971,0.34622,79,0.042025,0.70001,-1
+G08,Intracranial and intraspinal phlebitis and thrombophlebitis,Flebite e tromboflebite intracranianas e intra-raquidianas,VI,3,165,0.0057292,2,0,0.25629,
+G09,Sequelae of inflammatory diseases of central nervous system,Seqüelas de doenças inflamatórias do sistema nervoso central,VI,3,11160,0.38751,172,7.5232e-05,0.41187,0.66536
+G10,Huntington disease,Doença de Huntington,VI,3,10251,0.35594,97,0,0.52195,-0.15542
+G11,Hereditary ataxia,Ataxia hereditária,VI,3,23336,0.81029,265,0.012157,0.36628,0.08114
+G12,Spinal muscular atrophy and related syndromes,Atrofia muscular espinal e síndromes correlatas,VI,3,53877,1.8708,276,0.0019122,0.42022,-0.72307
+G13,Systemic atrophies primarily affecting central nervous system in diseases classified elsewhere,Atrofias sistêmicas que afetam principalmente o sistema nervoso central em doenças classificadas em outra parte,VI,3,3443,0.11955,124,0.0016635,0.38217,0.93567
+G20,Parkinson disease,Doença de Parkinson,VI,3,84756,2.943,274,0.0037031,0.4879,-0.79199
+G21,Secondary parkinsonism,Parkinsonismo secundário,VI,3,6825,0.23698,153,0.00014942,0.38066,0.95777
+G22,Parkinsonism in diseases classified elsewhere,Parkinsonismo em doenças classificadas em outra parte,VI,3,1881,0.065313,90,0.00017032,0.27981,0.86036
+G23,Other degenerative diseases of basal ganglia,Outras doenças degenerativas dos gânglios da base,VI,3,3239,0.11247,123,4.1796e-06,0.50406,0.56213
+G24,Dystonia,Distonia,VI,3,108147,3.7552,349,0.00084218,0.54518,-0.23716
+G25,Other extrapyramidal and movement disorders,Outras doenças extrapiramidais e transtornos dos movimentos,VI,3,11970,0.41563,241,0.0039518,0.49083,-0.1573
+G26,Extrapyramidal and movement disorders in diseases classified elsewhere,Doenças extrapiramidais e transtornos dos movimentos em doenças classificadas em outra parte,VI,3,1921,0.066702,32,0,0.43099,
+G30,Alzheimer disease,Doença de Alzheimer,VI,3,134898,4.684,239,0.010463,0.65128,0.016591
+G31,"Other degenerative diseases of nervous system, not elsewhere classified",Outras doenças degenerativas do sistema nervoso não classificadas em outra parte,VI,3,17378,0.60341,227,0.00021107,0.34742,0.5636
+G32,Other degenerative disorders of nervous system in diseases classified elsewhere,Outros transtornos degenerativos do sistema nervoso em doenças classificadas em outra parte,VI,3,1378,0.047848,87,0,0.27621,-0.027422
+G35,Multiple sclerosis,Esclerose múltipla,VI,3,23719,0.82359,180,0.0070959,0.43686,0.71827
+G36,Other acute disseminated demyelination,Outras desmielinizações disseminadas agudas,VI,3,1826,0.063404,71,3.1347e-06,0.37199,1
+G37,Other demyelinating diseases of central nervous system,Outras doenças desmielinizantes do sistema nervoso central,VI,3,5536,0.19222,140,0.00074605,0.26407,0.22248
+G40,Epilepsy,Epilepsia,VI,3,201675,7.0027,464,0.014997,0.59881,0.25542
+G41,Status epilepticus,Estado de mal epiléptico,VI,3,2524,0.08764,81,0,0.51618,-0.87222
+G43,Migraine,Enxaqueca,VI,1,151170,5.249,337,0.00080875,0.50474,-0.30511
+G44,Other headache syndromes,Outras síndromes de algias cefálicas,VI,1,106994,3.7151,343,3.1347e-06,0.63957,-0.24159
+G45,Transient cerebral ischaemic attacks and related syndromes,Acidentes vasculares cerebrais isquêmicos transitórios e síndromes correlatas,VI,3,56073,1.947,318,0.00062798,0.64963,-0.54112
+G46,Vascular syndromes of brain in cerebrovascular diseases,Síndromes vasculares cerebrais que ocorrem em doenças cerebrovasculares,VI,3,16080,0.55834,172,6.2694e-06,0.56443,-0.15363
+G47,Sleep disorders,Distúrbios do sono,VI,3,31409,1.0906,375,0.00012434,0.81149,0.76542
+G50,Disorders of trigeminal nerve,Transtornos do nervo trigêmeo,VI,3,13751,0.47747,225,1.2539e-05,0.69094,0.98076
+G51,Facial nerve disorders,Transtornos do nervo facial,VI,3,66050,2.2934,189,0.00060917,0.56032,-0.69517
+G52,Disorders of other cranial nerves,Transtornos de outros nervos cranianos,VI,3,2366,0.082154,68,0,0.5729,0.61815
+G53,Cranial nerve disorders in diseases classified elsewhere,Transtornos dos nervos cranianos em doenças classificadas em outra parte,VI,3,1622,0.05632,64,0.0005517,0.51287,1
+G54,Nerve root and plexus disorders,Transtornos das raízes e dos plexos nervosos,VI,6,143963,4.9988,294,0.0021692,0.58047,-0.2527
+G55,Nerve root and plexus compressions in diseases classified elsewhere,Compressões das raízes e dos plexos nervosos em doenças classificadas em outra parte,VI,6,139496,4.8437,263,0.0019707,0.49718,-0.60032
+G56,Mononeuropathies of upper limb,Mononeuropatias dos membros superiores,VI,6,217282,7.5446,299,0.0032883,0.49931,-0.46684
+G57,Mononeuropathies of lower limb,Mononeuropatias dos membros inferiores,VI,6,44351,1.54,242,0.0011724,0.5973,-0.26303
+G58,Other mononeuropathies,Outras mononeuropatias,VI,3,34995,1.2151,248,0.00036049,0.39851,-0.60824
+G59,Mononeuropathy in diseases classified elsewhere,Mononeuropatias em doenças classificadas em outra parte,VI,3,1126,0.039098,58,0,0.59639,1
+G60,Hereditary and idiopathic neuropathy,Neuropatia hereditária e idiopática,VI,3,21657,0.75199,264,0.00058201,0.32148,0.44148
+G61,Inflammatory polyneuropathy,Polineuropatia inflamatória,VI,3,29047,1.0086,194,3.4481e-05,0.51949,-0.65647
+G62,Other polyneuropathies,Outras polineuropatias,VI,3,17844,0.61959,274,0.0032653,0.49481,0.78982
+G63,Polyneuropathy in diseases classified elsewhere,Polineuropatia em doenças classificadas em outra parte,VI,3,14279,0.49581,245,0.0014388,0.59105,0.87327
+G64,Other disorders of peripheral nervous system,Outros transtornos do sistema nervoso periférico,VI,3,19357,0.67213,265,0.00064574,0.35367,-0.43044
+G70,Myasthenia gravis and other myoneural disorders,Miastenia gravis e outros transtornos neuromusculares,VI,3,7562,0.26257,151,0.0021535,0.4773,-0.3712
+G71,Primary disorders of muscles,Transtornos primários dos músculos,VI,3,68757,2.3874,394,0.063436,0.53738,-0.38505
+G72,Other myopathies,Outras miopatias,VI,3,18588,0.64543,243,0.0095984,0.35904,-0.47204
+G73,Disorders of myoneural junction and muscle in diseases classified elsewhere,Transtornos da junção mioneural e dos músculos em doenças classificadas em outra parte,VI,3,2803,0.097328,109,0.00012852,0.52092,0.7142
+G80,Cerebral palsy,Paralisia cerebral,VI,3,222847,7.7378,395,0.15154,0.24378,-0.81415
+G81,Hemiplegia,Hemiplegia,VI,3,161946,5.6232,359,0.025043,0.36415,-0.55414
+G82,Paraplegia and tetraplegia,Paraplegia e tetraplegia,VI,3,107324,3.7266,370,0.047892,0.29387,-0.38823
+G83,Other paralytic syndromes,Outras síndromes paralíticas,VI,3,45206,1.5697,322,0.0010303,0.34639,0.65876
+G90,Disorders of autonomic nervous system,Transtornos do sistema nervoso autônomo,VI,3,8789,0.30518,192,0,0.40236,0.88314
+G91,Hydrocephalus,Hidrocefalia,VI,3,22037,0.76518,249,0.0048138,0.40431,-0.77268
+G92,Toxic encephalopathy,Encefalopatia tóxica,VI,3,262,0.0090973,6,0,0.36727,
+G93,Other disorders of brain,Outros transtornos do encéfalo,VI,3,37258,1.2937,376,0.00077113,0.45297,-0.23461
+G94,Other disorders of brain in diseases classified elsewhere,Outros transtornos do encéfalo em doenças classificadas em outra parte,VI,3,2357,0.081841,96,7.3142e-06,0.2743,0.75677
+G95,Other diseases of spinal cord,Outras doenças da medula espinal,VI,3,8175,0.28386,209,0,0.52047,1
+G96,Other disorders of central nervous system,Outros transtornos do sistema nervoso central,VI,3,20523,0.71261,273,0.0024513,0.43857,0.18586
+G97,"Postprocedural disorders of nervous system, not elsewhere classified",Transtornos pós-procedimento do sistema nervoso não classificados em outra parte,VI,3,1928,0.066945,94,0,0.48083,0.9242
+G98,"Other disorders of nervous system, not elsewhere classified",Outros transtornos do sistema nervoso não classificados em outra parte,VI,3,9980,0.34653,203,0.0018098,0.56442,0.31659
+G99,Other disorders of nervous system in diseases classified elsewhere,Outros transtornos do sistema nervoso em doenças classificadas em outra parte,VI,3,21999,0.76386,312,0.0013584,0.50402,-0.40399
+H00,Hordeolum and chalazion,Hordéolo e calázio,VII,2,67018,2.327,196,0.00063425,0.6416,0.11608
+H01,Other inflammation of eyelid,Outras inflamações da pálpebra,VII,2,45229,1.5705,164,0,0.57687,0.19336
+H02,Other disorders of eyelid,Outros transtornos da pálpebra,VII,2,114206,3.9655,295,0.0060008,0.60492,0.20482
+H03,Disorders of eyelid in diseases classified elsewhere,Transtornos da pálpebra em doenças classificadas em outras partes,VII,2,1606,0.055765,42,0,0.50103,1
+H04,Disorders of lacrimal system,Transtornos do aparelho lacrimal,VII,2,18148,0.63015,110,0,0.41841,0.59451
+H05,Disorders of orbit,Transtornos da órbita,VII,2,4479,0.15552,53,1.2539e-05,0.40551,-0.48314
+H06,Disorders of lacrimal system and orbit in diseases classified elsewhere,Transtornos do aparelho lacrimal e da órbita em doenças classificadas em outra parte,VII,2,915,0.031771,17,0.0013563,0.016567,1
+H10,Conjunctivitis,Conjuntivite,VII,1,200735,6.9701,294,0.0071502,0.27263,-0.15638
+H11,Other disorders of conjunctiva,Outros transtornos da conjuntiva,VII,2,208951,7.2553,122,0.0011588,0.32194,-0.39605
+H13,Disorders of conjunctiva in diseases classified elsewhere,Transtornos da conjuntiva em doenças classificadas em outra parte,VII,2,710,0.024653,30,0,0.43989,1
+H15,Disorders of sclera,Transtornos da esclerótica,VII,2,10276,0.35681,57,0.0015412,0.15573,0.7131
+H16,Keratitis,Ceratite,VII,2,29387,1.0204,91,0.0028484,0.44629,-0.49516
+H17,Corneal scars and opacities,Cicatrizes e opacidades da córnea,VII,2,9215,0.31997,80,0.00040019,0.29988,0.66594
+H18,Other disorders of cornea,Outros transtornos da córnea,VII,2,118692,4.1213,85,0.002747,0.13238,-0.051506
+H19,Disorders of sclera and cornea in diseases classified elsewhere,Transtorno da esclerótica e da córnea em doenças classificadas em outra parte,VII,2,5165,0.17934,156,0.0015308,0.76971,0.95512
+H20,Iridocyclitis,Iridociclite,VII,2,17251,0.599,91,0.0037982,0.25098,-0.48665
+H21,Other disorders of iris and ciliary body,Outros transtornos da íris e do corpo ciliar,VII,2,13224,0.45917,64,0.00049528,0.073213,0.84297
+H22,Disorders of iris and ciliary body in diseases classified elsewhere,Transtornos da íris e do corpo ciliar em doenças classificadas em outra parte,VII,2,7130,0.24757,27,0,0.1868,1
+H25,Senile cataract,Catarata senil,VII,2,1235594,42.903,296,0.032442,0.37292,-0.42369
+H26,Other cataract,Outras cataratas,VII,2,915660,31.794,311,0.018114,0.41163,-0.06289
+H27,Other disorders of lens,Outros transtornos do cristalino,VII,2,13630,0.47327,80,0.0014085,0.30703,0.87394
+H28,Cataract and other disorders of lens in diseases classified elsewhere,Catarata e outros transtornos do cristalino em doenças classificadas em outra parte,VII,2,8146,0.28285,79,0,0.32593,-0.41767
+H30,Chorioretinal inflammation,Inflamação coriorretiniana,VII,2,10396,0.36098,116,0.0037407,0.46191,0.054103
+H31,Other disorders of choroid,Outros transtornos da coróide,VII,2,16694,0.57966,51,0.0014033,0.12118,-0.57428
+H32,Chorioretinal disorders in diseases classified elsewhere,Transtornos coriorretinianos em doenças classificadas em outra parte,VII,2,1376,0.047778,24,0,0.089533,-1
+H33,Retinal detachments and breaks,Descolamentos e defeitos da retina,VII,2,85587,2.9718,156,0.0046069,0.24537,0.13377
+H34,Retinal vascular occlusions,Oclusões vasculares da retina,VII,2,12872,0.44695,66,3.1347e-06,0.06747,0.97037
+H35,Other retinal disorders,Outros transtornos da retina,VII,2,454077,15.767,323,0.031118,0.32737,0.41545
+H36,Retinal disorders in diseases classified elsewhere,Transtornos da retina em doenças classificadas em outra parte,VII,2,304471,10.572,278,0.016961,0.28952,-0.21647
+H40,Glaucoma,Glaucoma,VII,2,676185,23.479,254,0.013475,0.25562,-0.90187
+H42,Glaucoma in diseases classified elsewhere,Glaucoma em doenças classificadas em outra parte,VII,2,1354,0.047015,25,0,0.026592,-0.021121
+H43,Disorders of vitreous body,Transtornos do humor vítreo,VII,2,47090,1.6351,118,0.0018484,0.14964,-0.69556
+H44,Disorders of globe,Transtornos do globo ocular,VII,2,395274,13.725,200,0.027986,0.59153,-0.79473
+H45,Disorders of vitreous body and globe in diseases classified elsewhere,Transtornos do humor vítreo e do globo ocular em doenças classificadas em outra parte,VII,2,2699,0.093717,41,0,0.073853,-0.92569
+H46,Optic neuritis,Neurite óptica,VII,2,2903,0.1008,35,0.0021305,0.50495,-0.89402
+H47,Other disorders of optic [2nd] nerve and visual pathways,Outros transtornos do nervo óptico e das vias ópticas,VII,2,4954,0.17202,72,0.00033228,0.45513,1
+H48,Disorders of optic [2nd] nerve and visual pathways in diseases classified elsewhere,Transtornos do nervo óptico [segundo par] e das vias ópticas em doenças classificadas em outra parte,VII,2,913,0.031702,19,0,0.095286,
+H49,Paralytic strabismus,Estrabismo paralítico,VII,2,2595,0.090105,32,0,0.36322,
+H50,Other strabismus,Outros estrabismos,VII,2,53265,1.8495,120,0.0050447,0.46158,0.39665
+H51,Other disorders of binocular movement,Outros transtornos do movimento binocular,VII,2,2749,0.095453,60,0.0018798,0.59119,-0.84728
+H52,Disorders of refraction and accommodation,Transtornos da refração e da acomodação,VII,2,1074505,37.31,251,0.00058723,0.53152,-0.92703
+H53,Visual disturbances,Distúrbios visuais,VII,2,102782,3.5689,214,0,0.39865,0.14304
+H54,Visual impairment including blindness (binocular or monocular),Cegueira e visão subnormal,VII,3,104707,3.6357,211,0.000931,0.57906,0.25815
+H55,Nystagmus and other irregular eye movements,Nistagmo e outros movimentos irregulares do olho,VII,2,1528,0.053056,26,0,0.49233,-1
+H57,Other disorders of eye and adnexa,Outros transtornos do olho e anexos,VII,2,287540,9.9842,250,0.0003166,0.54872,-0.54295
+H58,Other disorders of eye and adnexa in diseases classified elsewhere,Outros transtornos do olho e anexos em doenças classificadas em outra parte,VII,2,15077,0.52351,64,0,0.27848,-1
+H59,"Postprocedural disorders of eye and adnexa, not elsewhere classified",Transtornos do olho e anexos pós-procedimento não classificados em outra parte,VII,2,13189,0.45796,41,0,0.14563,-0.020527
+H60,Otitis externa,Otite externa,VIII,1,68346,2.3732,253,0.0016582,0.17074,0.8928
+H61,Other disorders of external ear,Outros transtornos do ouvido externo,VIII,1,48191,1.6733,266,0.0016238,0.5258,0.08522
+H62,Disorders of external ear in diseases classified elsewhere,Transtornos do ouvido externo em doenças classificadas em outra parte,VIII,1,6378,0.22146,67,0,0.13716,0.82489
+H65,Nonsuppurative otitis media,Otite média não-supurativa,VIII,1,89886,3.1211,243,0.0014451,0.10674,0.31691
+H66,Suppurative and unspecified otitis media,Otite média supurativa e as não especificadas,VIII,1,107195,3.7221,274,0.010708,0.15779,0.085427
+H67,Otitis media in diseases classified elsewhere,Otite média em doenças classificadas em outra parte,VIII,1,3176,0.11028,57,0,0.073487,1
+H68,Eustachian salpingitis and obstruction,Salpingite e obstrução da trompa de Eustáquio,VIII,1,382,0.013264,2,0,0.49916,
+H69,Other disorders of Eustachian tube,Outros transtornos da trompa de Eustáquio,VIII,1,398,0.01382,11,0,0.07501,
+H70,Mastoiditis and related conditions,Mastoidite e afecções correlatas,VIII,1,3638,0.12632,44,0,0.29178,1
+H71,Cholesteatoma of middle ear,Colesteatoma do ouvido médio,VIII,1,2965,0.10295,19,0.0033907,0.29186,-0.7171
+H72,Perforation of tympanic membrane,Perfuração da membrana do tímpano,VIII,1,4051,0.14066,57,0.0014451,0.38603,-0.68215
+H73,Other disorders of tympanic membrane,Outros transtornos da membrana do tímpano,VIII,1,395,0.013715,9,0,0.26103,
+H74,Other disorders of middle ear and mastoid,Outros transtornos do ouvido médio e da mastóide,VIII,1,1247,0.043299,14,0,0.42764,
+H75,Other disorders of middle ear and mastoid in diseases classified elsewhere,Outros transtornos do ouvido médio e da mastóide em doenças classificadas em outra parte,VIII,3,165,0.0057292,1,0,0,
+H80,Otosclerosis,Otosclerose,VIII,3,5115,0.17761,35,0,0.78884,1
+H81,Disorders of vestibular function,Transtornos da função vestibular,VIII,1,37920,1.3167,334,0.00037825,0.70486,0.6886
+H82,Vertiginous syndromes in diseases classified elsewhere,Síndromes vertiginosas em doenças classificadas em outra parte,VIII,1,1976,0.068612,79,0,0.70039,0.2253
+H83,Other diseases of inner ear,Outros transtornos do ouvido interno,VIII,1,50982,1.7702,372,0.0032642,0.66937,0.49321
+H90,Conductive and sensorineural hearing loss,Perda de audição por transtorno de condução e/ou neuro-sensorial,VIII,3,618304,21.469,338,0.014385,0.7269,-0.049475
+H91,Other hearing loss,Outras perdas de audição,VIII,3,161973,5.6241,295,0.011827,0.63745,0.29587
+H92,Otalgia and effusion of ear,Otalgia e secreção auditiva,VIII,1,50469,1.7524,233,4.1796e-06,0.20542,0.78964
+H93,"Other disorders of ear, not elsewhere classified",Outros transtornos do ouvido não classificados em outra parte,VIII,3,83975,2.9158,249,0.0061785,0.59203,-0.6578
+H94,Other disorders of ear in diseases classified elsewhere,Outros transtornos do ouvido em doenças classificadas em outra parte,VIII,1,200,0.0069445,2,0,0.44007,
+H95,"Postprocedural disorders of ear and mastoid process, not elsewhere classified","Transtornos do ouvido e da apófise mastóide pós-procedimentos, não classificados em outra parte",VIII,1,748,0.025973,4,0,0.37362,
+I00,Rheumatic fever without mention of heart involvement,Febre reumática sem menção de comprometimento do coração,IX,2,1410,0.048959,44,0,0.66414,1
+I01,Rheumatic fever with heart involvement,Febre reumática com comprometimento do coração,IX,2,5329,0.18504,134,0.0029361,0.60452,-0.53415
+I02,Rheumatic chorea,Coréia reumática,IX,2,490,0.017014,15,0,0.30683,
+I05,Rheumatic mitral valve diseases,Doenças reumáticas da valva mitral,IX,2,12703,0.44108,111,0.00036467,0.32038,0.027323
+I06,Rheumatic aortic valve diseases,Doenças reumáticas da valva aórtica,IX,2,4027,0.13983,59,6.2694e-06,0.22054,1
+I07,Rheumatic tricuspid valve diseases,Doenças reumáticas da valva tricúspide,IX,2,1832,0.063612,42,4.702e-05,0.25649,1
+I08,Multiple valve diseases,Doenças de múltiplas valvas,IX,2,1932,0.067084,48,0.00097384,0.18941,1
+I09,Other rheumatic heart diseases,Outras doenças reumáticas do coração,IX,3,2993,0.10393,91,0.0066842,0.69378,0.77105
+I10,Essential (primary) hypertension,Hipertensão essencial (primária),IX,2,819761,28.464,599,0.07553,0.7372,-0.80301
+I11,Hypertensive heart disease,Doença cardíaca hipertensiva,IX,2,45373,1.5755,264,0.00042945,0.65711,-0.68084
+I12,Hypertensive renal disease,Doença renal hipertensiva,IX,2,3308,0.11486,75,0,0.38203,-0.32461
+I13,Hypertensive heart and renal disease,Doença cardíaca e renal hipertensiva,IX,2,2937,0.10198,74,0.0010888,0.59725,-0.29378
+I15,Secondary hypertension,Hipertensão secundária,IX,2,33668,1.169,294,0.0021441,0.75489,-0.93936
+I20,Angina pectoris,Angina pectoris,IX,2,549414,19.077,375,0.0086496,0.48759,-0.7923
+I21,Acute myocardial infarction,Infarto agudo do miocárdio,IX,2,157799,5.4792,211,0.0014451,0.41825,-0.568
+I22,Subsequent myocardial infarction,Infarto do miocárdio recorrente,IX,2,8996,0.31237,46,0,0.29396,0.75732
+I23,Certain current complications following acute myocardial infarction,Algumas complicações atuais subseqüentes ao infarto agudo do miocárdio,IX,2,3087,0.10719,41,0,0.19543,1
+I24,Other acute ischaemic heart diseases,Outras doenças isquêmicas agudas do coração,IX,2,56284,1.9543,192,0,0.43264,-0.98257
+I25,Chronic ischaemic heart disease,Doença isquêmica crônica do coração,IX,2,232179,8.0619,406,0.0034596,0.49095,-0.69591
+I26,Pulmonary embolism,Embolia pulmonar,IX,2,9684,0.33625,181,7.7322e-05,0.67613,-0.81478
+I27,Other pulmonary heart diseases,Outras formas de doença cardíaca pulmonar,IX,2,11048,0.38362,177,0.0033698,0.58854,0.85068
+I28,Other diseases of pulmonary vessels,Outras doenças dos vasos pulmonares,IX,2,2413,0.083786,86,0.00033855,0.63887,0.79249
+I30,Acute pericarditis,Pericardite aguda,IX,2,3292,0.11431,47,0,0.62134,-0.91996
+I31,Other diseases of pericardium,Outras doenças do pericárdio,IX,4,2602,0.090348,70,1.1494e-05,0.6233,1
+I32,Pericarditis in diseases classified elsewhere,Pericardite em doenças classificadas em outra parte,IX,2,294,0.010208,3,0,0.33691,
+I33,Acute and subacute endocarditis,Endocardite aguda e subaguda,IX,2,928,0.032223,18,0,0.21316,1
+I34,Nonrheumatic mitral valve disorders,Transtornos não-reumáticos da valva mitral,IX,2,17576,0.61029,199,0.0042099,0.70855,-0.45114
+I35,Nonrheumatic aortic valve disorders,Transtornos não-reumáticos da valva aórtica,IX,2,13134,0.45605,123,0.0085096,0.27157,0.88371
+I36,Nonrheumatic tricuspid valve disorders,Transtornos não-reumáticos da valva tricúspide,IX,2,463,0.016077,11,0,0.037075,1
+I37,Pulmonary valve disorders,Transtornos da valva pulmonar,IX,2,949,0.032952,11,0,0.052809,
+I38,"Endocarditis, valve unspecified",Endocardite de valva não especificada,IX,2,3433,0.1192,67,1.1494e-05,0.6742,-1
+I39,Endocarditis and heart valve disorders in diseases classified elsewhere,Endocardite e transtornos valvulares cardíacos em doenças classificadas em outra parte,IX,2,351,0.012188,4,0,0,
+I40,Acute myocarditis,Miocardite aguda,IX,2,2280,0.079168,69,0,0.63199,-0.34196
+I41,Myocarditis in diseases classified elsewhere,Miocardite em doenças classificadas em outra parte,IX,2,292,0.010139,4,0,0.49382,
+I42,Cardiomyopathy,Cardiomiopatias,IX,2,16806,0.58355,154,0.0014451,0.48442,-0.073807
+I43,Cardiomyopathy in diseases classified elsewhere,Cardiomiopatia em doenças classificadas em outra parte,IX,2,380,0.013195,7,0,0.17863,
+I44,Atrioventricular and left bundle-branch block,Bloqueio atrioventricular e do ramo esquerdo,IX,2,54889,1.9059,129,0.0020365,0.22006,-0.29397
+I45,Other conduction disorders,Outros transtornos de condução,IX,2,10465,0.36337,59,0,0.13223,-0.52776
+I46,Cardiac arrest,Parada cardíaca,IX,2,6900,0.23959,54,0,0.57904,1
+I47,Paroxysmal tachycardia,Taquicardia paroxística,IX,2,13520,0.46945,126,0,0.42623,-0.090097
+I48,Atrial fibrillation and flutter,Flutter e fibrilação atrial,IX,2,20346,0.70647,230,1.0449e-06,0.57425,0.79316
+I49,Other cardiac arrhythmias,Outras arritmias cardíacas,IX,2,75033,2.6053,279,0.0019748,0.5489,0.72911
+I50,Heart failure,Insuficiência cardíaca,IX,2,304356,10.568,365,0.012903,0.5481,-0.21415
+I51,Complications and ill-defined descriptions of heart disease,Complicações de cardiopatias e doenças cardíacas mal definidas,IX,2,91387,3.1732,273,0.00016509,0.6733,0.26964
+I52,Other heart disorders in diseases classified elsewhere,Outras afecções cardíacas em doenças classificadas em outra parte,IX,2,5418,0.18813,84,0.000256,0.70648,-0.85952
+I60,Subarachnoid haemorrhage,Hemorragia subaracnóide,IX,3,8641,0.30004,122,5.2245e-06,0.57027,-0.80466
+I61,Intracerebral haemorrhage,Hemorragia intracerebral,IX,3,6670,0.2316,94,0,0.31353,0.65676
+I62,Other nontraumatic intracranial haemorrhage,Outras hemorragias intracranianas não-traumáticas,IX,3,2533,0.087953,36,0,0.34502,1
+I63,Cerebral infarction,Infarto cerebral,IX,3,28273,0.98171,188,0.0016541,0.64462,-0.30304
+I64,"Stroke, not specified as haemorrhage or infarction","Acidente vascular cerebral, não especificado como hemorrágico ou isquêmico",IX,3,282654,9.8145,428,0.023216,0.59564,-0.77615
+I65,"Occlusion and stenosis of precerebral arteries, not resulting in cerebral infarction",Oclusão e estenose de artérias pré-cerebrais que não resultam em infarto cerebral,IX,2,18995,0.65956,247,0.00051095,0.64121,0.38367
+I66,"Occlusion and stenosis of cerebral arteries, not resulting in cerebral infarction",Oclusão e estenose de artérias cerebrais que não resultam em infarto cerebral,IX,3,823,0.028577,16,0,0.53014,1
+I67,Other cerebrovascular diseases,Outras doenças cerebrovasculares,IX,3,20250,0.70313,222,0.005167,0.61878,0.81403
+I68,Cerebrovascular disorders in diseases classified elsewhere,Transtornos cerebrovasculares em doenças classificadas em outra parte,IX,3,975,0.033855,51,0.00095503,0.63853,-0.12016
+I69,Sequelae of cerebrovascular disease,Seqüelas de doenças cerebrovasculares,IX,3,149420,5.1883,370,0.0014263,0.46984,-0.32179
+I70,Atherosclerosis,Aterosclerose,IX,2,49320,1.7125,340,0.0051586,0.56876,-0.60777
+I71,Aortic aneurysm and dissection,Aneurisma e dissecção da aorta,IX,2,17608,0.6114,180,0.0001327,0.43424,-0.93432
+I72,Other aneurysm and dissection,Outros aneurismas,IX,2,6663,0.23136,120,0.00028003,0.45371,1
+I73,Other peripheral vascular diseases,Outras doenças vasculares periféricas,IX,2,45693,1.5866,324,0.0056926,0.63818,-0.41758
+I74,Arterial embolism and thrombosis,Embolia e trombose arteriais,IX,2,21717,0.75407,231,0.00062589,0.56866,-0.73314
+I77,Other disorders of arteries and arterioles,Outras afecções das artérias e arteríolas,IX,2,12866,0.44674,146,7.1053e-05,0.50299,0.58877
+I78,Diseases of capillaries,Doenças dos capilares,IX,4,10453,0.36296,94,0.0014545,0.69536,0.34809
+I79,"Disorders of arteries, arterioles and capillaries in diseases classified elsewhere","Transtornos das artérias, das arteríolas e dos capilares em doenças classificadas em outra parte",IX,2,5910,0.20521,99,0,0.57869,0.16557
+I80,Phlebitis and thrombophlebitis,Flebite e tromboflebite,IX,2,19817,0.6881,309,0.00087562,0.81258,0.3378
+I81,Portal vein thrombosis,Trombose da veia porta,IX,5,1922,0.066737,61,0.00015673,0.60106,-1
+I82,Other venous embolism and thrombosis,Outra embolia e trombose venosas,IX,2,35098,1.2187,353,0.00087144,0.77873,0.66325
+I83,Varicose veins of lower extremities,Varizes dos membros inferiores,IX,2,341474,11.857,374,0.0039267,0.72619,0.072603
+I84,Haemorrhoids,Hemorróidas,IX,5,58340,2.0257,335,0.0011703,0.73358,-0.52184
+I85,Oesophageal varices,Varizes esofagianas,IX,5,7858,0.27285,108,0.0051816,0.36804,-0.82178
+I86,Varicose veins of other sites,Varizes de outras localizações,IX,5,11243,0.39039,145,0.00053603,0.76412,0.8938
+I87,Other disorders of veins,Outros transtornos das veias,IX,2,54878,1.9055,422,0.0073529,0.78544,0.11791
+I88,Nonspecific lymphadenitis,Linfadenite inespecífica,IX,1,3825,0.13281,66,0,0.46455,0.51147
+I89,Other noninfective disorders of lymphatic vessels and lymph nodes,Outros transtornos não-infecciosos dos vasos linfáticos e dos gânglios linfáticos,IX,4,13713,0.47615,247,0.0011139,0.77741,-0.65982
+I95,Hypotension,Hipotensão,IX,1,17346,0.6023,241,0,0.71159,0.77015
+I97,"Postprocedural disorders of circulatory system, not elsewhere classified","Transtornos do aparelho circulatório, subseqüentes a procedimentos não classificados em outra parte",IX,3,9881,0.3431,177,0.023134,0.70417,0.22359
+I98,Other disorders of circulatory system in diseases classified elsewhere,Outros transtornos do aparelho circulatório em doenças classificadas em outra parte,IX,3,7146,0.24813,188,0.025561,0.74482,-0.094922
+I99,Other and unspecified disorders of circulatory system,Outros transtornos do aparelho circulatório e os não especificados,IX,2,3669,0.1274,57,0,0.58361,-0.5374
+J00,Acute nasopharyngitis [common cold],Nasofaringite aguda [resfriado comum],X,1,520544,18.075,351,0.028379,0.14481,-0.75268
+J01,Acute sinusitis,Sinusite aguda,X,1,243333,8.4492,329,0.0023876,0.22284,-0.074657
+J02,Acute pharyngitis,Faringite aguda,X,1,191114,6.636,292,0,0.14278,0.22751
+J03,Acute tonsillitis,Amigdalite aguda,X,1,580623,20.161,339,0.027914,0.127,-0.34097
+J04,Acute laryngitis and tracheitis,Laringite e traqueíte agudas,X,1,33095,1.1491,182,0.0014451,0.12458,-0.058317
+J05,Acute obstructive laryngitis [croup] and epiglottitis,Laringite obstrutiva aguda [crupe] e epiglotite,X,1,1908,0.066251,50,0,0.024112,1
+J06,Acute upper respiratory infections of multiple and unspecified sites,Infecções agudas das vias aéreas superiores de localizações múltiplas e não especificadas,X,1,839421,29.147,399,0.11694,0.17714,-0.55562
+J09,Influenza due to identified zoonotic or pandemic influenza virus,Influenza [gripe] devida a vírus identificado da gripe aviária,X,1,10223,0.35497,92,0,0.21226,-0.49979
+J10,Influenza due to identified seasonal influenza virus,Influenza devida a outro vírus da influenza [gripe] identificado,X,1,17809,0.61838,140,0,0.20635,-0.67285
+J11,"Influenza, virus not identified",Influenza [gripe] devida a vírus não identificado,X,1,484923,16.838,368,0.019838,0.27173,0.5933
+J12,"Viral pneumonia, not elsewhere classified",Pneumonia viral não classificada em outra parte,X,3,20666,0.71758,225,0.00025286,0.69214,0.39013
+J13,Pneumonia due to Streptococcus pneumoniae,Pneumonia devida a Streptococcus pneumoniae,X,1,1896,0.065834,36,0,0.26974,1
+J14,Pneumonia due to Haemophilus influenzae,Pneumonia devida a Haemophilus infuenzae,X,1,505,0.017535,28,0,0.56489,1
+J15,"Bacterial pneumonia, not elsewhere classified",Pneumonia bacteriana não classificada em outra parte,X,1,68542,2.38,367,4.702e-05,0.55096,0.22168
+J16,"Pneumonia due to other infectious organisms, not elsewhere classified",Pneumonia devida a outros microorganismos infecciosos especificados não classificados em outra parte,X,1,1623,0.056355,48,0,0.42864,-0.44526
+J17,Pneumonia in diseases classified elsewhere,Pneumonia em doenças classificadas em outra parte,X,1,1356,0.047084,34,0,0.74955,1
+J18,"Pneumonia, organism unspecified",Pneumonia por microorganismo não especificada,X,1,192337,6.6785,464,0.017984,0.50775,0.18037
+J20,Acute bronchitis,Bronquite aguda,X,1,96523,3.3515,277,0.028042,0.18211,-0.36408
+J21,Acute bronchiolitis,Bronquiolite aguda,X,1,53748,1.8663,187,0.0086862,0.18441,-0.75777
+J22,Unspecified acute lower respiratory infection,Infecções agudas não especificada das vias aéreas inferiores,X,1,22509,0.78157,139,0,0.23925,0.89541
+J30,Vasomotor and allergic rhinitis,Rinite alérgica e vasomotora,X,1,75242,2.6126,305,0.0059757,0.34001,-0.21658
+J31,"Chronic rhinitis, nasopharyngitis and pharyngitis","Rinite, nasofaringite e faringite crônicas",X,1,9018,0.31313,146,5.2245e-06,0.42703,0.78214
+J32,Chronic sinusitis,Sinusite crônica,X,1,37889,1.3156,312,0.00099996,0.71266,-0.72627
+J33,Nasal polyp,Pólipo nasal,X,1,9316,0.32348,68,3.1347e-05,0.64758,-0.95195
+J34,Other disorders of nose and nasal sinuses,Outros transtornos do nariz e dos seios paranasais,X,1,45109,1.5663,198,0.00019539,0.70887,0.63537
+J35,Chronic diseases of tonsils and adenoids,Doenças crônicas das amígdalas e das adenóides,X,1,28558,0.99161,134,0,0.43499,0.64811
+J36,Peritonsillar abscess,Abscesso periamigdaliano,X,1,2764,0.095974,30,0,0.067863,-1
+J37,Chronic laryngitis and laryngotracheitis,Laringite e laringotraqueíte crônicas,X,1,1668,0.057917,77,0,0.7957,1
+J38,"Diseases of vocal cords and larynx, not elsewhere classified",Doenças das cordas vocais e da laringe não classificadas em outra parte,X,4,7445,0.25851,149,0.001512,0.73761,0.059639
+J39,Other diseases of upper respiratory tract,Outras doenças das vias aéreas superiores,X,1,36406,1.2641,173,0.001187,0.27052,0.12366
+J40,"Bronchitis, not specified as acute or chronic",Bronquite não especificada como aguda ou crônica,X,1,16888,0.5864,170,0,0.28296,0.31368
+J41,Simple and mucopurulent chronic bronchitis,Bronquite crônica simples e a mucopurulenta,X,1,5650,0.19618,124,0.00095085,0.7667,-0.16036
+J42,Unspecified chronic bronchitis,Bronquite crônica não especificada,X,1,3578,0.12424,96,0,0.47954,-1
+J43,Emphysema,Enfisema,X,2,10152,0.3525,163,0,0.77166,1
+J44,Other chronic obstructive pulmonary disease,Outras doenças pulmonares obstrutivas crônicas,X,2,270047,9.3768,402,0.040178,0.76103,0.13963
+J45,Asthma,Asma,X,1,418137,14.519,412,0.031034,0.63386,-0.36103
+J46,Status asthmaticus,Estado de mal asmático,X,1,1344,0.046667,38,0,0.18753,1
+J47,Bronchiectasis,Bronquectasia,X,4,5854,0.20327,84,0.0013866,0.78285,-0.72916
+J60,Coalworker pneumoconiosis,Pneumoconiose dos mineiros de carvão,X,1,217,0.0075348,10,0,0.21252,
+J61,Pneumoconiosis due to asbestos and other mineral fibres,Pneumoconiose devida a amianto [asbesto] e outras fibras minerais,X,1,163,0.0056598,1,0,0,
+J62,Pneumoconiosis due to dust containing silica,Pneumoconiose devida a poeira que contenham sílica,X,2,449,0.01559,4,0,0.62449,
+J63,Pneumoconiosis due to other inorganic dusts,Pneumoconiose devida a outras poeiras inorgânicas,X,3,462,0.016042,6,0,0.46975,
+J64,Unspecified pneumoconiosis,Pneumoconiose não especificada,X,3,785,0.027257,22,0,0.601,1
+J65,Pneumoconiosis associated with tuberculosis,Pneumoconiose associada com tuberculose,X,1,163,0.0056598,4,0,0.45401,
+J66,Airway disease due to specific organic dust,Doenças das vias aéreas devida a poeiras orgânicas específicas,X,3,294,0.010208,12,0,0.54739,
+J67,Hypersensitivity pneumonitis due to organic dust,Pneumonite de hipersensibilidade devida a poeiras orgânicas,X,2,990,0.034375,35,0.0010971,0.76778,0.71082
+J68,"Respiratory conditions due to inhalation of chemicals, gases, fumes and vapours","Afecções respiratórias devidas a inalação de produtos químicos, gases, fumaças e vapores",X,3,1212,0.042084,46,0,0.74069,1
+J69,Pneumonitis due to solids and liquids,Pneumonite devida a sólidos e líquidos,X,3,1261,0.043785,49,0,0.3627,1
+J70,Respiratory conditions due to other external agents,Afecções respiratórias devida a outros agentes externos,X,1,5509,0.19129,84,5.2245e-05,0.7254,1
+J80,Adult respiratory distress syndrome,Síndrome do desconforto respiratório do adulto,X,3,3466,0.12035,68,0,0.68149,1
+J81,Pulmonary oedema,"Edema pulmonar, não especificado de outra forma",X,2,6466,0.22452,88,0,0.57614,0.42048
+J82,"Pulmonary eosinophilia, not elsewhere classified","Eosinofilia pulmonar, não classificada em outra parte",X,6,156,0.0054167,1,0,0,
+J84,Other interstitial pulmonary diseases,Outras doenças pulmonares intersticiais,X,2,13182,0.45771,247,0.0031117,0.7791,-0.82384
+J85,Abscess of lung and mediastinum,Abscesso do pulmão e do mediastino,X,4,2382,0.082709,54,3.1347e-06,0.67095,-0.40467
+J86,Pyothorax,Piotórax,X,4,1249,0.043369,19,0.0028693,0.58566,
+J90,"Pleural effusion, not elsewhere classified",Derrame pleural não classificado em outra parte,X,4,12922,0.44869,210,0.0039831,0.70446,-0.40962
+J91,Pleural effusion in conditions classified elsewhere,Derrame pleural em afecções classificadas em outra parte,X,4,8387,0.29122,103,0.00095085,0.47515,0.097747
+J92,Pleural plaque,Placas pleurais,X,1,263,0.0091321,19,0,0.47078,1
+J93,Pneumothorax,Pneumotórax,X,4,6531,0.22677,88,0.0013782,0.46099,1
+J94,Other pleural conditions,Outras afecções pleurais,X,4,5874,0.20396,86,0.0013918,0.66509,-0.3977
+J95,"Postprocedural respiratory disorders, not elsewhere classified",Afecções respiratórias pós-procedimentos não classificadas em outra parte,X,3,6439,0.22358,125,0.0028066,0.67745,-0.69089
+J96,"Respiratory failure, not elsewhere classified",Insuficiência respiratória não classificada de outra parte,X,3,20695,0.71859,248,0.00061544,0.75532,0.78829
+J98,Other respiratory disorders,Outros transtornos respiratórios,X,3,167942,5.8314,606,0.032742,0.75796,-0.21287
+J99,Respiratory disorders in diseases classified elsewhere,Transtornos respiratórios em doenças classificadas em outra parte,X,3,35071,1.2178,328,0.010973,0.67247,0.57731
+K00,Disorders of tooth development and eruption,Distúrbios do desenvolvimento e da erupção dos dentes,XI,1,16316,0.56654,69,1.1494e-05,0.29127,0.89704
+K01,Embedded and impacted teeth,Dentes inclusos e impactados,XI,1,25929,0.90032,96,0.0011577,0.54682,-0.55979
+K02,Dental caries,Cárie dentária,XI,1,327564,11.374,149,0.0086089,0.30066,0.20557
+K03,Other diseases of hard tissues of teeth,Outras doenças dos tecidos dentários duros,XI,1,59450,2.0643,95,0.001025,0.42493,0.67278
+K04,Diseases of pulp and periapical tissues,Doenças da polpa e dos tecidos periapicais,XI,1,267459,9.2869,136,0.0050573,0.23369,-0.6882
+K05,Gingivitis and periodontal diseases,Gengivite e doenças periodontais,XI,1,88870,3.0858,159,0.00017241,0.33084,0.17436
+K06,Other disorders of gingiva and edentulous alveolar ridge,Outros transtornos da gengiva e do rebordo alveolar sem dentes,XI,1,42344,1.4703,42,0.00087667,0.52556,0.71907
+K07,Dentofacial anomalies [including malocclusion],Anomalias dentofaciais (inclusive a maloclusão),XI,10,64042,2.2237,49,7.3142e-06,0.68273,-0.66592
+K08,Other disorders of teeth and supporting structures,Outros transtornos dos dentes e de suas estruturas de sustentação,XI,1,173139,6.0119,182,0.0014858,0.38278,0.0095486
+K09,"Cysts of oral region, not elsewhere classified",Cistos da região bucal não classificados em outra parte,XI,4,16384,0.5689,42,0,0.70166,0.029636
+K10,Other diseases of jaws,Outras doenças dos maxilares,XI,1,7064,0.24528,86,3.1347e-05,0.5591,1
+K11,Diseases of salivary glands,Doenças das glândulas salivares,XI,4,14920,0.51806,115,0.00019122,0.49632,-0.34299
+K12,Stomatitis and related lesions,Estomatite e lesões correlatas,XI,1,30969,1.0753,217,0.0028181,0.21708,0.22677
+K13,Other diseases of lip and oral mucosa,Outras doenças do lábio e da mucosa oral,XI,4,181662,6.3078,87,0.00029361,0.47068,-0.79412
+K14,Diseases of tongue,Doenças da língua,XI,4,6310,0.2191,66,0,0.56469,-0.42435
+K20,Oesophagitis,Esofagite,XI,5,41452,1.4393,226,2.2988e-05,0.67435,0.45888
+K21,Gastro-oesophageal reflux disease,Doença de refluxo gastroesofágico,XI,5,87227,3.0288,449,0.0035714,0.77997,0.046304
+K22,Other diseases of oesophagus,Outras doenças do esôfago,XI,5,35712,1.24,188,0.0058378,0.6465,-0.02602
+K23,Disorders of oesophagus in diseases classified elsewhere,Transtornos do esôfago em doenças classificadas em outra parte,XI,5,1940,0.067362,43,0.00086308,0.54729,1
+K25,Gastric ulcer,Úlcera gástrica,XI,5,14752,0.51223,191,2.8212e-05,0.63258,0.1951
+K26,Duodenal ulcer,Úlcera duodenal,XI,5,6504,0.22584,106,0,0.65247,-0.21832
+K27,"Peptic ulcer, site unspecified",Úlcera péptica de localização não especificada,XI,5,3438,0.11938,91,0,0.68278,0.5916
+K28,Gastrojejunal ulcer,Úlcera gastrojejunal,XI,5,1033,0.035869,17,0,0.43155,
+K29,Gastritis and duodenitis,Gastrite e duodenite,XI,5,782231,27.161,509,0.024183,0.76035,-0.41284
+K30,Functional dyspepsia,Dispepsia,XI,5,247752,8.6026,466,0.006448,0.7781,-0.49582
+K31,Other diseases of stomach and duodenum,Outras doenças do estômago e do duodeno,XI,5,184156,6.3944,436,0.0095315,0.69195,-0.15596
+K35,Acute appendicitis,Apendicite aguda,XI,5,44321,1.5389,65,0.0028891,0.53522,-0.83093
+K36,Other appendicitis,Outras formas de apendicite,XI,5,2547,0.088439,20,0,0.49354,
+K37,Unspecified appendicitis,"Apendicite, sem outras especificações",XI,5,18037,0.62629,43,0.0042945,0.75115,0.51664
+K38,Other diseases of appendix,Outras doenças do apêndice,XI,5,3364,0.11681,7,0,0.18379,1
+K40,Inguinal hernia,Hérnia inguinal,XI,5,47428,1.6468,243,0.0041409,0.65244,-0.135
+K41,Femoral hernia,Hérnia femoral,XI,5,1075,0.037327,23,0,0.42184,
+K42,Umbilical hernia,Hérnia umbilical,XI,5,20785,0.72171,168,0.0015182,0.67381,-0.93337
+K43,Ventral hernia,Hérnia ventral,XI,5,10429,0.36212,171,0.00084741,0.51913,1
+K44,Diaphragmatic hernia,Hérnia diafragmática,XI,5,4608,0.16,83,0,0.53656,-1
+K45,Other abdominal hernia,Outras hérnias abdominais,XI,5,3544,0.12306,69,0,0.42172,1
+K46,Unspecified abdominal hernia,Hérnia abdominal não especificada,XI,5,15564,0.54042,225,0.0015182,0.56777,-0.46327
+K50,Crohn disease [regional enteritis],Doença de Crohn [enterite regional],XI,5,36609,1.2712,156,0.0002257,0.41337,-0.39691
+K51,Ulcerative colitis,Colite ulcerativa,XI,5,62193,2.1595,175,0,0.39381,-0.363
+K52,Other noninfective gastroenteritis and colitis,Outras gastroenterites e colites não-infecciosas,XI,1,146092,5.0727,297,0,0.25419,0.92763
+K55,Vascular disorders of intestine,Transtornos vasculares do intestino,XI,5,6122,0.21257,98,0.0021389,0.36758,0.27824
+K56,Paralytic ileus and intestinal obstruction without hernia,Íleo paralítico e obstrução intestinal sem hérnia,XI,5,23951,0.83164,172,0.00014211,0.25655,-0.49868
+K57,Diverticular disease of intestine,Doença diverticular do intestino,XI,5,32833,1.1401,299,0.00083591,0.52249,0.33415
+K58,Irritable bowel syndrome,Síndrome do cólon irritável,XI,5,4048,0.14056,125,4.1796e-06,0.72865,0.90684
+K59,Other functional intestinal disorders,Outros transtornos funcionais do intestino,XI,1,145847,5.0642,502,0.0034565,0.61623,-0.019749
+K60,Fissure and fistula of anal and rectal regions,Fissura e fístula das regiões anal e retal,XI,5,15306,0.53147,177,0.00080457,0.66377,0.25407
+K61,Abscess of anal and rectal regions,Abscesso das regiões anal e retal,XI,5,7119,0.24719,73,4.2841e-05,0.55889,-0.82921
+K62,Other diseases of anus and rectum,Outras doenças do reto e do ânus,XI,5,134187,4.6593,374,0.0099432,0.56496,0.22328
+K63,Other diseases of intestine,Outras doenças do intestino,XI,5,156058,5.4188,427,0.015272,0.62981,0.77501
+K65,Peritonitis,Peritonite,XI,5,6472,0.22473,90,0.001792,0.13798,0.33808
+K66,Other disorders of peritoneum,Outros transtornos do peritônio,XI,5,1694,0.05882,38,0,0.44793,-0.88113
+K67,Disorders of peritoneum in infectious diseases classified elsewhere,"Comprometimento do peritônio, em doenças infecciosas classificadas em outra parte",XI,5,3257,0.11309,71,7.3142e-06,0.73905,0.62222
+K70,Alcoholic liver disease,Doença alcoólica do fígado,XI,5,12549,0.43574,134,0.0032078,0.44702,-0.4161
+K71,Toxic liver disease,Doença hepática tóxica,XI,5,4441,0.1542,97,0,0.38519,0.93392
+K72,"Hepatic failure, not elsewhere classified",Insuficiência hepática não classificada em outra parte,XI,5,4232,0.14695,43,0,0.25832,1
+K73,"Chronic hepatitis, not elsewhere classified",Hepatite crônica não classificada em outra parte,XI,5,6125,0.21268,97,0.0013646,0.52689,-0.82471
+K74,Fibrosis and cirrhosis of liver,Fibrose e cirrose hepáticas,XI,5,33468,1.1621,257,0.025043,0.49029,-0.045316
+K75,Other inflammatory liver diseases,Outras doenças inflamatórias do fígado,XI,5,26934,0.93522,96,0,0.47321,-1
+K76,Other diseases of liver,Outras doenças do fígado,XI,5,57969,2.0128,434,0.010308,0.65975,-0.0031863
+K77,Liver disorders in diseases classified elsewhere,Transtornos do fígado em doenças classificadas em outra parte,XI,5,1933,0.067119,46,0,0.38042,1
+K80,Cholelithiasis,Colelitíase,XI,5,129214,4.4867,313,0.0022591,0.66667,-0.48084
+K81,Cholecystitis,Colecistite,XI,5,61573,2.138,171,0.00080248,0.68508,0.45438
+K82,Other diseases of gallbladder,Outras doenças da vesícula biliar,XI,5,14176,0.49223,98,0,0.42716,0.88087
+K83,Other diseases of biliary tract,Outras doenças das vias biliares,XI,5,11678,0.40549,115,0.0017335,0.25651,-0.45645
+K85,Acute pancreatitis,Pancreatite aguda,XI,5,13406,0.46549,98,3.0302e-05,0.47555,-0.94866
+K86,Other diseases of pancreas,Outras doenças do pâncreas,XI,5,14313,0.49699,185,0.0056247,0.50017,0.63194
+K87,"Disorders of gallbladder, biliary tract and pancreas in diseases classified elsewhere","Transtornos da vesícula biliar, das vias biliares e do pâncreas em doenças classificadas em outra parte",XI,5,2763,0.095939,44,0,0.30812,1
+K90,Intestinal malabsorption,Má-absorção intestinal,XI,5,4935,0.17136,87,0.0011431,0.5565,1
+K91,"Postprocedural disorders of digestive system, not elsewhere classified","Transtornos do aparelho digestivo pós-procedimentos, não classificados em outra parte",XI,5,10287,0.35719,93,0.00071993,0.15463,-0.42952
+K92,Other diseases of digestive system,Outras doenças do aparelho digestivo,XI,5,178592,6.2012,392,0.00026227,0.70903,-0.41196
+K93,Disorders of other digestive organs in diseases classified elsewhere,Transtornos de outros órgãos digestivos em doenças classificadas em outra parte,XI,5,8299,0.28816,70,7.3142e-05,0.14436,-0.43224
+L00,Staphylococcal scalded skin syndrome,Síndrome da pele escaldada estafilocócica do recém-nascido,XII,1,960,0.033334,36,0,0.083926,-1
+L01,Impetigo,Impetigo,XII,1,27899,0.96873,165,0.0017732,0.07828,0.73089
+L02,"Cutaneous abscess, furuncle and carbuncle","Abscesso cutâneo, furúnculo e antraz",XII,1,415580,14.43,242,0.003748,0.37989,-0.41629
+L03,Cellulitis,Celulite (Flegmão),XII,1,39146,1.3593,267,0.00068336,0.43415,0.42756
+L04,Acute lymphadenitis,Linfadenite aguda,XII,1,10020,0.34792,56,0,0.29794,0.15957
+L05,Pilonidal cyst,Cisto pilonidal,XII,1,6342,0.22021,57,0,0.37718,0.17032
+L08,Other local infections of skin and subcutaneous tissue,Outras infecções localizadas da pele e do tecido subcutâneo,XII,1,85564,2.971,314,0.0011724,0.60157,0.84397
+L10,Pemphigus,Pênfigo,XII,4,2397,0.08323,28,0.00060708,0.60812,-1
+L11,Other acantholytic disorders,Outras afecções acantolíticas,XII,4,910,0.031598,19,0,0.56403,1
+L12,Pemphigoid,Penfigóide,XII,4,786,0.027292,16,0.00013793,0.56995,
+L13,Other bullous disorders,Outras afecções bolhosas,XII,1,2926,0.1016,51,8.6726e-05,0.65279,-1
+L14,Bullous disorders in diseases classified elsewhere,Afecções bolhosas em doenças classificadas em outra parte,XII,1,198,0.0068751,3,0,0,
+L20,Atopic dermatitis,Dermatite atópica,XII,1,31228,1.0843,218,0.0028609,0.33832,0.25128
+L21,Seborrhoeic dermatitis,Dermatite seborréica,XII,1,9260,0.32153,122,0,0.64187,1
+L22,Diaper [napkin] dermatitis,Dermatite das fraldas,XII,1,6323,0.21955,90,0.001444,0.050798,-0.67504
+L23,Allergic contact dermatitis,Dermatites alérgicas de contato,XII,1,20481,0.71116,207,0.00016614,0.37981,0.19832
+L24,Irritant contact dermatitis,Dermatites de contato por irritantes,XII,1,1894,0.065765,51,0,0.24983,1
+L25,Unspecified contact dermatitis,Dermatite de contato não especificada,XII,1,9048,0.31417,143,0.0013437,0.34844,0.11174
+L26,Exfoliative dermatitis,Dermatite esfoliativa,XII,4,255,0.0088543,7,0,0.35419,
+L27,Dermatitis due to substances taken internally,Dermatite devida a substâncias de uso interno,XII,1,1123,0.038994,21,0,0.58427,
+L28,Lichen simplex chronicus and prurigo,Líquen simples crônico e prurigo,XII,1,6975,0.24219,115,0.00019644,0.50277,0.70013
+L29,Pruritus,Prurido,XII,1,27423,0.9522,269,0,0.45667,0.86171
+L30,Other dermatitis,Outras dermatites,XII,1,48562,1.6862,349,0.0050447,0.5969,-0.1781
+L40,Psoriasis,Psoríase,XII,4,51525,1.7891,182,0.0089088,0.61457,-0.58627
+L41,Parapsoriasis,Parapsoríase,XII,4,730,0.025348,11,0,0.33271,-1
+L42,Pityriasis rosea,Pitiríase rósea,XII,1,667,0.02316,16,0,0.24899,
+L43,Lichen planus,Líquen plano,XII,4,3624,0.12584,66,0.00010971,0.66164,-0.16896
+L44,Other papulosquamous disorders,Outras afecções pápulo-descamativas,XII,1,1256,0.043612,24,0,0.52496,
+L50,Urticaria,Urticária,XII,1,54190,1.8816,239,0.0014451,0.14883,0.082136
+L51,Erythema multiforme,Eritema polimorfo (eritema multiforme),XII,1,848,0.029445,22,0,0.1936,1
+L52,Erythema nodosum,Eritema nodoso,XII,1,743,0.025799,16,0,0.77422,1
+L53,Other erythematous conditions,Outras afecções eritematosas,XII,1,1873,0.065036,44,0,0.19953,1
+L55,Sunburn,Queimadura solar,XII,1,3306,0.11479,64,0,0.39455,0.6566
+L56,Other acute skin changes due to ultraviolet radiation,Outras alterações agudas da pele devidas a radiação ultravioleta,XII,4,654,0.022709,14,0,0.51625,
+L57,Skin changes due to chronic exposure to nonionizing radiation,Alterações da pele devidas à exposição crônica à radiação não ionizante,XII,4,43631,1.515,316,0.0082902,0.6801,0.16653
+L58,Radiodermatitis,Radiodermatite,XII,4,156,0.0054167,2,0,0,
+L59,Other disorders of skin and subcutaneous tissue related to radiation,Outras afecções da pele e do tecido subcutâneo relacionadas com a radiação,XII,4,7989,0.2774,48,0.0021389,0.44305,0.86228
+L60,Nail disorders,Afecções das unhas,XII,1,59896,2.0798,160,0.0014451,0.38893,-0.62484
+L62,Nail disorders in diseases classified elsewhere,Afecções das unhas em doenças classificadas em outra parte,XII,1,545,0.018924,14,0,0.31132,1
+L63,Alopecia areata,Alopécia areata,XII,4,2131,0.073994,35,0,0.47346,-1
+L64,Androgenic alopecia,Alopécia androgênica,XII,4,2199,0.076355,73,0.00012434,0.61158,1
+L65,Other nonscarring hair loss,Outras formas não cicatriciais da perda de cabelos ou pêlos,XII,4,3645,0.12656,114,0.0017157,0.71298,1
+L66,Cicatricial alopecia [scarring hair loss],"Alopécia cicatricial [perda de cabelos ou pêlos, cicatricial]",XII,4,3199,0.11108,82,0.0011389,0.631,-0.96753
+L68,Hypertrichosis,Hipertricose,XII,7,566,0.019653,5,0.00066769,0.077718,1
+L70,Acne,Acne,XII,4,91299,3.1701,48,1.0449e-06,0.63232,-0.50196
+L71,Rosacea,Rosácea,XII,4,2417,0.083925,56,0,0.74308,
+L72,Follicular cysts of skin and subcutaneous tissue,Cistos foliculares da pele e do tecido subcutâneo,XII,4,178561,6.2001,217,0.0044993,0.60052,-0.54219
+L73,Other follicular disorders,Outras afecções foliculares,XII,1,8554,0.29702,108,4.702e-05,0.68614,0.88928
+L74,Eccrine sweat disorders,Afecções das glândulas sudoríparas écrinas,XII,1,1597,0.055452,42,0,0.029755,-1
+L75,Apocrine sweat disorders,Afecções das glândulas sudoríparas apócrinas,XII,4,271,0.0094099,2,0,0,
+L80,Vitiligo,Vitiligo,XII,4,9652,0.33514,68,1.2539e-05,0.23989,0.66582
+L81,Other disorders of pigmentation,Outros transtornos da pigmentação,XII,4,9659,0.33539,155,0,0.73628,0.36289
+L82,Seborrhoeic keratosis,Ceratose seborréica,XII,4,54715,1.8999,283,1.5673e-05,0.66636,0.48404
+L83,Acanthosis nigricans,Acantose nigricans,XII,2,565,0.019618,6,0,0.56411,
+L84,Corns and callosities,Calos e calosidades,XII,4,28490,0.98925,141,0.00039079,0.71039,0.79842
+L85,Other epidermal thickening,Outras formas de espessamento epidérmico,XII,4,4878,0.16938,110,0,0.74628,-1
+L86,Keratoderma in diseases classified elsewhere,Ceratodermia em doenças classificadas em outra parte,XII,4,2753,0.095592,34,0.0014221,0.23442,0.66471
+L87,Transepidermal elimination disorders,Transtornos da eliminação transepidérmica,XII,2,420,0.014584,7,0,0.52935,
+L88,Pyoderma gangrenosum,Piodermite gangrenosa,XII,2,691,0.023993,17,0,0.68673,1
+L89,Decubitus ulcer and pressure area,Úlcera de decúbito,XII,3,12018,0.4173,159,0.0060771,0.61549,0.69309
+L90,Atrophic disorders of skin,Afecções atróficas da pele,XII,4,23066,0.80091,234,0.0030553,0.69463,0.71088
+L91,Hypertrophic disorders of skin,Afecções hipertróficas da pele,XII,4,20827,0.72317,107,0.00030093,0.53467,-0.39922
+L92,Granulomatous disorders of skin and subcutaneous tissue,Afecções granulomatosas da pele e do tecido subcutâneo,XII,4,14095,0.48942,83,0,0.56724,-0.6904
+L93,Lupus erythematosus,Lúpus eritematoso,XII,2,8162,0.28341,144,0.0034565,0.70556,0.97976
+L94,Other localized connective tissue disorders,Outras afecções localizadas do tecido conjuntivo,XII,4,13728,0.47667,80,5.2245e-06,0.68325,0.32313
+L95,"Vasculitis limited to skin, not elsewhere classified",Vasculite limitada a pele não classificadas em outra parte,XII,2,1614,0.056042,44,0,0.72201,
+L97,"Ulcer of lower limb, not elsewhere classified",Úlcera dos membros inferiores não classificada em outra parte,XII,2,27794,0.96508,253,0.010495,0.73158,-0.36658
+L98,"Other disorders of skin and subcutaneous tissue, not elsewhere classified",Outras afecções da pele e do tecido subcutâneo não classificadas em outra parte,XII,4,557980,19.375,475,0.01196,0.72475,-0.10894
+L99,Other disorders of skin and subcutaneous tissue in diseases classified elsewhere,Outras afecções da pele e do tecido subcutâneo em doenças classificadas em outra parte,XII,4,50540,1.7549,172,5.8514e-05,0.7623,0.45031
+M00,Pyogenic arthritis,Artrite piogênica,XIII,6,7789,0.27046,147,0.0021358,0.46159,-0.65351
+M01,Direct infections of joint in infectious and parasitic diseases classified elsewhere,Infecções diretas da articulação em doenças infecciosas e parasitárias classificadas em outra parte,XIII,6,5490,0.19063,118,0.00015569,0.50297,-0.66832
+M02,Reactive arthropathies,Artropatias reacionais,XIII,6,8517,0.29573,117,0,0.54166,0.31411
+M03,Postinfective and reactive arthropathies in diseases classified elsewhere,Artropatias pós-infecciosas e reacionais em doenças infecciosas classificadas em outra parte,XIII,6,2650,0.092015,53,7.3142e-05,0.6514,0.51067
+M05,Seropositive rheumatoid arthritis,Artrite reumatóide soro-positiva,XIII,6,99512,3.4553,267,0.0032444,0.68172,-0.68674
+M06,Other rheumatoid arthritis,Outras artrites reumatóides,XIII,6,99856,3.4673,331,0.0076079,0.61635,0.26985
+M07,Psoriatic and enteropathic arthropathies,Artropatias psoriásicas e enteropáticas,XIII,6,20746,0.72036,112,0.0042736,0.63886,0.89965
+M08,Juvenile arthritis,Artrite juvenil,XIII,6,12921,0.44865,200,0.0032663,0.7167,-0.42805
+M09,Juvenile arthritis in diseases classified elsewhere,Artrite juvenil em doenças classificadas em outra parte,XIII,3,2729,0.094758,50,0.00050991,0.55031,0.73652
+M10,Gout,Gota,XIII,6,16765,0.58213,259,0.0014451,0.68332,-0.78215
+M11,Other crystal arthropathies,Outras artropatias por deposição de cristais,XIII,6,6368,0.22111,104,3.8661e-05,0.34083,0.90197
+M12,Other specific arthropathies,Outras artropatias especificadas,XIII,6,38433,1.3345,203,2.0898e-06,0.57733,-0.11239
+M13,Other arthritis,Outras artrites,XIII,6,82171,2.8532,307,0.0021159,0.5439,-0.23218
+M14,Arthropathies in other diseases classified elsewhere,Artropatias em outras doenças classificadas em outra parte,XIII,6,13324,0.46265,205,0.0036561,0.6176,0.49572
+M15,Polyarthrosis,Poliartrose,XIII,6,66814,2.32,313,4.1796e-06,0.59041,-0.32173
+M16,Coxarthrosis [arthrosis of hip],Coxartrose [artrose do quadril],XIII,6,78120,2.7125,308,0.0040573,0.49082,0.28592
+M17,Gonarthrosis [arthrosis of knee],Gonartrose [artrose do joelho],XIII,6,449588,15.611,367,0.014997,0.50418,-0.47746
+M18,Arthrosis of first carpometacarpal joint,Artrose da primeira articulação carpometacarpiana,XIII,6,9717,0.3374,140,0,0.45071,0.83007
+M19,Other arthrosis,Outras artroses,XIII,6,337121,11.706,402,0.012249,0.55103,-0.63888
+M20,Acquired deformities of fingers and toes,Deformidades adquiridas dos dedos das mãos e dos pés,XIII,6,18597,0.64574,183,0.00017972,0.47365,0.78134
+M21,Other acquired deformities of limbs,Outras deformidades adquiridas dos membros,XIII,3,139111,4.8303,347,0.0082944,0.52317,0.77573
+M22,Disorders of patella,Transtornos da rótula [patela],XIII,6,51919,1.8028,166,0,0.31727,0.31951
+M23,Internal derangement of knee,Transtornos internos dos joelhos,XIII,6,268317,9.3167,233,0.0029382,0.31175,-0.046879
+M24,Other specific joint derangements,Outros transtornos articulares específicos,XIII,6,209813,7.2853,252,0.001397,0.38291,-0.068842
+M25,"Other joint disorders, not elsewhere classified",Outros transtornos articulares não classificados em outra parte,XIII,6,912220,31.675,556,0.0090206,0.65847,-0.53058
+M30,Polyarteritis nodosa and related conditions,Poliarterite nodosa e afecções correlatas,XIII,3,2552,0.088612,110,0,0.63926,0.13706
+M31,Other necrotizing vasculopathies,Outras vasculopatias necrotizantes,XIII,6,7163,0.24872,179,0.00012748,0.68407,-0.79586
+M32,Systemic lupus erythematosus,Lúpus eritematoso disseminado [sistêmico],XIII,2,45398,1.5763,255,0.0086977,0.74774,-0.53065
+M33,Dermatopolymyositis,Dermatopoliomiosite,XIII,3,5633,0.19559,138,0.0021441,0.6908,-0.30623
+M34,Systemic sclerosis,Esclerose sistêmica,XIII,2,10643,0.36955,205,0.0041994,0.75213,-0.085809
+M35,Other systemic involvement of connective tissue,Outras afecções sistêmicas do tecido conjuntivo,XIII,6,20533,0.71296,263,0.00021107,0.78318,-0.40681
+M36,Systemic disorders of connective tissue in diseases classified elsewhere,Doenças sistêmicas do tecido conjuntivo em doenças classificadas em outra parte,XIII,3,6488,0.22528,140,0.0051743,0.74145,0.68966
+M40,Kyphosis and lordosis,Cifose e lordose,XIII,6,21030,0.73022,166,0.00082442,0.45337,-0.60328
+M41,Scoliosis,Escoliose,XIII,6,70920,2.4625,183,0.0032423,0.48312,-0.5696
+M42,Spinal osteochondrosis,Osteocondrose da coluna vertebral,XIII,6,2063,0.071633,45,0,0.099554,1
+M43,Other deforming dorsopathies,Outras dorsopatias deformantes,XIII,6,40595,1.4096,264,0.0025401,0.60453,-0.12408
+M45,Ankylosing spondylitis,Espondilite ancilosante,XIII,6,26480,0.91946,105,0.00055902,0.48963,-0.27168
+M46,Other inflammatory spondylopathies,Outras espondilopatias inflamatórias,XIII,6,12773,0.44351,132,0.00030302,0.42448,0.038357
+M47,Spondylosis,Espondilose,XIII,6,38439,1.3347,237,8.3591e-05,0.5721,-0.55483
+M48,Other spondylopathies,Outras espondilopatias,XIII,6,14212,0.49348,178,0,0.47692,0.22093
+M49,Spondylopathies in diseases classified elsewhere,Espondilopatias em doenças classificadas em outra parte,XIII,6,5405,0.18768,82,0,0.56874,0.35149
+M50,Cervical disc disorders,Transtornos dos discos cervicais,XIII,6,64070,2.2247,275,0.0053519,0.50714,0.21817
+M51,Other intervertebral disc disorders,Outros transtornos de discos intervertebrais,XIII,6,284804,9.8892,359,0.0063404,0.52473,-0.75338
+M53,"Other dorsopathies, not elsewhere classified",Outras dorsopatias não classificadas em outra parte,XIII,6,59681,2.0723,241,0,0.45671,0.31003
+M54,Dorsalgia,Dorsalgia,XIII,6,2451115,85.109,517,0.077163,0.65205,-0.94912
+M60,Myositis,Miosite,XIII,6,6526,0.2266,124,0,0.65129,1
+M61,Calcification and ossification of muscle,Calcificação e ossificação do músculo,XIII,6,2849,0.098925,86,0,0.52114,1
+M62,Other disorders of muscle,Outros transtornos musculares,XIII,6,333698,11.587,384,0.004912,0.57358,-0.37042
+M63,Disorders of muscle in diseases classified elsewhere,Transtornos de músculo em doenças classificadas em outra parte,XIII,3,20373,0.70741,251,0.0027125,0.61545,-0.67052
+M65,Synovitis and tenosynovitis,Sinovite e tenossinovite,XIII,6,220080,7.6418,346,0.010833,0.51829,-0.48358
+M66,Spontaneous rupture of synovium and tendon,Ruptura espontânea de sinóvia e de tendão,XIII,6,13555,0.47067,108,0.0019268,0.16297,0.80542
+M67,Other disorders of synovium and tendon,Outros transtornos das sinóvias e dos tendões,XIII,6,48964,1.7002,176,0,0.33904,0.33002
+M68,Disorders of synovium and tendon in diseases classified elsewhere,Transtorno de sinóvias e de tendões em doenças classificadas em outra parte,XIII,6,3860,0.13403,132,0,0.66998,1
+M70,"Soft tissue disorders related to use, overuse and pressure","Transtornos dos tecidos moles relacionados com o uso, uso excessivo e pressão",XIII,6,81109,2.8163,237,5.2245e-06,0.32739,0.45924
+M71,Other bursopathies,Outras bursopatias,XIII,6,33284,1.1557,247,0.00011076,0.55985,0.5825
+M72,Fibroblastic disorders,Transtornos fibroblásticos,XIII,6,55104,1.9134,235,0,0.38937,0.54164
+M73,Soft tissue disorders in diseases classified elsewhere,Transtornos dos tecidos moles em doenças classificadas em outra parte,XIII,6,7871,0.2733,111,0,0.72356,0.093675
+M75,Shoulder lesions,Lesões do ombro,XIII,6,754129,26.185,338,0.012259,0.4654,-0.74841
+M76,"Enthesopathies of lower limb, excluding foot","Entesopatias dos membros inferiores, excluindo pé",XIII,6,67923,2.3585,207,0,0.35412,0.22659
+M77,Other enthesopathies,Outras entesopatias,XIII,6,213244,7.4044,271,0.0014252,0.38752,-0.83424
+M79,"Other soft tissue disorders, not elsewhere classified","Outros transtornos dos tecidos moles, não classificados em outra parte",XIII,6,957868,33.26,699,0.073971,0.75541,-0.36722
+M80,Osteoporosis with pathological fracture,Osteoporose com fratura patológica,XIII,2,47928,1.6642,392,0.0016676,0.77005,-0.07625
+M81,Osteoporosis without pathological fracture,Osteoporose sem fratura patológica,XIII,2,532936,18.505,441,0.034574,0.75417,-0.80563
+M82,Osteoporosis in diseases classified elsewhere,Osteoporose em doenças classificadas em outra parte,XIII,2,12319,0.42775,234,0.0029079,0.75427,0.017696
+M83,Adult osteomalacia,Osteomalácia do adulto,XIII,6,2817,0.097814,68,0.00033437,0.58116,-0.43853
+M84,Disorders of continuity of bone,Transtornos da continuidade do osso,XIII,6,83856,2.9117,175,3.2392e-05,0.34259,-0.64445
+M85,Other disorders of bone density and structure,Outros transtornos da densidade e da estrutura ósseas,XIII,3,31758,1.1027,311,0.00057574,0.76584,0.12021
+M86,Osteomyelitis,Osteomielite,XIII,6,18921,0.65699,221,6.2694e-06,0.6914,0.61332
+M87,Osteonecrosis,Osteonecrose,XIII,6,6716,0.2332,146,1.0449e-06,0.48351,0.96668
+M88,Paget disease of bone [osteitis deformans],Doença de Paget do osso (osteíte deformante),XIII,6,1814,0.062987,56,0,0.67714,-0.23604
+M89,Other disorders of bone,Outros transtornos ósseos,XIII,6,34051,1.1823,333,0.0029299,0.71716,0.014762
+M90,Osteopathies in diseases classified elsewhere,Osteopatias em doenças classificadas em outra parte,XIII,6,2343,0.081355,88,1.0449e-05,0.58166,-0.47584
+M91,Juvenile osteochondrosis of hip and pelvis,Osteocondrose juvenil do quadril e da pelve,XIII,6,3742,0.12993,86,4.1796e-06,0.39885,0.73868
+M92,Other juvenile osteochondrosis,Outras osteocondroses juvenis,XIII,6,4469,0.15518,77,0.00080666,0.34173,0.74768
+M93,Other osteochondropathies,Outras osteocondropatias,XIII,6,10752,0.37334,115,0,0.36917,1
+M94,Other disorders of cartilage,Outros transtornos das cartilagens,XIII,6,11486,0.39882,133,0,0.41479,-0.30765
+M95,Other acquired deformities of musculoskeletal system and connective tissue,Outras deformidades adquiridas do sistema osteomuscular e do tecido conjuntivo,XIII,6,43079,1.4958,254,0.0020804,0.58241,0.11876
+M96,"Postprocedural musculoskeletal disorders, not elsewhere classified",Transtornos osteomusculares pós-procedimentos não classificados em outra parte,XIII,6,211268,7.3358,250,0.0072536,0.5268,0.10455
+M99,"Biomechanical lesions, not elsewhere classified",Lesões biomecânicas não classificadas em outra parte,XIII,6,442835,15.376,399,0.0055452,0.58065,-0.31633
+N00,Acute nephritic syndrome,Síndrome nefrítica aguda,XIV,2,12354,0.42896,45,0,0.72032,0.68165
+N01,Rapidly progressive nephritic syndrome,Síndrome nefrítica rapidamente progressiva,XIV,2,851,0.029549,14,0,0.59452,
+N02,Recurrent and persistent haematuria,Hematúria recidivante e persistente,XIV,5,16576,0.57556,129,8.7771e-05,0.67268,-0.1328
+N03,Chronic nephritic syndrome,Síndrome nefrítica crônica,XIV,7,5525,0.19184,95,0.0074867,0.79254,-0.77241
+N04,Nephrotic syndrome,Síndrome nefrótica,XIV,2,14057,0.4881,112,0.0038337,0.69099,-0.69742
+N05,Unspecified nephritic syndrome,Síndrome nefrítica não especificada,XIV,2,471,0.016354,9,0,0.39537,
+N06,Isolated proteinuria with specified morphological lesion,Proteinúria isolada com lesão morfológica especificada,XIV,2,1044,0.03625,38,0.0005005,0.64698,-0.8273
+N07,"Hereditary nephropathy, not elsewhere classified",Nefropatia hereditária não classificada em outra parte,XIV,2,2259,0.078439,16,0,0.48826,0.33094
+N08,Glomerular disorders in diseases classified elsewhere,Transtornos glomerulares em doenças classificadas em outra parte,XIV,2,843,0.029271,32,0.00058932,0.6349,1
+N10,Acute tubulo-interstitial nephritis,Nefrite túbulo-intersticial aguda,XIV,1,4793,0.16643,68,0,0.4951,-1
+N11,Chronic tubulo-interstitial nephritis,Nefrite túbulo-intersticial crônica,XIV,1,16516,0.57348,144,0,0.69591,0.47691
+N12,"Tubulo-interstitial nephritis, not specified as acute or chronic",Nefrite túbulo-intersticial não especificada se aguda ou crônica,XIV,2,2432,0.084446,20,0,0.70238,1
+N13,Obstructive and reflux uropathy,Uropatia obstrutiva e por refluxo,XIV,5,25783,0.89526,151,0.006006,0.5627,-0.13795
+N14,Drug- and heavy-metal-induced tubulo-interstitial and tubular conditions,Afecções tubulares e túbulo-intersticiais induzidas por drogas ou metais pesados,XIV,2,205,0.0071182,3,0,0.61875,
+N15,Other renal tubulo-interstitial diseases,Outras doenças renais túbulo-intersticiais,XIV,2,1203,0.041771,25,0,0.64535,-0.81292
+N16,Renal tubulo-interstitial disorders in diseases classified elsewhere,Transtornos renais túbulo-intersticiais em doenças classificadas em outra parte,XIV,2,516,0.017917,9,0,0.67003,1
+N17,Acute renal failure,Insuficiência renal aguda,XIV,2,11316,0.39292,165,0.00033437,0.71401,0.13377
+N18,Chronic kidney disease,Insuficiência renal crônica,XIV,2,259653,9.0159,395,0.034572,0.64823,-0.68784
+N19,Unspecified kidney failure,Insuficiência renal não especificada,XIV,2,5124,0.17792,118,5.2245e-06,0.53489,0.64785
+N20,Calculus of kidney and ureter,Calculose do rim e do ureter,XIV,5,433050,15.037,294,0.01316,0.66647,-0.78967
+N21,Calculus of lower urinary tract,Calculose do trato urinário inferior,XIV,5,19968,0.69334,107,0,0.58953,0.15487
+N22,Calculus of urinary tract in diseases classified elsewhere,Calculose do trato urinário inferior em doenças classificadas em outra parte,XIV,5,5888,0.20445,100,9.404e-06,0.65872,0.97703
+N23,Unspecified renal colic,Cólica nefrética não especificada,XIV,1,175195,6.0832,313,0.00012643,0.60353,-0.77241
+N25,Disorders resulting from impaired renal tubular function,Transtornos resultantes de função renal tubular alterada,XIV,2,14495,0.50331,114,0.00028317,0.53604,1
+N26,Unspecified contracted kidney,"Rim contraído, não especificado",XIV,5,810,0.028125,15,0,0.44608,
+N27,Small kidney of unknown cause,Hipoplasia renal de causa desconhecida,XIV,5,513,0.017813,6,0,0.62214,
+N28,"Other disorders of kidney and ureter, not elsewhere classified",Outros transtornos do rim e do ureter não classificado em outra parte,XIV,5,42862,1.4883,196,0.00060395,0.71632,-0.14845
+N29,Other disorders of kidney and ureter in diseases classified elsewhere,Outros transtornos do rim e do ureter em doenças classificadas em outra parte,XIV,1,3074,0.10674,86,0,0.64312,-0.2398
+N30,Cystitis,Cistite,XIV,1,156047,5.4184,430,3.6571e-05,0.53287,-0.67176
+N31,"Neuromuscular dysfunction of bladder, not elsewhere classified",Disfunções neuromusculares da bexiga não classificados em outra parte,XIV,3,23007,0.79887,359,0.022059,0.73739,0.56413
+N32,Other disorders of bladder,Outros transtornos da bexiga,XIV,5,40728,1.4142,372,0.015012,0.79345,0.53768
+N33,Bladder disorders in diseases classified elsewhere,Transtornos da bexiga em doenças classificadas em outra parte,XIV,5,3186,0.11063,72,0,0.62113,1
+N34,Urethritis and urethral syndrome,Uretrite e síndrome uretral,XIV,1,14630,0.50799,135,0.00098638,0.43747,0.73548
+N35,Urethral stricture,Estenose da uretra,XIV,5,7259,0.25205,111,0.0028964,0.48582,-0.63648
+N36,Other disorders of urethra,Outros transtornos da uretra,XIV,5,2110,0.073265,46,0.0012842,0.44738,1
+N37,Urethral disorders in diseases classified elsewhere,Transtornos da uretra em doenças classificadas em outra parte,XIV,5,1763,0.061216,23,0,0.74537,1
+N39,Other disorders of urinary system,Outros transtornos do trato urinário,XIV,1,601860,20.898,628,0.11538,0.64154,-0.52902
+N40,Hyperplasia of prostate,Hiperplasia da próstata,XIV,5,113919,3.9556,365,0.044552,0.73001,-0.56624
+N41,Inflammatory diseases of prostate,Doenças inflamatórias da próstata,XIV,5,19005,0.6599,166,0.00040855,0.6972,-0.81112
+N42,Other disorders of prostate,Outras afecções da próstata,XIV,5,19005,0.6599,151,0,0.58303,-0.22337
+N43,Hydrocele and spermatocele,Hidrocele e espermatocele,XIV,5,8538,0.29646,72,0.0014712,0.3891,0.58555
+N44,Torsion of testis,Torção do testículo,XIV,5,6478,0.22493,41,0,0.39138,-1
+N45,Orchitis and epididymitis,Orquite e epididimite,XIV,5,12251,0.42539,101,0.00066978,0.50651,-0.90127
+N46,Male infertility,Infertilidade masculina,XIV,5,2045,0.071008,7,0,0.61432,
+N47,"Redundant prepuce, phimosis and paraphimosis","Hipertrofia do prepúcio, fimose e parafimose",XIV,1,32982,1.1452,126,0.00039601,0.48797,0.78178
+N48,Other disorders of penis,Outros transtornos do pênis,XIV,1,17960,0.62362,180,0.0020846,0.48264,-0.05013
+N49,"Inflammatory disorders of male genital organs, not elsewhere classified","Transtornos inflamatórios de órgãos genitais masculinos, não classificados em outra parte",XIV,5,6658,0.23118,48,0,0.31268,-1
+N50,Other disorders of male genital organs,Outros transtornos dos órgãos genitais masculinos,XIV,5,8483,0.29455,56,0,0.43268,
+N51,Disorders of male genital organs in diseases classified elsewhere,Transtornos dos órgãos genitais masculinos em doenças classificadas em outra parte,XIV,5,15060,0.52292,130,0.0012831,0.54149,-0.45521
+N60,Benign mammary dysplasia,Displasias mamárias benignas,XIV,4,136344,4.7342,170,0.012799,0.57561,-0.35809
+N61,Inflammatory disorders of breast,Transtornos inflamatórios da mama,XIV,4,19076,0.66237,91,0.0041117,0.55148,0.2819
+N62,Hypertrophy of breast,Hipertrofia da mama,XIV,4,9901,0.34379,70,0,0.66242,-0.33613
+N63,Unspecified lump in breast,Nódulo mamário não especificado,XIV,4,287982,9.9995,266,0.0093288,0.7257,-0.77636
+N64,Other disorders of breast,Outras doenças da mama,XIV,4,263944,9.1648,223,0.0036759,0.70088,-0.66603
+N70,Salpingitis and oophoritis,Salpingite e ooforite,XIV,7,1459,0.05066,11,0,0.74163,-1
+N71,"Inflammatory disease of uterus, except cervix","Doença inflamatória do útero, exceto o colo",XIV,7,6065,0.21059,52,0,0.34832,-1
+N72,Inflammatory disease of cervix uteri,Doença inflamatória do colo do útero,XIV,7,64649,2.2448,71,0,0.21259,0.79984
+N73,Other female pelvic inflammatory diseases,Outras doenças inflamatórias pélvicas femininas,XIV,7,10198,0.3541,91,0.0004608,0.74409,-0.35969
+N74,Female pelvic inflammatory disorders in diseases classified elsewhere,Transtornos inflamatórios da pelve feminina em doenças classificadas em outra parte,XIV,7,1382,0.047987,31,0,0.6055,1
+N75,Diseases of Bartholin gland,Doenças da glândula de Bartholin,XIV,1,7367,0.2558,63,0.00046184,0.46075,-1
+N76,Other inflammation of vagina and vulva,Outras afecções inflamatórias da vagina e da vulva,XIV,7,29744,1.0328,247,0.0033175,0.65799,0.34199
+N77,Vulvovaginal ulceration and inflammation in diseases classified elsewhere,Ulceração e inflamação vulvovaginais em doenças classificadas em outra parte,XIV,7,7331,0.25455,136,0,0.63791,-0.31375
+N80,Endometriosis,Endometriose,XIV,7,35953,1.2484,135,6.5828e-05,0.59175,-0.11356
+N81,Female genital prolapse,Prolapso genital feminino,XIV,7,13676,0.47487,180,1.4628e-05,0.84656,0.4167
+N82,Fistulae involving female genital tract,Fístulas do trato genital feminino,XIV,7,1350,0.046876,46,0,0.56838,1
+N83,"Noninflammatory disorders of ovary, fallopian tube and broad ligament","Transtornos não-inflamatórios do ovário, da trompa de Falópio e do ligamento largo",XIV,7,25483,0.88484,142,0.0023259,0.60346,-0.48289
+N84,Polyp of female genital tract,Pólipo do trato genital feminino,XIV,7,51532,1.7893,142,0.002165,0.5429,-0.18784
+N85,"Other noninflammatory disorders of uterus, except cervix","Outros transtornos não-inflamatórios do útero, exceto do colo do útero",XIV,7,25084,0.87098,132,2.0898e-06,0.60383,0.39124
+N86,Erosion and ectropion of cervix uteri,Erosão e ectrópio do colo do útero,XIV,7,6989,0.24268,40,0,0.29067,-0.66603
+N87,Dysplasia of cervix uteri,Displasia do colo do útero,XIV,7,242116,8.4069,116,0.01474,0.24248,-0.98219
+N88,Other noninflammatory disorders of cervix uteri,Outros transtornos não-inflamatórios do colo do útero,XIV,7,20041,0.69588,67,1.1494e-05,0.30928,0.1754
+N89,Other noninflammatory disorders of vagina,Outros transtornos não-inflamatórios da vagina,XIV,7,14729,0.51143,127,0.0014085,0.45718,-0.68827
+N90,Other noninflammatory disorders of vulva and perineum,Outros transtornos não-inflamatórios da vulva e do períneo,XIV,7,24914,0.86508,142,0.0021786,0.57073,-0.69248
+N91,"Absent, scanty and rare menstruation","Menstruação ausente, escassa e pouco freqüente",XIV,7,9990,0.34688,120,0,0.70383,-0.9801
+N92,"Excessive, frequent and irregular menstruation","Menstruação excessiva, freqüente e irregular",XIV,1,37690,1.3087,224,0.014957,0.72336,-0.97225
+N93,Other abnormal uterine and vaginal bleeding,Outros sangramentos anormais do útero e da vagina,XIV,7,54706,1.8995,243,0.030667,0.65076,-0.059108
+N94,Pain and other conditions associated with female genital organs and menstrual cycle,Dor e outras afecções associadas com os órgãos genitais femininos e com o ciclo menstrual,XIV,1,38661,1.3424,207,0,0.60048,-0.90895
+N95,Menopausal and other perimenopausal disorders,Transtornos da menopausa e da perimenopausa,XIV,2,65349,2.2691,353,0.0096976,0.82578,-0.8113
+N96,Habitual aborter,Abortamento habitual,XIV,7,2104,0.073057,25,4.493e-05,0.29612,1
+N97,Female infertility,Infertilidade feminina,XIV,7,5537,0.19226,43,0,0.36014,0.052524
+N98,Complications associated with artificial fertilization,Complicações associadas à fecundação artificial,XIV,2,377,0.01309,13,0,0.56778,
+N99,"Postprocedural disorders of genitourinary system, not elsewhere classified",Transtornos do trato geniturinário pós-procedimentos não classificados em outra parte,XIV,5,6352,0.22056,75,0.00054334,0.1827,0.67209
+O00,Ectopic pregnancy,Gravidez ectópica,XV,7,13130,0.45591,58,0.000419,0.47474,-0.029831
+O01,Hydatidiform mole,Mola hidatiforme,XV,7,3612,0.12542,14,2.2988e-05,0.03056,-0.93734
+O02,Other abnormal products of conception,Outros produtos anormais da concepção,XV,7,14639,0.50831,42,0.00061335,0.074004,-0.40406
+O03,Spontaneous abortion,Aborto espontâneo,XV,7,18216,0.63251,60,0.0014451,0.14087,-0.33587
+O04,Medical abortion,Aborto por razões médicas e legais,XV,1,536,0.018611,2,0,0.37358,
+O05,Other abortion,Outros tipos de aborto,XV,7,2704,0.09389,9,0,0.10874,-1
+O06,Unspecified abortion,Aborto não especificado,XV,7,8566,0.29743,41,0,0.15309,0.33487
+O08,Complications following abortion and ectopic and molar pregnancy,Complicações conseqüentes a aborto e gravidez ectópica ou molar,XV,7,468,0.01625,3,0,0.24893,1
+O10,"Pre-existing hypertension complicating pregnancy, childbirth and the puerperium","Hipertensão pré-existente complicando a gravidez, o parto e o puerpério",XV,7,3614,0.12549,46,0.0034513,0.15324,-0.28791
+O11,Pre-eclampsia superimposed on chronic hypertension,Distúrbio hipertensivo pré-existente com proteinúria superposta,XV,2,180,0.0062501,1,0,0,
+O12,Gestational [pregnancy-induced] oedema and proteinuria without hypertension,"Edema e proteinúria gestacionais [induzidos pela gravidez], sem hipertensão",XV,5,989,0.034341,11,0,0.61418,-1
+O13,Gestational [pregnancy-induced] hypertension,Hipertensão gestacional [induzida pela gravidez] sem proteinúria significativa,XV,7,4914,0.17063,33,0,0.087665,-0.27579
+O14,Pre-eclampsia,Hipertensão gestacional [induzida pela gravidez] com proteinúria significativa,XV,7,4272,0.14834,38,0,0.1327,0.50867
+O16,Unspecified maternal hypertension,Hipertensão materna não especificada,XV,7,2789,0.096842,25,1.1494e-05,0.056106,-0.20189
+O20,Haemorrhage in early pregnancy,Hemorragia do início da gravidez,XV,7,47239,1.6403,103,0.0256,0.23954,-0.99527
+O21,Excessive vomiting in pregnancy,Vômitos excessivos na gravidez,XV,7,6218,0.21591,91,0,0.5086,-0.88975
+O22,Venous complications and haemorrhoids in pregnancy,Complicações venosas na gravidez,XV,7,1757,0.061008,12,0,0.49388,0.19241
+O23,Infections of genitourinary tract in pregnancy,Infecções do trato geniturinário na gravidez,XV,7,9122,0.31674,82,0.007192,0.35888,-0.67901
+O24,Diabetes mellitus in pregnancy,Diabetes mellitus na gravidez,XV,7,12073,0.41921,83,0.0078315,0.32441,0.14042
+O26,Maternal care for other conditions predominantly related to pregnancy,Assistência materna por outras complicações ligadas predominantemente à gravidez,XV,7,25215,0.87553,53,9.822e-05,0.1788,-0.26746
+O28,Abnormal findings on antenatal screening of mother,"Achados anormais do rastreamento [""screening""] antenatal da mãe",XV,7,538,0.018681,4,0,0.20533,-1
+O29,Complications of anaesthesia during pregnancy,Complicações de anestesia administrada durante a gravidez,XV,1,368,0.012778,6,0,0.25133,
+O30,Multiple gestation,Gestação múltipla,XV,7,2889,0.10031,22,2.4033e-05,0.062777,-0.83548
+O31,Complications specific to multiple gestation,Complicações específicas de gestação múltipla,XV,1,205,0.0071182,3,0,0,
+O32,Maternal care for known or suspected malpresentation of fetus,"Assistência prestada à mãe por motivo de apresentação anormal, conhecida ou suspeitada, do feto",XV,7,4307,0.14955,15,0,0.71374,1
+O33,Maternal care for known or suspected disproportion,Assistência prestada à mãe por uma desproporção conhecida ou suspeita,XV,7,483,0.016771,1,0,0,
+O34,Maternal care for known or suspected abnormality of pelvic organs,"Assistência prestada à mãe por anormalidade, conhecida ou suspeita, dos órgãos pélvicos maternos",XV,7,2053,0.071286,14,0,0.020398,0.050802
+O35,Maternal care for known or suspected fetal abnormality and damage,"Assistência prestada à mãe por anormalidade e lesão fetais, conhecidas ou suspeitadas",XV,7,1852,0.064306,18,0.0094855,0.49896,-0.99205
+O36,Maternal care for other known or suspected fetal problems,Assistência prestada à mãe por outros problemas fetais conhecidos ou suspeitados,XV,7,3317,0.11518,26,0.00049528,0.1393,0.85501
+O40,Polyhydramnios,Polihidrâmnio,XV,7,642,0.022292,2,0,0,
+O41,Other disorders of amniotic fluid and membranes,Outros transtornos das membranas e do líquido amniótico,XV,7,5349,0.18573,30,0.00037512,0.056173,0.67644
+O42,Premature rupture of membranes,Ruptura prematura de membranas,XV,7,7783,0.27025,31,0,0.047546,0.42739
+O43,Placental disorders,Transtornos da placenta,XV,7,4348,0.15097,24,3.6571e-05,0.13547,1
+O44,Placenta praevia,Placenta prévia,XV,7,826,0.028681,6,0,0,1
+O45,Premature separation of placenta [abruptio placentae],Descolamento prematuro da placenta [abruptio placentae],XV,7,820,0.028473,4,0,0.19506,1
+O47,False labour,Falso trabalho de parto,XV,7,13693,0.47546,63,0.0058117,0.12985,0.058524
+O48,Prolonged pregnancy,Gravidez prolongada,XV,7,4451,0.15455,16,0,0.032947,1
+O60,Preterm labour and delivery,Trabalho de parto pré-termo,XV,7,3816,0.1325,47,0,0.36864,0.83489
+O62,Abnormalities of forces of labour,Anormalidades da contração uterina,XV,7,8784,0.305,52,0,0.16803,0.36355
+O63,Long labour,Trabalho de parto prolongado,XV,1,337,0.011702,1,0,0,
+O64,Obstructed labour due to malposition and malpresentation of fetus,Obstrução do trabalho de parto devida à má-posição ou má-apresentação do feto,XV,7,363,0.012604,3,0,0,1
+O66,Other obstructed labour,Outras formas de obstrução do trabalho de parto,XV,7,250,0.0086807,2,0,0,0.68387
+O68,Labour and delivery complicated by fetal stress [distress],Trabalho de parto e parto complicados por sofrimento fetal,XV,7,1270,0.044098,1,0,0,
+O71,Other obstetric trauma,Outros traumatismos obstétricos,XV,6,3949,0.13712,13,0.00052245,0.68282,1
+O72,Postpartum haemorrhage,Hemorragia pós-parto,XV,7,577,0.020035,1,0,0,1
+O73,"Retained placenta and membranes, without haemorrhage","Retenção da placenta e das membranas, sem hemorragias",XV,7,998,0.034653,1,0,0,
+O74,Complications of anaesthesia during labour and delivery,Complicações de anestesia durante o trabalho de parto e o parto,XV,1,253,0.0087848,1,0,0,
+O75,"Other complications of labour and delivery, not elsewhere classified",Outras complicações do trabalho de parto e do parto não classificadas em outra parte,XV,7,587,0.020382,2,0,0,
+O80,Single spontaneous delivery,Parto único espontâneo,XV,7,31553,1.0956,68,0.0059632,0.12511,0.70019
+O82,Single delivery by caesarean section,Parto único por cesariana,XV,7,10280,0.35695,53,0.0011149,0.11968,0.96148
+O85,Puerperal sepsis,Infecção puerperal,XV,7,706,0.024514,12,0,0.10121,1
+O86,Other puerperal infections,Outras infecções puerperais,XV,7,1655,0.057466,30,0,0.33981,0.98812
+O87,Venous complications and haemorrhoids in the puerperium,Complicações venosas no puerpério,XV,1,221,0.0076737,1,0,0,
+O89,Complications of anaesthesia during the puerperium,Complicações da anestesia administrada durante o puerpério,XV,1,418,0.014514,1,0,0,
+O90,"Complications of the puerperium, not elsewhere classified",Complicações do puerpério não classificadas em outra parte,XV,7,2452,0.08514,29,3.1347e-05,0.11662,1
+O91,Infections of breast associated with childbirth,Infecções mamárias associadas ao parto,XV,7,4018,0.13952,62,0.00284,0.63212,1
+O92,Other disorders of breast and lactation associated with childbirth,Outras afecções da mama e da lactação associadas ao parto,XV,7,5830,0.20243,31,0.00028526,0.22525,0.99399
+O98,"Maternal infectious and parasitic diseases classifiable elsewhere but complicating pregnancy, childbirth and the puerperium","Doenças infecciosas e parasitárias maternas classificáveis em outra parte mas que compliquem a gravidez, o parto e o puerpério",XV,7,2452,0.08514,15,0.0020208,0.14637,-0.85991
+O99,"Other maternal diseases classifiable elsewhere but complicating pregnancy, childbirth and the puerperium","Outras doenças da mãe, classificadas em outra parte, mas que complicam a gravidez o parto e o puerpério",XV,7,26984,0.93696,71,0.0019926,0.29653,-0.97024
+P00,Fetus and newborn affected by maternal conditions that may be unrelated to present pregnancy,"Feto e recém-nascido afetados por afecções maternas, não obrigatoriamente relacionadas com a gravidez atual",XVI,3,339,0.011771,4,0,0.25129,-1
+P02,"Fetus and newborn affected by complications of placenta, cord and membranes","Feto e recém-nascido afetados por complicações da placenta, do cordão umbilical e das membranas",XVI,3,334,0.011597,3,0,0.38432,-1
+P03,Fetus and newborn affected by other complications of labour and delivery,Feto e recém-nascido afetados por outras complicações do trabalho de parto e do parto,XVI,3,282,0.0097918,1,0,0,
+P05,Slow fetal growth and fetal malnutrition,Crescimento fetal retardado e desnutrição fetal,XVI,7,2822,0.097987,34,0.0011786,0.65539,-0.82935
+P07,"Disorders related to short gestation and low birth weight, not elsewhere classified",Transtornos relacionados com a gestação de curta duração e peso baixo ao nascer não classificados em outra parte,XVI,3,25353,0.88032,159,0.011898,0.34763,-0.95312
+P10,Intracranial laceration and haemorrhage due to birth injury,Laceração intracraniana e hemorragia devidas a traumatismo de parto,XVI,3,192,0.0066668,1,0,0,
+P11,Other birth injuries to central nervous system,Outros traumatismos de parto do sistema nervoso central,XVI,3,759,0.026355,38,0.00010553,0.064597,
+P13,Birth injury to skeleton,Lesões do esqueleto devidas a traumatismo de parto,XVI,3,553,0.019202,27,0.00057051,0.084935,-0.53944
+P14,Birth injury to peripheral nervous system,Lesões ao nascer do sistema nervoso periférico,XVI,3,2504,0.086946,71,0.0002351,0.23847,-0.98647
+P15,Other birth injuries,Outros traumatismos de parto,XVI,8,178,0.0061806,1,0,0,
+P20,Intrauterine hypoxia,Hipóxia intra-uterina,XVI,3,505,0.017535,19,0,0.017609,
+P21,Birth asphyxia,Asfixia ao nascer,XVI,3,2548,0.088473,68,0.0019027,0.068424,0.90824
+P22,Respiratory distress of newborn,Desconforto (angústia) respiratório(a) do recém-nascido,XVI,3,714,0.024792,3,0,0.18796,
+P23,Congenital pneumonia,Pneumonia congênita,XVI,1,162,0.0056251,1,0,0,
+P24,Neonatal aspiration syndromes,Síndrome de aspiração neonatal,XVI,1,361,0.012535,8,0,0,-1
+P27,Chronic respiratory disease originating in the perinatal period,Doença respiratória crônica originada no período perinatal,XVI,3,620,0.021528,30,0,0.58234,
+P28,Other respiratory conditions originating in the perinatal period,Outras afecções respiratórias originadas no período perinatal,XVI,3,650,0.02257,3,0,0.20521,-1
+P35,Congenital viral diseases,Doenças virais congênitas,XVI,3,878,0.030487,14,0,0.28446,
+P37,Other congenital infectious and parasitic diseases,Outras doenças infecciosas e parasitárias congênitas,XVI,2,3305,0.11476,30,3.5526e-05,0.73061,-0.84742
+P38,Omphalitis of newborn with or without mild haemorrhage,Onfalite do recém-nascido com ou sem hemorragia leve,XVI,1,187,0.0064931,4,0,0,-1
+P39,Other infections specific to the perinatal period,Outras infecções específicas do período perinatal,XVI,1,1690,0.058681,36,0,0.57133,-1
+P52,Intracranial nontraumatic haemorrhage of fetus and newborn,Hemorragia intracraniana não-traumática do feto e do recém-nascido,XVI,3,339,0.011771,2,0,0,
+P58,Neonatal jaundice due to other excessive haemolysis,Icterícia neonatal devida a outras hemólises excessivas,XVI,1,341,0.01184,5,0,0,-1
+P59,Neonatal jaundice from other and unspecified causes,Icterícia neonatal devida a outras causas e às não especificadas,XVI,1,5628,0.19542,43,0.0028891,0.1771,-1
+P61,Other perinatal haematological disorders,Outros transtornos hematológicos perinatais,XVI,3,319,0.011077,3,0,0.39697,-1
+P72,Other transitory neonatal endocrine disorders,Outros transtornos endócrinos transitórios do período neonatal,XVI,2,8569,0.29754,79,0.00035631,0.65578,-0.8934
+P74,Other transitory neonatal electrolyte and metabolic disturbances,Outros distúrbios eletrolíticos e metabólicos transitórios do período neonatal,XVI,1,358,0.012431,6,0,0,-1
+P77,Necrotizing enterocolitis of fetus and newborn,Enterocolite necrotizante do feto e do recém-nascido,XVI,5,362,0.01257,16,0,0.074153,-1
+P78,Other perinatal digestive system disorders,Outros transtornos do aparelho digestivo do período perinatal,XVI,1,479,0.016632,17,0,0,
+P83,Other conditions of integument specific to fetus and newborn,Outras afecções comprometendo o tegumento específicas do feto e do recém-nascido,XVI,5,554,0.019236,11,0,0.51916,-1
+P90,Convulsions of newborn,Convulsões do recém-nascido,XVI,3,289,0.010035,4,0,0.088098,-1
+P91,Other disturbances of cerebral status of newborn,Outros distúrbios da função cerebral do recém-nascido,XVI,3,625,0.021702,22,0,0.010283,
+P92,Feeding problems of newborn,Problemas de alimentação do recém-nascido,XVI,1,3928,0.13639,35,0,0.23753,-1
+P94,Disorders of muscle tone of newborn,Transtornos do tônus muscular do recém-nascido,XVI,3,8911,0.30941,117,0.00017972,0.13156,-0.4911
+P95,Fetal death of unspecified cause,Morte fetal de causa não especificada,XVI,7,675,0.023438,2,0,0,
+P96,Other conditions originating in the perinatal period,Outras afecções originadas no período perinatal,XVI,1,2374,0.082432,1,0,0,
+Q00,Anencephaly and similar malformations,Anencefalia e malformações similares,XVII,3,1108,0.038473,8,0,0.23445,
+Q01,Encephalocele,Encefalocele,XVII,3,916,0.031806,42,0.0019236,0.012999,
+Q02,Microcephaly,Microcefalia,XVII,3,3469,0.12045,84,0.0032716,0.077209,-1
+Q03,Congenital hydrocephalus,Hidrocefalia congênita,XVII,3,3356,0.11653,101,0.00010867,0.093445,-0.22536
+Q04,Other congenital malformations of brain,Outras malformações congênitas do cérebro,XVII,3,4408,0.15306,128,0.0013375,0.21124,-0.45323
+Q05,Spina bifida,Espinha bífida,XVII,3,12440,0.43195,180,0.010514,0.21535,-0.69483
+Q06,Other congenital malformations of spinal cord,Outras malformações congênitas da medula espinhal,XVII,3,677,0.023507,24,0,0.40015,1
+Q07,Other congenital malformations of nervous system,Outras malformações congênitas do sistema nervoso,XVII,3,1856,0.064445,53,0,0.10869,1
+Q10,"Congenital malformations of eyelid, lacrimal apparatus and orbit","Malformações congênitas das pálpebras, do aparelho lacrimal e da órbita",XVII,2,3264,0.11333,35,0.0011431,0.4544,-1
+Q11,"Anophthalmos, microphthalmos and macrophthalmos","Anoftalmia, microftalmia e macroftalmia",XVII,2,469,0.016285,8,0,0.47836,1
+Q12,Congenital lens malformations,Malformações congênitas do cristalino,XVII,2,1214,0.042153,18,0,0.38767,
+Q13,Congenital malformations of anterior segment of eye,Malformações congênitas da câmara anterior do olho,XVII,2,274,0.009514,5,0,0,
+Q15,Other congenital malformations of eye,Outras malformações congênitas do olho,XVII,2,1045,0.036285,13,0,0.44712,-0.31781
+Q16,Congenital malformations of ear causing impairment of hearing,Malformações congênitas do ouvido causando comprometimento da audição,XVII,3,282,0.0097918,2,0,0,
+Q17,Other congenital malformations of ear,Outras malformações congênitas da orelha,XVII,10,2779,0.096494,14,0,0.74059,
+Q18,Other congenital malformations of face and neck,Outras malformações congênitas da face e do pescoço,XVII,10,5349,0.18573,37,0.0093027,0.40851,0.77498
+Q20,Congenital malformations of cardiac chambers and connections,Malformações congênitas das câmaras e das comunicações cardíacas,XVII,2,1849,0.064202,30,4.3885e-05,0.24778,-1
+Q21,Congenital malformations of cardiac septa,Malformações congênitas dos septos cardíacos,XVII,2,23072,0.80112,146,0.0063582,0.68158,-0.793
+Q22,Congenital malformations of pulmonary and tricuspid valves,Malformações congênitas das valvas pulmonar e tricúspide,XVII,2,2134,0.074098,28,0.001746,0.1839,
+Q23,Congenital malformations of aortic and mitral valves,Malformações congênitas das valvas aórtica e mitral,XVII,2,1168,0.040556,16,0.00089338,0.038661,
+Q24,Other congenital malformations of heart,Outras malformações congênitas do coração,XVII,2,1967,0.0683,36,0.00021629,0.52385,
+Q25,Congenital malformations of great arteries,Malformações congênitas das grandes artérias,XVII,2,4678,0.16243,76,0.00030929,0.4924,-0.021861
+Q26,Congenital malformations of great veins,Malformações congênitas das grandes veias,XVII,1,946,0.032848,5,0,0.32033,
+Q27,Other congenital malformations of peripheral vascular system,Outras malformações congênitas do sistema vascular periférico,XVII,3,1549,0.053785,12,0.0006238,0.59422,-0.57165
+Q28,Other congenital malformations of circulatory system,Outras malformações congênitas do aparelho circulatório,XVII,3,2513,0.087258,28,0.0017303,0.40491,1
+Q30,Congenital malformations of nose,Malformação congênita do nariz,XVII,10,631,0.02191,5,0,0.28031,
+Q31,Congenital malformations of larynx,Malformações congênitas da laringe,XVII,3,568,0.019722,11,0,0.68228,-1
+Q32,Congenital malformations of trachea and bronchus,Malformações congênitas da traquéia e dos brônquios,XVII,3,505,0.017535,10,0,0.47687,
+Q33,Congenital malformations of lung,Malformações congênitas do pulmão,XVII,4,819,0.028438,14,0,0.48765,-1
+Q35,Cleft palate,Fenda palatina,XVII,10,6317,0.21934,29,0,0.23509,0.16132
+Q36,Cleft lip,Fenda labial,XVII,10,6147,0.21344,18,0,0.11576,-1
+Q37,Cleft palate with cleft lip,Fenda labial com fenda palatina,XVII,10,19854,0.68938,33,0.0041472,0.24076,-0.15072
+Q38,"Other congenital malformations of tongue, mouth and pharynx","Outras malformações congênitas da língua, da boca e da faringe",XVII,10,20299,0.70484,55,0.0016081,0.43673,0.60492
+Q39,Congenital malformations of oesophagus,Malformações congênitas do esôfago,XVII,5,1537,0.053369,26,0,0.59961,-0.45711
+Q40,Other congenital malformations of upper alimentary tract,Outras malformações congênitas do trato digestivo superior,XVII,5,7231,0.25108,49,1.3584e-05,0.26979,-0.92245
+Q42,"Congenital absence, atresia and stenosis of large intestine","Ausência, atresia e estenose congênita do cólon",XVII,5,5768,0.20028,60,0.003258,0.14916,-0.94669
+Q43,Other congenital malformations of intestine,Outras malformações congênitas do intestino,XVII,5,7553,0.26226,79,0.0027867,0.13764,0.12121
+Q44,"Congenital malformations of gallbladder, bile ducts and liver","Malformações congênitas da vesícula biliar, das vias biliares e do fígado",XVII,5,3324,0.11542,48,0,0.23735,1
+Q45,Other congenital malformations of digestive system,Outras malformações congênitas do aparelho digestivo,XVII,5,289,0.010035,3,0,0,
+Q50,"Congenital malformations of ovaries, fallopian tubes and broad ligaments","Malformações congênitas dos ovários, das trompas de Falópio e dos ligamentos largos",XVII,7,2070,0.071876,39,0,0.54918,-1
+Q51,Congenital malformations of uterus and cervix,Malformações congênitas do útero e do colo do útero,XVII,7,1501,0.052119,12,0,0.46755,0.41069
+Q52,Other congenital malformations of female genitalia,Outras malformações congênitas dos órgãos genitais femininos,XVII,7,7895,0.27414,132,0.00018495,0.77809,0.79579
+Q53,Undescended testicle,Testículo não-descido,XVII,1,4789,0.16629,71,3.1347e-06,0.71842,0.031303
+Q54,Hypospadias,Hipospádias,XVII,1,1486,0.051598,24,1.0449e-06,0.70912,-1
+Q55,Other congenital malformations of male genital organs,Outras malformações congênitas dos órgãos genitais masculinos,XVII,4,6575,0.2283,102,1.5673e-05,0.70625,0.66773
+Q60,Renal agenesis and other reduction defects of kidney,Agenesia renal e outros defeitos de redução do rim,XVII,5,1422,0.049376,18,0,0.30206,1
+Q61,Cystic kidney disease,Doenças císticas do rim,XVII,5,8581,0.29796,148,0.00077949,0.64278,1
+Q62,Congenital obstructive defects of renal pelvis and congenital malformations of ureter,Anomalias congênitas obstrutivas da pelve renal e malformações congênitas do ureter,XVII,5,7093,0.24629,65,0.00061022,0.49786,0.37575
+Q63,Other congenital malformations of kidney,Outras malformações congênitas do rim,XVII,5,1373,0.047674,22,0.0007053,0.37929,1
+Q64,Other congenital malformations of urinary system,Outras malformações congênitas do aparelho urinário,XVII,5,5323,0.18483,70,0.0012988,0.15569,0.27499
+Q65,Congenital deformities of hip,Malformações congênitas do quadril,XVII,6,11671,0.40525,141,0.00092577,0.51306,0.88855
+Q66,Congenital deformities of feet,Deformidades congênitas do pé,XVII,3,24310,0.84411,192,0.0018014,0.4338,0.060415
+Q67,"Congenital musculoskeletal deformities of head, face, spine and chest","Deformidades osteomusculares congênitas da cabeça, da face, da coluna e do tórax",XVII,3,3071,0.10663,38,1.0449e-06,0.41978,0.11433
+Q68,Other congenital musculoskeletal deformities,Outras deformidades osteomusculares congênitas,XVII,3,3783,0.13136,104,0.00024868,0.44154,0.36764
+Q69,Polydactyly,Polidactilia,XVII,3,1331,0.046216,7,0,0.23154,-1
+Q70,Syndactyly,Sindactilia,XVII,3,2999,0.10413,65,0.0014482,0.40479,0.77982
+Q71,Reduction defects of upper limb,"Defeitos, por redução, do membro superior",XVII,3,580,0.020139,18,0,0.018403,
+Q72,Reduction defects of lower limb,"Defeitos, por redução, do membro inferior",XVII,3,5386,0.18702,105,0.0028996,0.23234,0.28437
+Q73,Reduction defects of unspecified limb,Defeitos por redução de membro não especificado,XVII,3,3872,0.13445,86,0.0020678,0.17863,1
+Q74,Other congenital malformations of limb(s),Outras malformações congênitas dos membros,XVII,3,6262,0.21743,137,0.0058807,0.19615,0.65842
+Q75,Other congenital malformations of skull and face bones,Outras malformações congênitas dos ossos do crânio e da face,XVII,3,5070,0.17604,64,0,0.33165,-0.22333
+Q76,Congenital malformations of spine and bony thorax,Malformações congênitas da coluna vertebral e dos ossos do tórax,XVII,3,1334,0.04632,24,7.3142e-05,0.34682,
+Q77,Osteochondrodysplasia with defects of growth of tubular bones and spine,Osteocondrodisplasia com anomalias de crescimento dos ossos longos e da coluna vertebral,XVII,3,533,0.018507,11,0,0.052289,
+Q78,Other osteochondrodysplasias,Outras osteocondrodisplasias,XVII,3,3985,0.13837,95,1.6718e-05,0.60154,-0.21702
+Q79,"Congenital malformations of the musculoskeletal system, not elsewhere classified",Malformações congênitas do sistema osteomuscular não classificadas em outra parte,XVII,3,1734,0.060209,38,0.0025412,0.27374,0.48309
+Q80,Congenital ichthyosis,Ictiose congênita,XVII,4,1065,0.03698,17,0.00012748,0.49845,1
+Q81,Epidermolysis bullosa,Epidermólise bolhosa,XVII,3,403,0.013993,7,0,0.37001,
+Q82,Other congenital malformations of skin,Outras malformações congênitas da pele,XVII,4,7345,0.25504,74,4.1796e-06,0.4589,0.081981
+Q83,Congenital malformations of breast,Malformações congênitas da mama,XVII,4,4394,0.15257,26,0,0.45708,-0.038677
+Q84,Other congenital malformations of integument,Outras malformações congênitas do tegumento,XVII,4,303,0.010521,2,0,0,
+Q85,"Phakomatoses, not elsewhere classified",Facomatoses não classificadas em outra parte,XVII,4,5702,0.19799,74,0,0.61966,
+Q86,"Congenital malformation syndromes due to known exogenous causes, not elsewhere classified","Síndromes com malformações congênitas devidas a causas exógenas conhecidas, não classificadas em outra parte",XVII,3,154,0.0053473,1,0,0,
+Q87,Other specified congenital malformation syndromes affecting multiple systems,Outras síndromes com malformações congênitas que acometem múltiplos sistemas,XVII,3,8760,0.30417,187,0.011804,0.37793,0.78857
+Q89,"Other congenital malformations, not elsewhere classified",Outras malformações congênitas não classificadas em outra parte,XVII,3,2624,0.091112,79,0.0045923,0.62561,-1
+Q90,Down syndrome,Síndrome de Down,XVII,3,9589,0.33296,120,0.0095921,0.29664,-0.34049
+Q91,Edwards syndrome and Patau syndrome,Síndrome de Edwards e síndrome de Patau,XVII,3,192,0.0066668,3,0,0,
+Q92,"Other trisomies and partial trisomies of the autosomes, not elsewhere classified","Outras trissomias e trissomias parciais dos autossomos, não classificadas em outra parte",XVII,3,223,0.0077432,5,0,0,
+Q93,"Monosomies and deletions from the autosomes, not elsewhere classified","Monossomias e deleções dos autossomos, não classificadas em outra parte",XVII,3,541,0.018785,20,0,0.017907,1
+Q96,Turner syndrome,Síndrome de Turner,XVII,2,2114,0.073404,23,6.5828e-05,0.58359,
+Q98,"Other sex chromosome abnormalities, male phenotype, not elsewhere classified","Outras anomalias dos cromossomos sexuais, fenótipo masculino, não classificadas em outra parte",XVII,3,387,0.013438,4,0,0,
+Q99,"Other chromosome abnormalities, not elsewhere classified","Outras anomalias dos cromossomos, não classificadas em outra parte",XVII,3,6686,0.23216,155,0.010755,0.5777,0.1226
+S00,Superficial injury of head,Traumatismo superficial da cabeça,XIX,1,85052,2.9532,172,0.00015778,0.16295,-0.082293
+S01,Open wound of head,Ferimento da cabeça,XIX,1,284125,9.8656,133,0.00012643,0.15586,0.39263
+S02,Fracture of skull and facial bones,Fratura do crânio e dos ossos da face,XIX,1,64999,2.2569,130,0.0071951,0.67117,0.023237
+S03,"Dislocation, sprain and strain of joints and ligaments of head","Luxação, entorse ou distensão das articulações e dos ligamentos da cabeça",XIX,1,2206,0.076598,48,0,0.23103,1
+S04,Injury of cranial nerves,Traumatismo dos nervos cranianos,XIX,3,6072,0.21084,30,0,0.68118,1
+S05,Injury of eye and orbit,Traumatismo do olho e da órbita ocular,XIX,2,28853,1.0019,100,6.2694e-06,0.56873,-1
+S06,Intracranial injury,Traumatismo intracraniano,XIX,3,219875,7.6347,194,0.015012,0.7263,-0.90764
+S07,Crushing injury of head,Lesões por esmagamento da cabeça,XIX,3,1358,0.047153,23,0,0.34403,-1
+S08,Traumatic amputation of part of head,Amputação traumática de parte da cabeça,XIX,1,556,0.019306,7,0,0.31381,
+S09,Other and unspecified injuries of head,Outros traumatismos da cabeça e os não especificados,XIX,1,81282,2.8223,155,1.2539e-05,0.43625,-0.21243
+S10,Superficial injury of neck,Traumatismo superficial do pescoço,XIX,1,2313,0.080314,51,0,0.61163,
+S11,Open wound of neck,Ferimento do pescoço,XIX,1,4547,0.15788,36,0,0.62883,
+S12,Fracture of neck,Fratura do pescoço,XIX,6,20252,0.7032,120,0.015007,0.6699,-0.23806
+S13,"Dislocation, sprain and strain of joints and ligaments at neck level","Luxação, entorse ou distensão das articulações e dos ligamentos do pescoço",XIX,6,6586,0.22868,49,0.001442,0.1968,-1
+S14,Injury of nerves and spinal cord at neck level,Traumatismo de nervos e da medula espinhal ao nível cervical,XIX,3,10515,0.36511,142,0.0024701,0.48156,0.79438
+S15,Injury of blood vessels at neck level,Traumatismo dos vasos sangüíneos ao nível do pescoço,XIX,2,626,0.021736,23,0,0.71512,1
+S18,Traumatic amputation at neck level,Amputação traumática ao nível do pescoço,XIX,1,329,0.011424,18,0,0.047946,1
+S19,Other and unspecified injuries of neck,Outros traumatismos do pescoço e os não especificados,XIX,1,1346,0.046737,29,0.002025,0.60567,1
+S20,Superficial injury of thorax,Traumatismo superficial do tórax,XIX,6,56842,1.9737,213,0.003026,0.64862,-0.44348
+S21,Open wound of thorax,Ferimento do tórax,XIX,1,10195,0.354,68,0.00010867,0.65252,-0.30266
+S22,"Fracture of rib(s), sternum and thoracic spine","Fratura de costela(s), esterno e coluna torácica",XIX,6,16955,0.58872,178,1.8808e-05,0.6712,-0.25841
+S23,"Dislocation, sprain and strain of joints and ligaments of thorax","Luxação, entorse e distensão de articulações e dos ligamentos do tórax",XIX,6,4827,0.16761,86,1.0449e-06,0.54334,1
+S24,Injury of nerves and spinal cord at thorax level,Traumatismos de nervos e da medula espinhal ao nível do tórax,XIX,3,2106,0.073126,68,0.0032736,0.34999,-0.2024
+S25,Injury of blood vessels of thorax,Traumatismo de vasos sangüíneos do tórax,XIX,6,812,0.028195,3,0,0.47308,
+S27,Injury of other and unspecified intrathoracic organs,Traumatismo de outros órgãos intratorácicos e dos não especificados,XIX,4,3754,0.13035,37,0,0.64229,1
+S29,Other and unspecified injuries of thorax,Outros traumatismos do tórax e os não especificados,XIX,6,21960,0.76251,107,0.018307,0.81491,0.89569
+S30,"Superficial injury of abdomen, lower back and pelvis","Traumatismo superficial do abdome, do dorso e da pelve",XIX,1,15583,0.54108,149,0.0011442,0.57732,-0.51184
+S31,"Open wound of abdomen, lower back and pelvis","Ferimento do abdome, do dorso e da pelve",XIX,1,22798,0.79161,126,0.0024179,0.54818,-0.29767
+S32,Fracture of lumbar spine and pelvis,Fratura da coluna lombar e da pelve,XIX,6,62518,2.1708,240,0.012221,0.50433,-0.56179
+S33,"Dislocation, sprain and strain of joints and ligaments of lumbar spine and pelvis","Luxação, entorse ou distensão das articulações e dos ligamentos da coluna lombar e da pelve",XIX,6,18613,0.64629,148,0.00017763,0.3159,-0.52253
+S34,"Injury of nerves and lumbar spinal cord at abdomen, lower back and pelvis level","Traumatismo dos nervos e da medula lombar ao nível do abdome, do dorso e da pelve",XIX,3,4356,0.15125,108,1.8808e-05,0.55189,1
+S36,Injury of intra-abdominal organs,Traumatismo de órgãos intra-abdominais,XIX,5,7682,0.26674,74,0.00047438,0.3475,-0.031782
+S37,Injury of urinary and pelvic organs,Traumatismo do aparelho urinário e de órgãos pélvicos,XIX,5,1634,0.056737,40,0,0.37824,1
+S38,"Crushing injury and traumatic amputation of part of abdomen, lower back and pelvis","Lesão por esmagamento e amputação traumática de parte do abdome, do dorso e da pelve",XIX,5,1468,0.050973,46,0.002514,0.28418,0.83343
+S39,"Other and unspecified injuries of abdomen, lower back and pelvis","Outros traumatismos e os não especificados do abdome, do dorso e da pelve",XIX,5,14319,0.49719,116,0.015824,0.60783,0.99489
+S40,Superficial injury of shoulder and upper arm,Traumatismo superficial do ombro e do braço,XIX,1,43948,1.526,236,0.00088816,0.48949,-0.12448
+S41,Open wound of shoulder and upper arm,Ferimento do ombro e do braço,XIX,1,30653,1.0644,67,1.2539e-05,0.20652,0.85491
+S42,Fracture of shoulder and upper arm,Fratura do ombro e do braço,XIX,6,201188,6.9858,160,0.0044993,0.33892,-0.49172
+S43,"Dislocation, sprain and strain of joints and ligaments of shoulder girdle","Luxação, entorse e distensão das articulações e dos ligamentos da cintura escapular",XIX,6,57591,1.9997,88,0.00014524,0.37954,-0.64862
+S44,Injury of nerves at shoulder and upper arm level,Traumatismo de nervos ao nível do ombro e do braço,XIX,3,1735,0.060244,65,0,0.27003,1
+S45,Injury of blood vessels at shoulder and upper arm level,Traumatismo dos vasos sangüíneos ao nível do ombro e do braço,XIX,1,376,0.013056,10,0,0.24808,1
+S46,Injury of muscle and tendon at shoulder and upper arm level,Traumatismo de tendão e músculo ao nível do ombro e do braço,XIX,6,5153,0.17893,103,0,0.48254,0.44059
+S48,Traumatic amputation of shoulder and upper arm,Amputação traumática do ombro e do braço,XIX,3,509,0.017674,7,0,0,
+S49,Other and unspecified injuries of shoulder and upper arm,Outros traumatismos e os não especificados do ombro e do braço,XIX,1,2753,0.095592,62,0,0.42405,-0.594
+S50,Superficial injury of forearm,Traumatismo superficial do cotovelo e do antebraço,XIX,1,34788,1.2079,186,0.00086622,0.40305,0.71482
+S51,Open wound of forearm,Ferimento do antebraço,XIX,1,44353,1.5401,76,0,0.29103,-1
+S52,Fracture of forearm,Fratura do antebraço,XIX,6,340761,11.832,138,0.0071408,0.2693,-0.44847
+S53,"Dislocation, sprain and strain of joints and ligaments of elbow","Luxação, entorse e distensão das articulações e dos ligamentos do cotovelo",XIX,6,32076,1.1138,69,0,0.47232,-0.72527
+S54,Injury of nerves at forearm level,Traumatismo de nervos ao nível do antebraço,XIX,6,556,0.019306,12,0,0.25583,
+S55,Injury of blood vessels at forearm level,Traumatismo de vasos sangüíneos ao nível do antebraço,XIX,6,236,0.0081946,6,0,0,
+S56,Injury of muscle and tendon at forearm level,Traumatismo do músculo e tendão ao nível do antebraço,XIX,6,1206,0.041876,23,0,0.40726,-1
+S57,Crushing injury of forearm,Lesão por esmagamento do antebraço,XIX,6,233,0.0080904,3,0,0.49999,
+S58,Traumatic amputation of forearm,Amputação traumática do cotovelo e do antebraço,XIX,3,1025,0.035591,27,0.0014451,0.18424,
+S59,Other and unspecified injuries of forearm,Outros traumatismos do antebraço e os não especificados,XIX,1,3570,0.12396,66,0,0.39198,-0.28001
+S60,Superficial injury of wrist and hand,Traumatismo superficial do punho e da mão,XIX,1,129199,4.4861,257,0.0085869,0.41762,-0.19728
+S61,Open wound of wrist and hand,Ferimento do punho e da mão,XIX,1,346524,12.032,140,0.0018024,0.34729,-0.59469
+S62,Fracture at wrist and hand level,Fratura ao nível do punho e da mão,XIX,6,179483,6.2321,128,0.0037616,0.48548,-0.61169
+S63,"Dislocation, sprain and strain of joints and ligaments at wrist and hand level","Luxação, entorse e distensão das articulações e dos ligamentos ao nível do punho e da mão",XIX,6,43595,1.5137,148,0.0016447,0.49665,0.0099008
+S64,Injury of nerves at wrist and hand level,Traumatismo de nervos ao nível do punho e da mão,XIX,6,1272,0.044167,23,0,0.52775,
+S65,Injury of blood vessels at wrist and hand level,Traumatismo de vasos sangüíneos ao nível do punho e da mão,XIX,6,668,0.023195,19,0,0.46711,
+S66,Injury of muscle and tendon at wrist and hand level,Traumatismo de músculo e tendão ao nível do punho e da mão,XIX,6,47448,1.6475,133,0.0056508,0.20575,0.35577
+S67,Crushing injury of wrist and hand,Lesão por esmagamento do punho e da mão,XIX,6,7502,0.26049,51,0,0.18657,1
+S68,Traumatic amputation of wrist and hand,Amputação traumática ao nível do punho e da mão,XIX,6,18251,0.63372,104,0.00035735,0.60216,-0.43439
+S69,Other and unspecified injuries of wrist and hand,Outros traumatismos e os não especificados do punho e da mão,XIX,6,63516,2.2054,138,0.00036467,0.27305,0.86822
+S70,Superficial injury of hip and thigh,Traumatismo superficial do quadril e da coxa,XIX,6,22269,0.77324,211,0.0016624,0.56247,-0.27249
+S71,Open wound of hip and thigh,Ferimento do quadril e da coxa,XIX,1,12804,0.44459,44,0,0.31511,1
+S72,Fracture of femur,Fratura do fêmur,XIX,6,128211,4.4518,257,0.0038452,0.47119,-0.79628
+S73,"Dislocation, sprain and strain of joint and ligaments of hip","Luxação, entorse e distensão da articulação e dos ligamentos do quadril",XIX,6,7929,0.27532,114,6.5828e-05,0.269,1
+S74,Injury of nerves at hip and thigh level,Traumatismo de nervos ao nível do quadril e da coxa,XIX,6,468,0.01625,13,0,0.2942,
+S75,Injury of blood vessels at hip and thigh level,Traumatismo de vasos sangüíneos ao nível do quadril e da coxa,XIX,6,696,0.024167,29,0,0,0.75005
+S76,Injury of muscle and tendon at hip and thigh level,Traumatismo de músculo e de tendão ao nível do quadril e da coxa,XIX,6,860,0.029862,16,0,0.312,
+S77,Crushing injury of hip and thigh,Lesão por esmagamento do quadril e da coxa,XIX,6,1252,0.043473,36,0,0.16946,-1
+S78,Traumatic amputation of hip and thigh,Amputação traumática do quadril e da coxa,XIX,3,26472,0.91918,185,0.0029006,0.43028,-0.32722
+S79,Other and unspecified injuries of hip and thigh,Outros traumatismos e os não especificados do quadril e da coxa,XIX,6,3641,0.12643,78,0,0.30774,1
+S80,Superficial injury of lower leg,Traumatismo superficial da perna,XIX,1,89807,3.1183,273,0.0026687,0.55756,-0.42284
+S81,Open wound of lower leg,Ferimento da perna,XIX,1,108245,3.7586,114,0.0018589,0.30689,-0.55036
+S82,"Fracture of lower leg, including ankle","Fratura da perna, incluindo tornozelo",XIX,6,307684,10.684,177,0.0096893,0.3203,-0.82516
+S83,"Dislocation, sprain and strain of joints and ligaments of knee","Luxação, entorse e distensão das articulações e dos ligamentos do joelho",XIX,6,120821,4.1952,196,0.0017763,0.38512,-0.305
+S84,Injury of nerves at lower leg level,Traumatismo de nervos periféricos da perna,XIX,6,583,0.020243,14,0,0.50281,1
+S85,Injury of blood vessels at lower leg level,Traumatismo de vasos sangüíneos da perna,XIX,6,3009,0.10448,67,6.2694e-06,0.23973,-0.63975
+S86,Injury of muscle and tendon at lower leg level,Traumatismos de músculo e de tendão ao nível da perna,XIX,6,4598,0.15965,51,0.00056633,0.36216,-0.87933
+S87,Crushing injury of lower leg,Traumatismo por esmagamento da perna,XIX,6,1846,0.064098,54,0.00038661,0.33387,1
+S88,Traumatic amputation of lower leg,Amputação traumática da perna,XIX,3,31289,1.0864,225,0.036167,0.49338,-0.6233
+S89,Other and unspecified injuries of lower leg,Outros traumatismos e os não especificados da perna,XIX,6,26683,0.92651,188,0.00284,0.55203,-0.057919
+S90,Superficial injury of ankle and foot,Traumatismo superficial do tornozelo e do pé,XIX,1,116422,4.0425,263,0.0068775,0.41299,0.27088
+S91,Open wound of ankle and foot,Ferimentos do tornozelo e do pé,XIX,1,116689,4.0518,175,0.0010564,0.36753,-0.066531
+S92,"Fracture of foot, except ankle",Fratura do pé (exceto do tornozelo),XIX,6,180606,6.2711,163,0.0029675,0.38456,-0.23115
+S93,"Dislocation, sprain and strain of joints and ligaments at ankle and foot level","Luxação, entorse e distensão das articulações e dos ligamentos ao nível do tornozelo e do pé",XIX,6,197534,6.8589,257,0.0020125,0.57283,-0.082006
+S94,Injury of nerves at ankle and foot level,Traumatismo dos nervos ao nível do tornozelo e do pé,XIX,6,812,0.028195,22,0,0.5162,1
+S95,Injury of blood vessels at ankle and foot level,Traumatismo de vasos sangüíneos ao nível do tornozelo e do pé,XIX,6,2627,0.091217,53,1.0449e-06,0.12407,1
+S96,Injury of muscle and tendon at ankle and foot level,Traumatismos do músculo e tendão ao nível do tornozelo e do pé,XIX,6,1982,0.06882,60,0,0.64595,1
+S97,Crushing injury of ankle and foot,Lesão por esmagamento do tornozelo e do pé,XIX,6,3243,0.11261,53,0,0.29059,1
+S98,Traumatic amputation of ankle and foot,Amputação traumática do tornozelo e do pé,XIX,3,8434,0.29285,128,0.0013479,0.60177,0.71247
+S99,Other and unspecified injuries of ankle and foot,Outros traumatismos e os não especificados do tornozelo e do pé,XIX,1,13950,0.48438,154,0,0.58385,-0.68125
+T00,Superficial injuries involving multiple body regions,Traumatismos superficiais envolvendo múltiplas regiões do corpo,XIX,1,35141,1.2202,126,0,0.48316,-1
+T01,Open wounds involving multiple body regions,Ferimentos envolvendo múltiplas regiões do corpo,XIX,1,42129,1.4628,43,0,0.15679,-0.78334
+T02,Fractures involving multiple body regions,Fraturas envolvendo múltiplas regiões do corpo,XIX,6,3614,0.12549,52,0,0.59349,-1
+T03,"Dislocations, sprains and strains involving multiple body regions","Luxações, entorses e distensões envolvendo regiões múltiplas do corpo",XIX,1,654,0.022709,18,0,0.17826,
+T04,Crushing injuries involving multiple body regions,Traumatismos por esmagamento envolvendo múltiplas regiões do corpo,XIX,1,753,0.026146,4,0,0.48231,
+T05,Traumatic amputations involving multiple body regions,Amputações traumáticas envolvendo múltiplas regiões do corpo,XIX,3,1027,0.03566,56,0,0.38348,1
+T06,"Other injuries involving multiple body regions, not elsewhere classified","Outros traumatismos envolvendo regiões múltiplas do corpo, não classificados em outra parte",XIX,1,2099,0.072883,17,0,0.64367,
+T07,Unspecified multiple injuries,Traumatismos múltiplos não especificados,XIX,1,113096,3.927,169,0.0014451,0.66518,-0.95093
+T08,"Fracture of spine, level unspecified","Fratura da coluna, nível não especificado",XIX,6,7345,0.25504,40,0,0.54154,-1
+T09,"Other injuries of spine and trunk, level unspecified","Outros traumatismos de coluna e tronco, nível não especificado",XIX,3,9381,0.32573,179,1.8808e-05,0.56537,1
+T10,"Fracture of upper limb, level unspecified","Fratura do membro superior, nível não especificado",XIX,6,3054,0.10604,65,0,0.61467,-0.18705
+T11,"Other injuries of upper limb, level unspecified","Outros traumatismos de membro superior, nível não especificado",XIX,1,39491,1.3712,133,0.0038912,0.29673,-0.25812
+T12,"Fracture of lower limb, level unspecified","Fratura do membro inferior, nível não especificado",XIX,6,2191,0.076077,57,0,0.69146,-1
+T13,"Other injuries of lower limb, level unspecified","Outros traumatismos de membro inferior, nível não especificado",XIX,1,35482,1.232,223,0.0097269,0.62626,-0.086317
+T14,Injury of unspecified body region,Traumatismo de região não especificada do corpo,XIX,1,453596,15.75,169,0.0014837,0.50933,-0.79558
+T15,Foreign body on external eye,Corpo estranho na parte externa do olho,XIX,1,85768,2.9781,136,0.0011922,0.593,-0.59451
+T16,Foreign body in ear,Corpo estranho no ouvido,XIX,1,70210,2.4379,46,0.0014534,0.51144,-0.13971
+T17,Foreign body in respiratory tract,Corpo estranho no trato respiratório,XIX,4,58460,2.0299,144,0.0011567,0.61041,-0.14927
+T18,Foreign body in alimentary tract,Corpo estranho no aparelho digestivo,XIX,5,63144,2.1925,297,0.014639,0.6878,0.32956
+T19,Foreign body in genitourinary tract,Corpo estranho no trato geniturinário,XIX,5,9335,0.32414,36,0,0.48151,0.90379
+T20,Burn and corrosion of head and neck,Queimadura e corrosão da cabeça e pescoço,XIX,9,10100,0.3507,25,2.5077e-05,0.091562,-0.95731
+T21,Burn and corrosion of trunk,Queimadura e corrosão do tronco,XIX,9,7802,0.27091,45,0.0012748,0.37218,-0.6514
+T22,"Burn and corrosion of shoulder and upper limb, except wrist and hand","Queimadura e corrosão do ombro e membro superior, exceto punho e mão",XIX,9,12314,0.42758,48,0,0.30417,0.91624
+T23,Burn and corrosion of wrist and hand,Queimadura e corrosão do punho e da mão,XIX,9,21204,0.73626,100,0,0.54195,-0.2666
+T24,"Burn and corrosion of hip and lower limb, except ankle and foot","Queimadura e corrosão do quadril e membro inferior, exceto tornozelo e do pé",XIX,9,10167,0.35303,48,7.3142e-06,0.33939,-1
+T25,Burn and corrosion of ankle and foot,Queimadura e corrosão do tornozelo e do pé,XIX,9,6861,0.23823,66,0,0.49497,0.86897
+T26,Burn and corrosion confined to eye and adnexa,Queimadura e corrosão limitadas ao olho e seus anexos,XIX,1,7439,0.2583,86,9.404e-06,0.59712,-1
+T27,Burn and corrosion of respiratory tract,Queimadura e corrosão do trato respiratório,XIX,9,311,0.010799,18,0.0013155,0.6834,1
+T28,Burn and corrosion of other internal organs,Queimadura e corrosão de outros órgãos internos,XIX,9,725,0.025174,30,0.0019048,0.61307,1
+T29,Burns and corrosions of multiple body regions,Queimaduras e corrosões de múltiplas regiões do corpo,XIX,9,45107,1.5662,37,0.0063916,0.1616,-0.97692
+T30,"Burn and corrosion, body region unspecified","Queimadura e corrosão, parte não especificada do corpo",XIX,9,24416,0.84779,132,0.0064041,0.55044,-0.57147
+T31,Burns classified according to extent of body surface involved,Queimaduras classificadas segundo a extensão da superfície corporal atingida,XIX,9,11750,0.40799,9,0.0013103,0,1
+T32,Corrosions classified according to extent of body surface involved,Corrosões classificadas segundo a extensão da superfície corporal atingida,XIX,9,1315,0.04566,8,0,0.3265,
+T34,Frostbite with tissue necrosis,Geladura com necrose de tecidos,XIX,2,1087,0.037744,39,0,0.43814,1
+T36,Poisoning by systemic antibiotics,Intoxicação por antibióticos sistêmicos,XIX,1,338,0.011736,4,0,0,
+T38,"Poisoning by hormones and their synthetic substitutes and antagonists, not elsewhere classified","Intoxicação por hormônios, seus substitutos sintéticos e seus antagonistas não classificados em outra parte",XIX,2,297,0.010313,8,0,0.50309,
+T39,"Poisoning by nonopioid analgesics, antipyretics and antirheumatics","Intoxicação por analgésicos, antipiréticos e anti-reumáticos não-opiáceos",XIX,1,341,0.01184,12,0,0.1085,
+T40,Poisoning by narcotics and psychodysleptics [hallucinogens],Intoxicação por narcóticos e psicodislépticos [alucinógenos],XIX,1,1798,0.062431,57,0,0.55774,-1
+T41,Poisoning by anaesthetics and therapeutic gases,Intoxicação por anestésicos e gases terapêuticos,XIX,6,3869,0.13434,13,0,0.62104,-1
+T42,"Poisoning by antiepileptic, sedative-hypnotic and antiparkinsonism drugs","Intoxicação por antiepilépticos, sedativos-hipnóticos e antiparkinsonianos",XIX,1,1394,0.048403,47,3.1347e-06,0.51763,
+T43,"Poisoning by psychotropic drugs, not elsewhere classified",Intoxicação por drogas psicotrópicas não classificadas em outra parte,XIX,1,2397,0.08323,68,0,0.53346,-1
+T44,Poisoning by drugs primarily affecting the autonomic nervous system,Intoxicação por drogas que afetam principalmente o sistema nervoso autônomo,XIX,1,276,0.0095835,6,0,0.52218,
+T45,"Poisoning by primarily systemic and haematological agents, not elsewhere classified","Intoxicação por substâncias de ação essencialmente sistêmica e substâncias hematológicas, não classificadas em outra parte",XIX,4,4712,0.16361,71,0.0068137,0.18517,0.68779
+T46,Poisoning by agents primarily affecting the cardiovascular system,Intoxicação por substâncias que atuam primariamente sobre o aparelho circulatório,XIX,1,129,0.0044792,1,0,0,
+T47,Poisoning by agents primarily affecting the gastrointestinal system,Intoxicação por substâncias que atuam primariamente sobre o aparelho gastrointestinal,XIX,1,226,0.0078473,5,0,0,
+T48,Poisoning by agents primarily acting on smooth and skeletal muscles and the respiratory system,Intoxicação por substâncias que atuam primariamente sobre os músculos lisos e esqueléticos e sobre o aparelho respiratório,XIX,1,377,0.01309,11,0,0.13753,
+T49,"Poisoning by topical agents primarily affecting skin and mucous membrane and by ophthalmological, otorhinolaryngological and dental drugs","Intoxicação por substâncias de uso tópico que atuam primariamente sobre a pele e as mucosas e por medicamentos utilizados em oftalmologia, otorrinolaringologia e odontologia",XIX,1,237,0.0082293,7,0,0,
+T50,"Poisoning by diuretics and other and unspecified drugs, medicaments and biological substances","Intoxicação por diuréticos e outras drogas, medicamentos e substâncias biológicas e as não especificadas",XIX,1,7836,0.27209,136,4.3885e-05,0.44924,-0.072072
+T51,Toxic effect of alcohol,Efeito tóxico do álcool,XIX,2,8490,0.2948,37,0.00083487,0.77103,-0.95341
+T52,Toxic effect of organic solvents,Efeito tóxico de solventes orgânicos,XIX,1,196,0.0068056,6,0,0.35851,
+T54,Toxic effect of corrosive substances,Efeito tóxico de corrosivos,XIX,1,241,0.0083682,3,0,0,
+T56,Toxic effect of metals,Efeito tóxico de metais,XIX,7,242,0.0084029,1,0,0,
+T59,"Toxic effect of other gases, fumes and vapours","Efeito tóxico de outros gases, fumaças e vapores",XIX,1,144,0.0050001,3,0,0.3229,
+T60,Toxic effect of pesticides,Efeito tóxico de pesticidas,XIX,1,264,0.0091668,2,0,0,
+T62,Toxic effect of other noxious substances eaten as food,Efeito tóxico de outras substâncias nocivas ingeridas como alimento,XIX,1,140,0.0048612,4,0,0,
+T63,Toxic effect of contact with venomous animals,Efeito tóxico de contato com animais venenosos,XIX,1,10484,0.36403,83,0,0.27754,0.64174
+T64,Toxic effect of aflatoxin and other mycotoxin food contaminants,Efeito tóxico da aflatoxina e de outras micotoxinas contaminantes de alimentos,XIX,3,100,0.0034723,1,0,0,
+T65,Toxic effect of other and unspecified substances,Efeito tóxico de outras substâncias e as não especificadas,XIX,1,2200,0.07639,66,0,0.40421,
+T67,Effects of heat and light,Efeitos do calor e da luz,XIX,1,3197,0.11101,50,0,0.1234,1
+T68,Hypothermia,Hipotermia,XIX,1,434,0.01507,15,0,0.03084,
+T70,Effects of air pressure and water pressure,Efeitos da pressão atmosférica e da pressão da água,XIX,1,231,0.0080209,6,0,0.33001,
+T71,Asphyxiation,Asfixia,XIX,1,116,0.0040278,1,0,0,
+T73,Effects of other deprivation,Efeitos de outras privações,XIX,1,642,0.022292,7,0,0.18965,
+T74,Maltreatment syndromes,Síndromes de maus tratos,XIX,1,46229,1.6052,96,0.0013176,0.49178,-0.11902
+T75,Effects of other external causes,Efeitos de outras causas externas,XIX,1,932,0.032362,10,0,0.46953,1
+T78,"Adverse effects, not elsewhere classified",Efeitos adversos não classificados em outra parte,XIX,1,211780,7.3536,345,0.016645,0.2261,-0.41412
+T79,"Certain early complications of trauma, not elsewhere classified",Algumas complicações precoces dos traumatismos não classificadas em outra parte,XIX,1,3018,0.10479,88,0,0.61102,-1
+T80,"Complications following infusion, transfusion and therapeutic injection","Complicações conseqüentes à infusão, transfusão ou injeção terapêutica",XIX,6,557,0.019341,22,9.822e-05,0.60253,0.065071
+T81,"Complications of procedures, not elsewhere classified",Complicações de procedimentos não classificadas em outra parte,XIX,5,25651,0.89067,272,0.00021316,0.81806,0.76272
+T82,"Complications of cardiac and vascular prosthetic devices, implants and grafts","Complicações de dispositivos protéticos, implantes e enxertos cardíacos e vasculares",XIX,2,1599,0.055522,42,0,0.28082,0.84473
+T83,"Complications of genitourinary prosthetic devices, implants and grafts","Complicações de dispositivos protéticos, implantes e enxertos geniturinários internos",XIX,5,1554,0.053959,42,0,0.64324,1
+T84,"Complications of internal orthopaedic prosthetic devices, implants and grafts","Complicações de dispositivos protéticos, implantes e enxertos ortopédicos internos",XIX,6,20260,0.70348,131,0,0.49133,0.74892
+T85,"Complications of other internal prosthetic devices, implants and grafts","Complicações de outros dispositivos protéticos, implantes e enxertos internos",XIX,2,5215,0.18108,44,0,0.74841,0.51151
+T86,Failure and rejection of transplanted organs and tissues,Falha e rejeição de órgãos e tecidos transplantados,XIX,4,4587,0.15927,115,0.00076904,0.6651,0.68632
+T87,Complications peculiar to reattachment and amputation,Complicações próprias de reimplante e amputação,XIX,2,1647,0.057188,62,0,0.71929,1
+T88,"Other complications of surgical and medical care, not elsewhere classified",Outras complicações de cuidados médicos e cirúrgicos não classificadas em outra parte,XIX,5,11685,0.40573,59,0,0.17911,0.19568
+T90,Sequelae of injuries of head,Seqüelas de traumatismo da cabeça,XIX,3,11472,0.39834,153,0.0072578,0.36358,-0.79261
+T91,Sequelae of injuries of neck and trunk,Seqüelas de traumatismos do pescoço e do tronco,XIX,3,3774,0.13104,95,0.0013103,0.29652,0.14139
+T92,Sequelae of injuries of upper limb,Seqüelas de traumatismos do membro superior,XIX,3,17672,0.61362,211,0.0021713,0.64172,-0.38634
+T93,Sequelae of injuries of lower limb,Seqüelas de traumatismos do membro inferior,XIX,6,51936,1.8034,204,0.0051618,0.54488,0.37652
+T94,Sequelae of injuries involving multiple and unspecified body regions,Seqüelas de traumatismos envolvendo múltiplas regiões do corpo e as não especificadas,XIX,3,1393,0.048369,39,0,0.53017,
+T95,"Sequelae of burns, corrosions and frostbite","Seqüelas de queimaduras, corrosões e geladuras",XIX,9,1693,0.058786,55,0.0074449,0.71074,-0.065375
+T98,Sequelae of other and unspecified effects of external causes,Seqüelas de outros efeitos de causas externas e dos não especificados,XIX,6,8039,0.27914,124,7.8367e-05,0.56017,-0.80206

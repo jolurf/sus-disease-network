@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Method · SUS disease map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root {
+  --page: #f4f4f1; --surface: #fcfcfb; --ink: #0b0b0b; --ink-2: #52514e; --muted: #898781;
+  --hair: #e1e0d9; --accent: #2a78d6; --ring: rgba(11, 11, 11, 0.10);
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark; --page: #0d0d0d; --surface: #1a1a19; --ink: #ffffff; --ink-2: #c3c2b7;
+    --hair: #2c2c2a; --accent: #3987e5; --ring: rgba(255, 255, 255, 0.10);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark; --page: #0d0d0d; --surface: #1a1a19; --ink: #ffffff; --ink-2: #c3c2b7;
+  --hair: #2c2c2a; --accent: #3987e5; --ring: rgba(255, 255, 255, 0.10);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font-family: var(--sans); font-size: 15px; line-height: 1.6; }
+.wrap { max-width: 760px; margin: 0 auto; padding-inline: 20px; padding-block: 28px 64px; }
+a { color: var(--accent); }
+h1 { font-size: 26px; line-height: 1.2; margin: 0 0 6px; text-wrap: balance; }
+h2 { font-size: 18px; margin: 32px 0 8px; text-wrap: balance; }
+p, li { color: var(--ink); }
+.sub { color: var(--ink-2); margin: 0 0 20px; }
+code, .cid { font-family: var(--mono); font-size: 0.92em; }
+.box { background: var(--surface); border: 1px solid var(--ring); border-radius: 8px; padding: 12px 16px; margin: 12px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; border-bottom: 1px solid var(--hair); padding: 6px 8px; vertical-align: top; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+.scroll { overflow-x: auto; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p><a href="index.html?lang=en">← Back to the map</a> · <a href="metodo.html" lang="pt-BR">Português</a></p>
+  <h1>How the map is made</h1>
+  <p class="sub">Outpatient specialty care in SUS, Brazil's public health system (SIA records), residents of Brazil, 2014–2023.</p>
+
+  <h2>Where the data come from</h2>
+  <p>From the SUS Outpatient Information System (SIA), public data released by DATASUS, the Ministry of
+  Health's data department. Patients are recognised by an encrypted unique identifier present in the public
+  microdata. Diagnoses come from the individual outpatient production form (BPA-I) and from the APAC
+  authorisations for high-cost medicines, chemotherapy, radiotherapy and other procedures, linked by the
+  same identifier.</p>
+  <p>Each disease is an ICD-10 category with 3 characters (e.g. <span class="cid">I10</span>,
+  hypertension). Symptoms (R), external causes (V–Y), factors influencing contact with health services (Z)
+  and special codes (U) are left out. So are A00 (cholera) and A01 (typhoid and paratyphoid fevers): they are
+  the first codes in the table and appear as default filler, mainly in pathology exams, which started to
+  require an ICD code in 2018.</p>
+
+  <h2>Who is included</h2>
+  <ul>
+    <li>Consistent identifier: identifiers that show signs of belonging to more than one person are removed,
+    because mixing people would create false links.</li>
+    <li>Plausible demographic data, without values that systems use as default filler.</li>
+    <li>Residence (the most frequent municipality in the patient's records) inside the study area.</li>
+  </ul>
+
+  <h2>What a link is</h2>
+  <p>Two diseases are linked when they appear in the same patient more often than chance would explain.
+  For each pair we measure:</p>
+  <div class="box scroll"><table>
+    <tr><th>Measure</th><th>What it says</th></tr>
+    <tr><td>RR</td><td>How many times more patients have both diseases than if the two were independent.
+      RR = 3 means three times the expected number.</td></tr>
+    <tr><td>φ</td><td>Correlation between having one and having the other, from 0 to 1. It balances rare and
+      common diseases better, and it is the weight used to draw and group the map.</td></tr>
+    <tr><td>Test</td><td>Fisher's exact test, corrected for multiple comparisons
+      (Benjamini–Hochberg, 1%) over all possible pairs.</td></tr>
+  </table></div>
+  <p>With tens of millions of patients, almost every pair is "significant". A link is therefore kept only if
+  the lower limit of the RR confidence interval is above 1 and at least 20 patients have both
+  diseases. Each link is also compared with what is expected within each age and sex group, which identifies
+  the links that exist only because both diseases are common at the same age.</p>
+
+  <h2>Direction: what usually comes first</h2>
+  <p>We use the month of the first SIA record of each disease. Among patients who had both, 1 to
+  60 months apart, we compare how many had each order (binomial test). Diseases first recorded in
+  the same month give no direction. The first two years of data serve only to recognise diseases the patient
+  already had before the study period.</p>
+
+  <h2>Communities and bridges</h2>
+  <p><b>Communities</b> are groups of diseases strongly linked to each other and weakly linked to the rest,
+  found with the Leiden algorithm (Newman modularity). The names shown are the 3 central diseases of each
+  group.</p>
+  <p><b>Bridge diseases</b> are those on the shortest path between many pairs of diseases (betweenness) or
+  those whose links are spread across several communities (participation).</p>
+  <p><b>Trigger ↔ outcome</b>: for each disease, the balance between directed trajectories that leave it
+  (−1, only starts) and those that arrive at it (+1, only ends).</p>
+
+  <h2>Populations</h2>
+  <p>The map can be viewed for all patients or for one subset at a time: sex, age group, race/skin colour or
+  region. For age groups, what counts is the age at which each disease was first recorded, so the same
+  patient can contribute to more than one group, with the diseases of each stage of life.</p>
+  <p>Race/skin colour follows the categories of the Brazilian records: White (<i>Branca</i>), Black
+  (<i>Preta</i>), Brown (<i>Parda</i>), Asian (<i>Amarela</i>) and Indigenous (<i>Indígena</i>).</p>
+
+  <h2>Limits that matter when reading the map</h2>
+  <ul>
+    <li>SIA covers specialty care. Primary care is not in it, so diabetes and hypertension tend to appear
+    late, already with the complication.</li>
+    <li>"First occurrence" is the first SIA record, not disease onset.</li>
+    <li>A person with more than one identifier becomes two, which weakens links.</li>
+    <li>Links that are a coding pattern of a few services are removed from the map: more than half of the
+    patients came from the 3 facilities that record the pair most often <em>and</em>, outside them, the
+    association disappears (upper limit of the RR confidence interval below 1.25). Scarce data outside those
+    services is not enough to remove a link.</li>
+    <li>The race/skin colour category "Asian" (<i>Amarela</i>) is over-recorded in SIA and should not be read
+    at face value.</li>
+    <li>Only diseases with at least 100 patients and links with at least 20 are shown. No
+    individual data are published.</li>
+  </ul>
+
+  <h2>References</h2>
+  <ul>
+    <li>Hidalgo CA et al. A dynamic network approach for the study of human phenotypes.
+    PLoS Comput Biol 2009;5:e1000353.</li>
+    <li>Jensen AB et al. Temporal disease trajectories condensed from population-wide registry data
+    covering 6.2 million patients. Nat Commun 2014;5:4022.</li>
+    <li>Traag VA, Waltman L, van Eck NJ. From Louvain to Leiden: guaranteeing well-connected
+    communities. Sci Rep 2019;9:5233.</li>
+  </ul>
+
+  <h2>Disease names</h2>
+  <p>English: ICD-10 Version 2019, © World Health Organization
+  (<a href="https://icd.who.int/browse10/2019/en">icd.who.int</a>), reproduced verbatim (A90, A91 and I84 from the 2010 version, B59 from 2016). Portuguese: CID-10, DATASUS.</p>
+</div>
+</body>
+</html>

@@ -1,6 +1,10 @@
+<!doctype html>
+<html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mapa de Doenças do SUS</title>
+<title>SUS disease map</title>
+<meta name="description" content="Interactive disease network built from 67 million patients in Brazil's public specialty-care records (SUS/SIA), 2014–2023.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
 <style>
@@ -134,61 +138,70 @@ tr.click:hover td { background: var(--accent-soft); }
   input[type="search"] { width: 100%; }
   .ctl { width: 100%; }
 }
+.langs { justify-self: end; }
+.wrap > *, header > *, .ctl, .card, .scroll { min-width: 0; }
+.ctl select { width: 100%; max-width: 300px; text-overflow: ellipsis; }
 </style>
+</head>
+<body>
 
 <div class="wrap">
   <header>
-    <p class="aviso" role="note"><strong>Versão preliminar.</strong> Resultados ainda não revisados por pares; as análises de sensibilidade estão em andamento e números podem mudar. Associação no registro não é causalidade.</p>
-    <h1 id="titulo">Mapa de doenças do SUS</h1>
-    <p class="sub">Cada ponto é uma categoria da CID-10 (3 caracteres). Duas doenças se ligam quando aparecem no mesmo paciente mais do que o acaso explicaria (φ, RR). Atenção ambulatorial especializada (SIA: BPA-I e APAC), <span id="recorte-txt">—</span>.</p>
+    <div class="seg langs" role="group" aria-label="Language / Idioma">
+      <button type="button" id="lang-en" lang="en" aria-pressed="true">EN</button>
+      <button type="button" id="lang-pt" lang="pt-BR" aria-pressed="false">PT</button>
+    </div>
+    <p class="aviso" role="note" data-t="aviso"><strong>Preliminary version.</strong> Results have not been peer reviewed; sensitivity analyses are under way and numbers may change. Association in the records is not causation.</p>
+    <h1 id="titulo">SUS disease map</h1>
+    <p class="sub"><span data-t="sub">Each dot is an ICD-10 category (3 characters). Two diseases are linked when they appear in the same patient more often than chance would explain (φ, RR). Outpatient specialty care in SUS, Brazil's public health system (SIA records: BPA-I and APAC),</span> <span id="recorte-txt">—</span>.</p>
     <div class="nums" id="nums"></div>
-    <nav class="links" id="links" aria-label="Mais informações">
-      <a href="metodo.html">Como o mapa é feito</a>
-      <a id="baixar-nos" href="#" download>Doenças deste grafo (CSV)</a>
-      <a id="baixar-arestas" href="#" download>Ligações deste grafo (CSV)</a>
+    <nav class="links" id="links" aria-label="More information" data-t-aria="a_links">
+      <a id="lnk-metodo" href="method.html" data-t="metodo">How the map is made</a>
+      <a id="baixar-nos" href="#" download data-t="csv_nos">Diseases in this graph (CSV)</a>
+      <a id="baixar-arestas" href="#" download data-t="csv_ar">Links in this graph (CSV)</a>
     </nav>
   </header>
 
-  <section class="pops" id="ctl-estrato" aria-label="População do grafo">
-    <div class="pops-head"><span class="lbl">População</span>
-      <span class="muted">Um recorte por vez: escolher um valor numa dimensão volta as outras para "Todos".</span></div>
+  <section class="pops" id="ctl-estrato" aria-label="Graph population" data-t-aria="a_pop">
+    <div class="pops-head"><span class="lbl" data-t="pop">Population</span>
+      <span class="muted" data-t="pop_nota">One subset at a time: choosing a value in one dimension sets the others back to "All".</span></div>
     <div class="pops-grid" id="pops"></div>
   </section>
 
-  <div class="bar" role="toolbar" aria-label="Controles do mapa">
-    <div class="ctl"><span>Geometria</span>
+  <div class="bar" role="toolbar" aria-label="Map controls" data-t-aria="a_ctl">
+    <div class="ctl"><span data-t="geo">Layout</span>
       <div class="seg" id="geo">
-        <button type="button" id="geo-rede" aria-pressed="true">Rede</button>
+        <button type="button" id="geo-rede" aria-pressed="true" data-t="rede">Network</button>
         <button type="button" id="geo-umap" aria-pressed="false">UMAP</button>
       </div>
     </div>
-    <div class="ctl"><span>Cor</span>
-      <select id="cor" aria-label="Colorir por">
-        <option value="com">Comunidade (Leiden)</option>
-        <option value="part">Papel de ponte (participação)</option>
-        <option value="desf">Gatilho ↔ desfecho</option>
+    <div class="ctl"><span data-t="cor">Colour</span>
+      <select id="cor" aria-label="Colour by" data-t-aria="a_cor">
+        <option value="com" data-t="o_com">Community (Leiden)</option>
+        <option value="part" data-t="o_part">Bridge role (participation)</option>
+        <option value="desf" data-t="o_desf">Trigger ↔ outcome</option>
       </select>
     </div>
-    <div class="ctl"><span>Destacar comunidade</span>
-      <select id="fcom" aria-label="Destacar comunidade"><option value="">Todas</option></select>
+    <div class="ctl"><span data-t="d_com">Highlight community</span>
+      <select id="fcom" aria-label="Highlight community" data-t-aria="a_com"></select>
     </div>
-    <div class="ctl"><span>Destacar capítulo CID-10</span>
-      <select id="fcap" aria-label="Destacar capítulo"><option value="">Todos</option></select>
+    <div class="ctl"><span data-t="d_cap">Highlight ICD-10 chapter</span>
+      <select id="fcap" aria-label="Highlight chapter" data-t-aria="a_cap"></select>
     </div>
-    <div class="ctl"><span>Buscar</span>
-      <input type="search" id="busca" placeholder="I10, diabetes…" list="lista-cid" aria-label="Buscar CID ou nome" autocomplete="off">
+    <div class="ctl"><span data-t="buscar">Search</span>
+      <input type="search" id="busca" placeholder="I10, diabetes…" list="lista-cid" aria-label="Search by ICD-10 code or name" data-t-aria="a_busca" autocomplete="off">
       <datalist id="lista-cid"></datalist>
     </div>
-    <label class="chk"><input type="checkbox" id="esq" checked> Ligações fortes</label>
+    <label class="chk"><input type="checkbox" id="esq" checked> <span data-t="fortes">Strong links</span></label>
   </div>
 
   <div class="main">
     <div class="stage" id="stage">
-      <canvas id="cv" aria-label="Mapa das doenças; use a busca ou as tabelas abaixo para navegar por teclado"></canvas>
+      <canvas id="cv" aria-label="Disease map; use the search box or the tables below to navigate by keyboard" data-t-aria="a_cv"></canvas>
       <div class="zoom">
-        <button type="button" id="zin" aria-label="Aproximar">+</button>
-        <button type="button" id="zout" aria-label="Afastar">−</button>
-        <button type="button" id="zreset" aria-label="Enquadrar tudo">⤢</button>
+        <button type="button" id="zin" aria-label="Zoom in" data-t-aria="a_zin">+</button>
+        <button type="button" id="zout" aria-label="Zoom out" data-t-aria="a_zout">−</button>
+        <button type="button" id="zreset" aria-label="Fit everything" data-t-aria="a_zres">⤢</button>
       </div>
       <div class="legend" id="legenda"></div>
       <div class="tip" id="tip" hidden></div>
@@ -198,29 +211,211 @@ tr.click:hover td { background: var(--accent-soft); }
 
   <div class="tables">
     <section class="card">
-      <h2>Comunidades</h2>
+      <h2 data-t="h_com">Communities</h2>
       <div class="scroll"><table id="t-com"></table></div>
     </section>
     <section class="card">
-      <h2>Doenças-ponte</h2>
-      <p class="muted">Maior betweenness: por onde passam os caminhos mais curtos entre as especialidades (distância = 1/φ).</p>
+      <h2 data-t="h_pon">Bridge diseases</h2>
+      <p class="muted" data-t="pon_nota">Highest betweenness: the diseases that the shortest paths between specialties go through (distance = 1/φ).</p>
       <div class="scroll"><table id="t-pontes"></table></div>
     </section>
   </div>
 
   <div class="notes">
-    <p><b>Como ler.</b> Na geometria Rede, a posição vem de um layout de força sobre as 8 ligações mais fortes de cada doença. No UMAP, duas doenças ficam perto quando co-ocorrem com as mesmas doenças, mesmo sem ligação direta.</p>
-    <p><b>Setas.</b> “Costuma vir antes/depois” compara, entre pacientes com as duas doenças registradas a 1–60 meses uma da outra, quantos tiveram cada ordem (teste binomial, FDR 1%). Primeira ocorrência = primeiro registro no SIA, não incidência.</p>
-    <p><b>Limites.</b> Atenção primária não está no SIA: diabetes e hipertensão entram tarde, pela complicação (por isso N18 e H36 aparecem antes de E11). Algumas ligações muito fortes entre capítulos podem refletir o serviço que codifica, não a clínica.</p>
+    <p data-t="nota0"><b>How to read it.</b> In the Network layout, positions come from a force-directed layout over the 8 strongest links of each disease. In UMAP, two diseases sit close together when they co-occur with the same diseases, even without a direct link.</p>
+    <p data-t="nota1"><b>Order.</b> “Usually leads to” and “Usually comes after” compare, among patients with both diseases first recorded 1–60 months apart, how many had each order (binomial test, FDR 1%). First occurrence means the first SIA record, not disease onset.</p>
+    <p data-t="nota2"><b>Limits.</b> Primary care is not in SIA: diabetes and hypertension enter late, through their complications (which is why N18 and H36 appear before E11). Some very strong links between chapters may reflect the service that does the coding, not the clinical picture.</p>
+    <p data-t="fonte_cid">English disease names: ICD-10 Version 2019, © World Health Organization (<a href="https://icd.who.int/browse10/2019/en">icd.who.int</a>), reproduced verbatim (A90, A91 and I84 from the 2010 version, B59 from 2016). Portuguese names: CID-10, DATASUS.</p>
   </div>
 </div>
 
 <script type="application/json" id="dados">/*__DADOS__*/</script>
+<script type="application/json" id="rotulos">/*__ROTULOS__*/</script>
+<script type="application/json" id="textos">
+{
+ "en": {
+  "locale": "en-US",
+  "ph": "I10, diabetes…",
+  "tip": "{n} patients · community {c}",
+  "cap_abrev": "ch.",
+  "dica": "Click a dot to see which diseases it is linked to and what usually comes before and after it. Drag to move; scroll to zoom.",
+  "explorar": "Explore",
+  "p_pontes": "Most central bridges",
+  "voltar": "← Back to overview",
+  "f_com": "Community",
+  "f_cap": "Chapter",
+  "f_pac": "Patients",
+  "f_lig": "Links",
+  "f_part": "Participation",
+  "f_desf": "Trigger ↔ outcome",
+  "por_mil": "{x} per 1,000",
+  "rank": "#{r} of {n}",
+  "h_part": "(0 = own community only)",
+  "h_desf": "(−1 starts, +1 ends)",
+  "assoc": "Strongest associations (φ · RR)",
+  "ambas": "{n} patients with both",
+  "sem_assoc": "No associations.",
+  "leva": "Usually leads to",
+  "depois": "Usually comes after",
+  "ordem": "{a} patients in this order, {b} in the reverse order",
+  "sem_traj": "No trajectory with a significant direction.",
+  "nota_traj": "Trajectories show: patients in this order · % of all patients with both, 1–60 months apart.",
+  "outras": "Others",
+  "l_part": "Participation: how evenly links spread across communities",
+  "l_desf": "Position in directed trajectories",
+  "l_neg": "trigger −1",
+  "l_pos": "+1 outcome",
+  "todas": "All",
+  "todos": "All",
+  "th_nuc": "Core (5 most prevalent below)",
+  "th_cid": "Diseases",
+  "th_cap": "Dominant chapter",
+  "th_cod": "ICD-10",
+  "th_doe": "Disease",
+  "titulo": "SUS disease map",
+  "n_pac": "patients with a disease code",
+  "n_cat": "ICD-10 categories",
+  "n_ass": "associations",
+  "n_traj": "directed trajectories",
+  "n_com": "communities (Leiden, γ = 1)",
+  "carregando": "Loading…",
+  "chip_n": "{n} patients",
+  "err_t": "Could not load the data",
+  "err_1": "When the file is opened straight from disk, the browser blocks the data files. In the site folder, run:",
+  "err_2": "then open"
+ },
+ "pt": {
+  "aviso": "<strong>Versão preliminar.<\/strong> Resultados ainda não revisados por pares; as análises de sensibilidade estão em andamento e números podem mudar. Associação no registro não é causalidade.",
+  "sub": "Cada ponto é uma categoria da CID-10 (3 caracteres). Duas doenças se ligam quando aparecem no mesmo paciente mais do que o acaso explicaria (φ, RR). Atenção ambulatorial especializada (SIA: BPA-I e APAC),",
+  "a_links": "Mais informações",
+  "metodo": "Como o mapa é feito",
+  "csv_nos": "Doenças deste grafo (CSV)",
+  "csv_ar": "Ligações deste grafo (CSV)",
+  "a_pop": "População do grafo",
+  "pop": "População",
+  "pop_nota": "Um recorte por vez: escolher um valor numa dimensão volta as outras para \"Todos\".",
+  "a_ctl": "Controles do mapa",
+  "geo": "Geometria",
+  "cor": "Cor",
+  "d_com": "Destacar comunidade",
+  "d_cap": "Destacar capítulo CID-10",
+  "buscar": "Buscar",
+  "rede": "Rede",
+  "o_com": "Comunidade (Leiden)",
+  "o_part": "Papel de ponte (participação)",
+  "o_desf": "Gatilho ↔ desfecho",
+  "a_cor": "Colorir por",
+  "a_com": "Destacar comunidade",
+  "a_cap": "Destacar capítulo",
+  "a_busca": "Buscar CID ou nome",
+  "a_zin": "Aproximar",
+  "a_zout": "Afastar",
+  "a_zres": "Enquadrar tudo",
+  "a_cv": "Mapa das doenças; use a busca ou as tabelas abaixo para navegar por teclado",
+  "fortes": "Ligações fortes",
+  "h_com": "Comunidades",
+  "h_pon": "Doenças-ponte",
+  "pon_nota": "Maior betweenness: por onde passam os caminhos mais curtos entre as especialidades (distância = 1/φ).",
+  "nota0": "<b>Como ler.<\/b> Na geometria Rede, a posição vem de um layout de força sobre as 8 ligações mais fortes de cada doença. No UMAP, duas doenças ficam perto quando co-ocorrem com as mesmas doenças, mesmo sem ligação direta.",
+  "nota1": "<b>Ordem.<\/b> “Costuma levar a” e “Costuma vir depois de” comparam, entre pacientes com as duas doenças registradas a 1–60 meses uma da outra, quantos tiveram cada ordem (teste binomial, FDR 1%). Primeira ocorrência = primeiro registro no SIA, não incidência.",
+  "nota2": "<b>Limites.<\/b> Atenção primária não está no SIA: diabetes e hipertensão entram tarde, pela complicação (por isso N18 e H36 aparecem antes de E11). Algumas ligações muito fortes entre capítulos podem refletir o serviço que codifica, não a clínica.",
+  "fonte_cid": "Nomes das doenças em português: CID-10, DATASUS. Em inglês: ICD-10 Version 2019, © Organização Mundial da Saúde (<a href=\"https://icd.who.int/browse10/2019/en\">icd.who.int<\/a>), sem alteração (A90, A91 e I84 da versão de 2010; B59 da de 2016).",
+  "locale": "pt-BR",
+  "ph": "I10, diabetes…",
+  "tip": "{n} pacientes · comunidade {c}",
+  "cap_abrev": "cap.",
+  "dica": "Clique num ponto para ver com quais doenças ele se liga e o que costuma vir antes e depois. Arraste para mover; role para aproximar.",
+  "explorar": "Explorar",
+  "p_pontes": "Pontes mais centrais",
+  "voltar": "← Voltar à visão geral",
+  "f_com": "Comunidade",
+  "f_cap": "Capítulo",
+  "f_pac": "Pacientes",
+  "f_lig": "Ligações",
+  "f_part": "Participação",
+  "f_desf": "Gatilho ↔ desfecho",
+  "por_mil": "{x} por mil",
+  "rank": "{r}ª de {n}",
+  "h_part": "(0 = só a própria comunidade)",
+  "h_desf": "(−1 inicia, +1 encerra)",
+  "assoc": "Associações mais fortes (φ · RR)",
+  "ambas": "{n} pacientes com as duas",
+  "sem_assoc": "Sem associações.",
+  "leva": "Costuma levar a",
+  "depois": "Costuma vir depois de",
+  "ordem": "{a} pacientes nesta ordem, {b} na inversa",
+  "sem_traj": "Nenhuma trajetória com direção significativa.",
+  "nota_traj": "Nas trajetórias: pacientes nesta ordem · % de todos os que tiveram as duas em 1–60 meses.",
+  "outras": "Outras",
+  "l_part": "Participação: quanto as ligações se dividem entre comunidades",
+  "l_desf": "Posição nas trajetórias dirigidas",
+  "l_neg": "gatilho −1",
+  "l_pos": "+1 desfecho",
+  "todas": "Todas",
+  "todos": "Todos",
+  "th_nuc": "Núcleo (5 mais prevalentes abaixo)",
+  "th_cid": "Doenças",
+  "th_cap": "Capítulo dominante",
+  "th_cod": "CID",
+  "th_doe": "Doença",
+  "titulo": "Mapa de doenças do SUS",
+  "n_pac": "pacientes com CID",
+  "n_cat": "categorias CID-3",
+  "n_ass": "associações",
+  "n_traj": "trajetórias com direção",
+  "n_com": "comunidades (Leiden, γ = 1)",
+  "carregando": "Carregando…",
+  "chip_n": "{n} pacientes",
+  "err_t": "Não foi possível carregar os dados",
+  "err_1": "Abrindo o arquivo direto do disco, o navegador bloqueia a leitura dos dados. Rode, na pasta do site:",
+  "err_2": "e abra"
+ }
+}
+</script>
 <script>
 (() => {
   const $ = (id) => document.getElementById(id);
-  const fmt = new Intl.NumberFormat("pt-BR");
-  const fmt2 = (v, d = 2) => v == null ? "—" : Number(v).toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d });
+
+  // ---- idioma ------------------------------------------------------------
+  // O inglês dos textos fixos é o próprio HTML (lido uma vez); o português deles e os
+  // textos montados aqui no código (nos dois idiomas) vêm do bloco #textos.
+  const TXT = JSON.parse($("textos").textContent);
+  document.querySelectorAll("[data-t]").forEach(el => { TXT.en[el.dataset.t] = el.innerHTML; });
+  document.querySelectorAll("[data-t-aria]").forEach(el => { TXT.en[el.dataset.tAria] = el.getAttribute("aria-label"); });
+  let R = null;  // nomes em inglês (dados/rotulos.json): cid, capitulos, estratos, recorte
+  let L = "en", fmt;
+  const t = (k, v = {}) => TXT[L][k].replace(/\{(\w+)\}/g, (_, x) => v[x]);
+  const fmt2 = (v, d = 2) => v == null ? "—" : Number(v).toLocaleString(TXT[L].locale, { minimumFractionDigits: d, maximumFractionDigits: d });
+  const desc = (i) => (L === "en" && R && R.cid[D.nos.id[i]]) || D.nos.desc[i];
+  const capitulo = (c) => (L === "en" && R && R.capitulos[c]) || D.capitulos[c] || "";
+  const nomeEstrato = (e) => (L === "en" && R && R.estratos[e.id]?.nome) || e.nome;
+  const nomeGrupo = (g) => (L === "en" && R && R.grupos[g]) || g;
+  function idiomaInicial() {
+    const q = new URLSearchParams(location.search).get("lang");
+    if (q === "en" || q === "pt") return q;
+    try { const g = localStorage.getItem("lang"); if (g === "en" || g === "pt") return g; } catch (_) { /* sem armazenamento */ }
+    return "en";
+  }
+  function aplicarIdioma(novo) {
+    L = novo; fmt = new Intl.NumberFormat(TXT[L].locale);
+    document.documentElement.lang = TXT[L].locale;
+    document.querySelectorAll("[data-t]").forEach(el => { el.innerHTML = t(el.dataset.t); });
+    document.querySelectorAll("[data-t-aria]").forEach(el => el.setAttribute("aria-label", t(el.dataset.tAria)));
+    $("busca").placeholder = t("ph");
+    $("lnk-metodo").href = L === "en" ? "method.html" : "metodo.html";
+    $("lang-en").setAttribute("aria-pressed", L === "en"); $("lang-pt").setAttribute("aria-pressed", L === "pt");
+    if (INDICE) { montarFiltros(); if (D) marcar(D.id_site); }
+    if (D) {  // mantém a seleção, os destaques e o zoom
+      popularControles(); $("fcom").value = st.fcom; $("fcap").value = st.fcap; $("busca").value = "";
+      cabecalho(); legenda(); tabelas(); painel(); desenhar();
+    }
+  }
+  for (const l of ["en", "pt"]) $("lang-" + l).onclick = () => {
+    try { localStorage.setItem("lang", l); } catch (_) { /* sem armazenamento */ }
+    const u = new URL(location.href);
+    if (u.searchParams.has("lang")) { u.searchParams.set("lang", l); try { history.replaceState(null, "", u); } catch (_) { /* moldura */ } }
+    aplicarIdioma(l);
+  };
 
   // ---- dados do estrato ativo (trocados pelo seletor) ---------------------
   let D = null, N = 0, idx, viz, sai, entra, raio, porBet, rankBet, comunidades, capDom;
@@ -231,7 +426,7 @@ tr.click:hover td { background: var(--accent-soft); }
     for (const [i, j, p, rr, c, e] of D.arestas) { viz[i].push([j, p / 1000, rr, c, e]); viz[j].push([i, p / 1000, rr, c, e]); }
     viz.forEach(l => l.sort((a, b) => b[1] - a[1]));
     sai = Array.from({ length: N }, () => []); entra = Array.from({ length: N }, () => []);
-    for (const [o, t, a, b, rr] of D.arcos) { sai[o].push([t, a, b, rr]); entra[t].push([o, a, b, rr]); }
+    for (const [o, d, a, b, rr] of D.arcos) { sai[o].push([d, a, b, rr]); entra[d].push([o, a, b, rr]); }
     sai.forEach(l => l.sort((x, y) => y[1] - x[1])); entra.forEach(l => l.sort((x, y) => y[1] - x[1]));
     const cmax = Math.max(...D.nos.c);
     raio = D.nos.c.map(c => 2 + 9 * Math.sqrt(c / cmax));
@@ -356,10 +551,10 @@ tr.click:hover td { background: var(--accent-soft); }
         if (st.fcom !== "" && c !== +st.fcom) continue;
         const m = [...Array(N).keys()].filter(i => D.nos.com[i] === c);
         const xs = m.map(sx).sort((a, b) => a - b), ys = m.map(sy).sort((a, b) => a - b);
-        const x = xs[xs.length >> 1], y = ys[ys.length >> 1], t = nomeCom(c), w = ctx.measureText(t).width;
+        const x = xs[xs.length >> 1], y = ys[ys.length >> 1], rot = nomeCom(c), w = ctx.measureText(rot).width;
         ctx.fillStyle = css.surface; ctx.globalAlpha = 0.88;
         ctx.fillRect(x - w / 2 - 5, y - 10, w + 10, 20); ctx.globalAlpha = 1;
-        ctx.fillStyle = css.ink; ctx.textAlign = "center"; ctx.fillText(t, x, y); ctx.textAlign = "left";
+        ctx.fillStyle = css.ink; ctx.textAlign = "center"; ctx.fillText(rot, x, y); ctx.textAlign = "left";
       }
     }
   }
@@ -413,7 +608,7 @@ tr.click:hover td { background: var(--accent-soft); }
   const tip = $("tip");
   function mostrarTip(i, px, py) {
     const n = D.nos;
-    tip.innerHTML = `<b>${n.id[i]}</b> ${esc(n.desc[i])}<br>${fmt.format(n.c[i])} pacientes · comunidade ${n.com[i] + 1}${n.cap[i] ? " · cap. " + n.cap[i] : ""}`;
+    tip.innerHTML = `<b>${n.id[i]}</b> ${esc(desc(i))}<br>${t("tip", { n: fmt.format(n.c[i]), c: n.com[i] + 1 })}${n.cap[i] ? " · " + t("cap_abrev") + " " + n.cap[i] : ""}`;
     tip.hidden = false;
     const tw = tip.offsetWidth, th = tip.offsetHeight;
     tip.style.left = Math.min(W - tw - 8, px + 14) + "px"; tip.style.top = Math.max(8, Math.min(H - th - 8, py + 14)) + "px";
@@ -428,38 +623,38 @@ tr.click:hover td { background: var(--accent-soft); }
     painel(); desenhar();
   }
   function linhaNo(j, direita, titulo = "") {
-    return `<button type="button" class="lnk" data-i="${j}" title="${esc(titulo)}"><span class="cid">${D.nos.id[j]}</span><span>${esc(D.nos.desc[j])}</span><span>${direita}</span></button>`;
+    return `<button type="button" class="lnk" data-i="${j}" title="${esc(titulo)}"><span class="cid">${D.nos.id[j]}</span><span>${esc(desc(j))}</span><span>${direita}</span></button>`;
   }
   function painel() {
     const P = $("painel");
     if (st.sel < 0) {
       const top = porBet.slice(0, 10);
-      P.innerHTML = `<h2>Explorar</h2>
-        <p class="hint">Clique num ponto para ver com quais doenças ele se liga e o que costuma vir antes e depois. Arraste para mover; role para aproximar.</p>
-        <h2>Pontes mais centrais</h2>
+      P.innerHTML = `<h2>${t("explorar")}</h2>
+        <p class="hint">${t("dica")}</p>
+        <h2>${t("p_pontes")}</h2>
         <div class="lst">${top.map(j => linhaNo(j, fmt2(D.nos.bet[j], 3))).join("")}</div>`;
     } else {
       const i = st.sel, n = D.nos, c = n.com[i];
       const cor = c < 8 ? css.series[c] : css.outras;
       const pct = (a, b) => Math.round(100 * a / (a + b)) + "%";
-      P.innerHTML = `<button type="button" class="clear" id="limpar">← Voltar à visão geral</button>
-        <div><div class="big">${n.id[i]}</div><div class="desc">${esc(n.desc[i])}</div></div>
+      P.innerHTML = `<button type="button" class="clear" id="limpar">${t("voltar")}</button>
+        <div><div class="big">${n.id[i]}</div><div class="desc">${esc(desc(i))}</div></div>
         <dl class="facts">
-          <dt>Comunidade</dt><dd><span class="sw" style="display:inline-block;background:${cor};margin-right:6px"></span>${esc(nomeCom(c))}</dd>
-          <dt>Capítulo</dt><dd>${n.cap[i] ? esc(n.cap[i] + " · " + (D.capitulos[n.cap[i]] || "")) : "—"}</dd>
-          <dt>Pacientes</dt><dd>${fmt.format(n.c[i])} (${fmt2(n.prev[i], 2)} por mil)</dd>
-          <dt>Ligações</dt><dd>${fmt.format(n.grau[i])}</dd>
-          <dt>Betweenness</dt><dd>${fmt2(n.bet[i], 4)} · ${rankBet[i]}ª de ${N}</dd>
-          <dt>Participação</dt><dd>${fmt2(n.part[i], 2)} <span class="muted">(0 = só a própria comunidade)</span></dd>
-          <dt>Gatilho ↔ desfecho</dt><dd>${n.desf[i] == null ? "—" : fmt2(n.desf[i], 2)} <span class="muted">(−1 inicia, +1 encerra)</span></dd>
+          <dt>${t("f_com")}</dt><dd><span class="sw" style="display:inline-block;background:${cor};margin-right:6px"></span>${esc(nomeCom(c))}</dd>
+          <dt>${t("f_cap")}</dt><dd>${n.cap[i] ? esc(n.cap[i] + " · " + capitulo(n.cap[i])) : "—"}</dd>
+          <dt>${t("f_pac")}</dt><dd>${fmt.format(n.c[i])} (${t("por_mil", { x: fmt2(n.prev[i], 2) })})</dd>
+          <dt>${t("f_lig")}</dt><dd>${fmt.format(n.grau[i])}</dd>
+          <dt>Betweenness</dt><dd>${fmt2(n.bet[i], 4)} · ${t("rank", { r: fmt.format(rankBet[i]), n: fmt.format(N) })}</dd>
+          <dt>${t("f_part")}</dt><dd>${fmt2(n.part[i], 2)} <span class="muted">${t("h_part")}</span></dd>
+          <dt>${t("f_desf")}</dt><dd>${n.desf[i] == null ? "—" : fmt2(n.desf[i], 2)} <span class="muted">${t("h_desf")}</span></dd>
         </dl>
-        <h2>Associações mais fortes (φ · RR)</h2>
-        <div class="lst">${viz[i].slice(0, 12).map(([j, p, rr, cc]) => linhaNo(j, `${fmt2(p, 3)} · ${fmt2(rr, 1)}`, fmt.format(cc) + " pacientes com as duas")).join("") || '<p class="hint">Sem associações.</p>'}</div>
-        <h2>Costuma levar a</h2>
-        <div class="lst">${sai[i].slice(0, 8).map(([j, a, b]) => linhaNo(j, `${fmt.format(a)} · ${pct(a, b)}`, `${a} pacientes nesta ordem, ${b} na inversa`)).join("") || '<p class="hint">Nenhuma trajetória com direção significativa.</p>'}</div>
-        <h2>Costuma vir depois de</h2>
-        <div class="lst">${entra[i].slice(0, 8).map(([j, a, b]) => linhaNo(j, `${fmt.format(a)} · ${pct(a, b)}`, `${a} pacientes nesta ordem, ${b} na inversa`)).join("") || '<p class="hint">Nenhuma trajetória com direção significativa.</p>'}</div>
-        <p class="muted">Nas trajetórias: pacientes nesta ordem · % de todos os que tiveram as duas em 1–60 meses.</p>`;
+        <h2>${t("assoc")}</h2>
+        <div class="lst">${viz[i].slice(0, 12).map(([j, p, rr, cc]) => linhaNo(j, `${fmt2(p, 3)} · ${fmt2(rr, 1)}`, t("ambas", { n: fmt.format(cc) }))).join("") || `<p class="hint">${t("sem_assoc")}</p>`}</div>
+        <h2>${t("leva")}</h2>
+        <div class="lst">${sai[i].slice(0, 8).map(([j, a, b]) => linhaNo(j, `${fmt.format(a)} · ${pct(a, b)}`, t("ordem", { a: fmt.format(a), b: fmt.format(b) }))).join("") || `<p class="hint">${t("sem_traj")}</p>`}</div>
+        <h2>${t("depois")}</h2>
+        <div class="lst">${entra[i].slice(0, 8).map(([j, a, b]) => linhaNo(j, `${fmt.format(a)} · ${pct(a, b)}`, t("ordem", { a: fmt.format(a), b: fmt.format(b) }))).join("") || `<p class="hint">${t("sem_traj")}</p>`}</div>
+        <p class="muted">${t("nota_traj")}</p>`;
       $("limpar").onclick = () => selecionar(-1);
     }
     P.querySelectorAll(".lnk").forEach(b => b.onclick = () => selecionar(+b.dataset.i, true));
@@ -470,16 +665,16 @@ tr.click:hover td { background: var(--accent-soft); }
     const L = $("legenda");
     if (st.cor === "com") {
       const linhas = comunidades.slice(0, 8).map(c => `<div class="row"><span class="sw" style="background:${css.series[c]}"></span>${esc(nomeCom(c))}</div>`);
-      if (comunidades.length > 8) linhas.push(`<div class="row"><span class="sw" style="background:${css.outras}"></span>Outras (${comunidades.slice(8).map(c => c + 1).join(", ")})</div>`);
+      if (comunidades.length > 8) linhas.push(`<div class="row"><span class="sw" style="background:${css.outras}"></span>${t("outras")} (${comunidades.slice(8).map(c => c + 1).join(", ")})</div>`);
       L.innerHTML = linhas.join("");
     } else if (st.cor === "part") {
-      L.innerHTML = `<div>Participação: fração das ligações fora da própria comunidade</div>
+      L.innerHTML = `<div>${t("l_part")}</div>
         <div class="ramp">${css.seq.map(c => `<i style="background:${c}"></i>`).join("")}</div>
-        <div class="ends"><span>0</span><span>0,5</span><span>1</span></div>`;
+        <div class="ends"><span>0</span><span>${fmt2(0.5, 1)}</span><span>1</span></div>`;
     } else {
-      L.innerHTML = `<div>Posição nas trajetórias dirigidas</div>
+      L.innerHTML = `<div>${t("l_desf")}</div>
         <div class="ramp"><i style="background:${css.neg}"></i><i style="background:${mistura(css.mid, css.neg, 0.5)}"></i><i style="background:${css.mid}"></i><i style="background:${mistura(css.mid, css.pos, 0.5)}"></i><i style="background:${css.pos}"></i></div>
-        <div class="ends"><span>gatilho −1</span><span>+1 desfecho</span></div>`;
+        <div class="ends"><span>${t("l_neg")}</span><span>${t("l_pos")}</span></div>`;
     }
   }
 
@@ -497,18 +692,18 @@ tr.click:hover td { background: var(--accent-soft); }
   $("esq").onchange = (e) => { st.esq = e.target.checked; desenhar(); };
   const romano = (r) => ({ I:1,II:2,III:3,IV:4,V:5,VI:6,VII:7,VIII:8,IX:9,X:10,XI:11,XII:12,XIII:13,XIV:14,XV:15,XVI:16,XVII:17,XVIII:18,XIX:19,XX:20,XXI:21,XXII:22 }[r] || 99);
   function popularControles() {
-    $("fcom").innerHTML = '<option value="">Todas</option>' +
+    $("fcom").innerHTML = `<option value="">${t("todas")}</option>` +
       comunidades.map(c => `<option value="${c}">${esc(nomeCom(c))}</option>`).join("");
     const caps = [...new Set(D.nos.cap.filter(Boolean))].sort((a, b) => romano(a) - romano(b));
-    $("fcap").innerHTML = '<option value="">Todos</option>' +
-      caps.map(c => `<option value="${c}">${c} · ${esc(D.capitulos[c] || "")}</option>`).join("");
-    $("lista-cid").innerHTML = D.nos.id.map((c, i) => `<option value="${c} — ${esc(D.nos.desc[i])}"></option>`).join("");
+    $("fcap").innerHTML = `<option value="">${t("todos")}</option>` +
+      caps.map(c => `<option value="${c}">${c} · ${esc(capitulo(c))}</option>`).join("");
+    $("lista-cid").innerHTML = D.nos.id.map((c, i) => `<option value="${c} — ${esc(desc(i))}"></option>`).join("");
   }
   $("busca").addEventListener("change", (e) => {
     const q = e.target.value.trim(); if (!q) return;
     const cod = q.split(/\s|—/)[0].toUpperCase();
     let i = idx.has(cod) ? idx.get(cod) : -1;
-    if (i < 0) { const ql = q.toLowerCase(); i = D.nos.desc.findIndex(d => d.toLowerCase().includes(ql)); }
+    if (i < 0) { const ql = q.toLowerCase(); i = D.nos.id.findIndex((_, k) => desc(k).toLowerCase().includes(ql)); }
     if (i >= 0) { st.fcom = ""; st.fcap = ""; $("fcom").value = ""; $("fcap").value = ""; selecionar(i, true); }
   });
   window.addEventListener("keydown", (e) => { if (e.key === "Escape" && st.sel >= 0) selecionar(-1); });
@@ -520,27 +715,27 @@ tr.click:hover td { background: var(--accent-soft); }
       const cor = c < 8 ? css.series[c] : css.outras;
       return `<tr class="click" data-c="${c}"><td class="num">${c + 1}</td>
         <td><span class="sw" style="display:inline-block;background:${cor}"></span></td>
-        <td><span class="cid">${esc(D.comunidades[String(c)])}</span><div class="muted">${m.slice(0, 5).map(i => esc(D.nos.id[i] + " " + D.nos.desc[i])).join(" · ")}</div></td>
-        <td class="num">${m.length}</td><td>${esc(capDom[c] + " · " + (D.capitulos[capDom[c]] || ""))}</td></tr>`;
+        <td><span class="cid">${esc(D.comunidades[String(c)])}</span><div class="muted">${m.slice(0, 5).map(i => esc(D.nos.id[i] + " " + desc(i))).join(" · ")}</div></td>
+        <td class="num">${m.length}</td><td>${esc(capDom[c] + " · " + capitulo(capDom[c]))}</td></tr>`;
     });
-    $("t-com").innerHTML = `<thead><tr><th>#</th><th></th><th>Núcleo (5 mais prevalentes abaixo)</th><th>CID-3</th><th>Capítulo dominante</th></tr></thead><tbody>${linhas.join("")}</tbody>`;
+    $("t-com").innerHTML = `<thead><tr><th>#</th><th></th><th>${t("th_nuc")}</th><th>${t("th_cid")}</th><th>${t("th_cap")}</th></tr></thead><tbody>${linhas.join("")}</tbody>`;
     $("t-com").querySelectorAll("tr.click").forEach(tr => tr.onclick = () => {
       st.fcom = tr.dataset.c; $("fcom").value = tr.dataset.c; st.fcap = ""; $("fcap").value = ""; selecionar(-1);
       stage.scrollIntoView({ behavior: "smooth", block: "center" });
     });
-    $("t-pontes").innerHTML = `<thead><tr><th>CID</th><th>Doença</th><th>Betw.</th><th>Partic.</th><th>Com.</th></tr></thead><tbody>${
-      porBet.slice(0, 20).map(i => `<tr class="click" data-i="${i}"><td class="cid">${D.nos.id[i]}</td><td>${esc(D.nos.desc[i])}</td><td class="num">${fmt2(D.nos.bet[i], 3)}</td><td class="num">${fmt2(D.nos.part[i], 2)}</td><td class="num">${D.nos.com[i] + 1}</td></tr>`).join("")}</tbody>`;
+    $("t-pontes").innerHTML = `<thead><tr><th>${t("th_cod")}</th><th>${t("th_doe")}</th><th>Betw.</th><th>Partic.</th><th>Com.</th></tr></thead><tbody>${
+      porBet.slice(0, 20).map(i => `<tr class="click" data-i="${i}"><td class="cid">${D.nos.id[i]}</td><td>${esc(desc(i))}</td><td class="num">${fmt2(D.nos.bet[i], 3)}</td><td class="num">${fmt2(D.nos.part[i], 2)}</td><td class="num">${D.nos.com[i] + 1}</td></tr>`).join("")}</tbody>`;
     $("t-pontes").querySelectorAll("tr.click").forEach(tr => tr.onclick = () => { selecionar(+tr.dataset.i, true); stage.scrollIntoView({ behavior: "smooth", block: "center" }); });
   }
 
   // ---- cabeçalho ------------------------------------------------------------------
   function cabecalho() {
-    const nome = D.estrato_nome || D.estrato;
-    const rec = D.recorte_nome || "";
-    $("titulo").textContent = `Mapa de doenças do SUS${rec ? " · " + rec : ""} · ${nome}`;
-    document.title = `Mapa de Doenças · ${rec ? rec + " · " : ""}${nome}`;
-    $("recorte-txt").textContent = D.recorte_txt || "";
-    $("nums").innerHTML = `<span><b>${fmt.format(D.n_pacientes || 0)}</b> pacientes com CID</span><span><b>${fmt.format(N)}</b> categorias CID-3</span><span><b>${fmt.format(D.arestas.length)}</b> associações</span><span><b>${fmt.format(D.arcos.length)}</b> trajetórias com direção</span><span><b>${comunidades.length}</b> comunidades (Leiden, γ = 1)</span>`;
+    const nome = nomeEstrato({ id: D.id_site ?? D.estrato, nome: D.estrato_nome || D.estrato });
+    const rec = (L === "en" && R?.recorte_nome) || D.recorte_nome || "";
+    $("titulo").textContent = `${t("titulo")}${rec ? " · " + rec : ""} · ${nome}`;
+    document.title = `${t("titulo")} · ${rec ? rec + " · " : ""}${nome}`;
+    $("recorte-txt").textContent = (L === "en" && R?.recorte_txt) || D.recorte_txt || "";
+    $("nums").innerHTML = `<span><b>${fmt.format(D.n_pacientes || 0)}</b> ${t("n_pac")}</span><span><b>${fmt.format(N)}</b> ${t("n_cat")}</span><span><b>${fmt.format(D.arestas.length)}</b> ${t("n_ass")}</span><span><b>${fmt.format(D.arcos.length)}</b> ${t("n_traj")}</span><span><b>${comunidades.length}</b> ${t("n_com")}</span>`;
   }
 
   // ---- troca de estrato --------------------------------------------------------------
@@ -555,12 +750,13 @@ tr.click:hover td { background: var(--accent-soft); }
     const e = INDICE.estratos.find(x => x.id === id) || INDICE.estratos[0];
     marcar(e.id);
     try { history.replaceState(null, "", "#" + e.id); } catch (_) { /* moldura sem history */ }
-    $("painel").innerHTML = '<p class="hint">Carregando…</p>';
+    $("painel").innerHTML = `<p class="hint">${t("carregando")}</p>`;
     const r = await fetch(`dados/${e.arquivo}`);
-    if (!r.ok) throw new Error(`HTTP ${r.status} em dados/${e.arquivo}`);
-    usar(await r.json());
-    $("baixar-nos").href = `tabelas/${e.id}_doencas.csv`;
-    $("baixar-arestas").href = `tabelas/${e.id}_ligacoes.csv`;
+    if (!r.ok) throw new Error(`HTTP ${r.status} · dados/${e.arquivo}`);
+    const dados = await r.json(); dados.id_site = e.id;
+    usar(dados);
+    $("baixar-nos").href = `tables/${e.id}_diseases.csv`;
+    $("baixar-arestas").href = `tables/${e.id}_links.csv`;
   }
   let INDICE = null;
 
@@ -571,10 +767,10 @@ tr.click:hover td { background: var(--accent-soft); }
     const grupos = {};
     for (const e of INDICE.estratos) if (e.grupo !== "Geral") (grupos[e.grupo] ||= []).push(e);
     $("pops").innerHTML = Object.entries(grupos).map(([g, es]) => `
-      <div class="pop-row" role="group" aria-label="${esc(g)}"><span class="lbl">${esc(g)}</span>
-        <button type="button" class="chip" data-grupo="${esc(g)}" data-id="${geral ? geral.id : ""}">Todos</button>
+      <div class="pop-row" role="group" aria-label="${esc(nomeGrupo(g))}"><span class="lbl">${esc(nomeGrupo(g))}</span>
+        <button type="button" class="chip" data-grupo="${esc(g)}" data-todos="1" data-id="${geral ? geral.id : ""}">${t("todos")}</button>
         ${es.map(e => `<button type="button" class="chip" data-grupo="${esc(g)}" data-id="${e.id}"
-            title="${esc(e.nome)} · ${fmt.format(e.n_pacientes)} pacientes">${esc(curto(e.nome))}</button>`).join("")}
+            title="${esc(nomeEstrato(e))} · ${t("chip_n", { n: fmt.format(e.n_pacientes) })}">${esc(curto(nomeEstrato(e)))}</button>`).join("")}
       </div>`).join("");
     $("pops").querySelectorAll(".chip").forEach(b => b.onclick = () => carregar(b.dataset.id));
   }
@@ -582,7 +778,7 @@ tr.click:hover td { background: var(--accent-soft); }
     const ativo = INDICE.estratos.find(e => e.id === id);
     $("pops").querySelectorAll(".chip").forEach(b => {
       const mesmoGrupo = ativo && b.dataset.grupo === ativo.grupo;
-      const on = mesmoGrupo ? b.dataset.id === id : b.textContent.trim() === "Todos";
+      const on = mesmoGrupo ? b.dataset.id === id : b.dataset.todos === "1";
       b.setAttribute("aria-pressed", on);
     });
   }
@@ -592,7 +788,7 @@ tr.click:hover td { background: var(--accent-soft); }
   window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", tema);
   new MutationObserver(tema).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
   new ResizeObserver(tamanho).observe(stage);
-  lerCores(); tamanho();
+  lerCores(); L = idiomaInicial(); tamanho();
 
   // ---- início: dados embutidos (arquivo único) ou índice de estratos (site) ----------
   (async () => {
@@ -600,20 +796,30 @@ tr.click:hover td { background: var(--accent-soft); }
     if (embutido && !embutido.startsWith("/*")) {
       $("ctl-estrato").hidden = true;
       $("links").hidden = true;  // arquivo único: sem método nem tabelas ao lado
-      usar(JSON.parse(embutido));
+      const rot = $("rotulos").textContent.trim();
+      if (rot && !rot.startsWith("/*")) R = JSON.parse(rot);
+      aplicarIdioma(L); usar(JSON.parse(embutido));
       return;
     }
     try {
-      const r = await fetch("dados/estratos.json");
-      INDICE = await r.json();
+      aplicarIdioma(L);
+      [INDICE, R] = await Promise.all(["estratos", "rotulos"].map(async (a) => {
+        const r = await fetch(`dados/${a}.json`);
+        if (!r.ok) throw new Error(`HTTP ${r.status} · dados/${a}.json`);
+        return r.json();
+      }));
       montarFiltros();
-      await carregar(location.hash.slice(1));
+      let pedido = location.hash.slice(1);
+      try { pedido = decodeURIComponent(pedido); } catch (_) { /* % solto: usa como veio */ }  // #raca_Indígena
+      await carregar(pedido);
     } catch (err) {
-      $("painel").innerHTML = `<h2>Não foi possível carregar os dados</h2>
-        <p class="hint">Abrindo o arquivo direto do disco, o navegador bloqueia a leitura dos dados. Rode, na pasta do site:</p>
+      $("painel").innerHTML = `<h2>${t("err_t")}</h2>
+        <p class="hint">${t("err_1")}</p>
         <p class="cid">python -m http.server 8000</p>
-        <p class="hint">e abra http://localhost:8000. (${esc(err.message)})</p>`;
+        <p class="hint">${t("err_2")} http://localhost:8000. (${esc(err.message)})</p>`;
     }
   })();
 })();
 </script>
+</body>
+</html>

@@ -1,0 +1,449 @@
+icd10_a,icd10_b,patients_with_both,rr,rr_lo,rr_hi,phi,rr_age_sex_standardised,p_adj,explained_by_age_sex,name_a,name_b
+A04,A09,74,3.7207,2.9216,4.6711,0.049677,2.5539,1.8475e-20,False,Other bacterial intestinal infections,Other gastroenteritis and colitis of infectious and unspecified origin
+A04,B34,61,3.792,2.9006,4.871,0.045615,3.3981,5.7009e-17,False,Other bacterial intestinal infections,Viral infection of unspecified site
+A04,I10,21,2.9512,1.8268,4.5112,0.020952,3.7829,0.00042866,False,Other bacterial intestinal infections,Essential (primary) hypertension
+A04,J03,22,2.7458,1.7208,4.1572,0.019916,1.9534,0.00075261,True,Other bacterial intestinal infections,Acute tonsillitis
+A04,J06,43,2.7755,2.0086,3.7385,0.028444,1.7402,1.1914e-07,True,Other bacterial intestinal infections,Acute upper respiratory infections of multiple and unspecified sites
+A04,J11,82,6.4986,5.1685,8.0665,0.079197,5.253,2.1934e-39,False,Other bacterial intestinal infections,"Influenza, virus not identified"
+A04,N39,23,2.4819,1.5733,3.724,0.018211,2.7317,0.0020747,False,Other bacterial intestinal infections,Other disorders of urinary system
+A04,T78,24,5.0547,3.2387,7.5211,0.035457,3.8339,9.0187e-09,False,Other bacterial intestinal infections,"Adverse effects, not elsewhere classified"
+A08,A09,40,6.8981,4.9281,9.3933,0.058022,3.2699,5.2048e-21,False,Viral and other specified intestinal infections,Other gastroenteritis and colitis of infectious and unspecified origin
+A08,J00,22,7.1501,4.4809,10.825,0.043527,2.9542,3.4784e-11,False,Viral and other specified intestinal infections,Acute nasopharyngitis [common cold]
+A08,J06,41,9.0766,6.5135,12.313,0.069714,3.7196,5.3675e-26,False,Viral and other specified intestinal infections,Acute upper respiratory infections of multiple and unspecified sites
+A09,A90,113,4.0539,3.341,4.8739,0.066095,5.1973,6.1516e-35,False,Other gastroenteritis and colitis of infectious and unspecified origin,Dengue fever [classical dengue]
+A09,B34,347,2.6218,2.3532,2.9127,0.077769,2.278,5.7282e-59,False,Other gastroenteritis and colitis of infectious and unspecified origin,Viral infection of unspecified site
+A09,B86,24,3.3945,2.1749,5.0507,0.026015,2.101,6.4245e-06,True,Other gastroenteritis and colitis of infectious and unspecified origin,Scabies
+A09,H10,69,4.2524,3.3086,5.3817,0.053608,3.0136,1.97e-22,False,Other gastroenteritis and colitis of infectious and unspecified origin,Conjunctivitis
+A09,H60,42,2.9702,2.1406,4.0148,0.030305,2.3708,1.8676e-08,False,Other gastroenteritis and colitis of infectious and unspecified origin,Otitis externa
+A09,H65,43,4.4029,3.1864,5.9307,0.043471,2.856,1.6469e-14,False,Other gastroenteritis and colitis of infectious and unspecified origin,Nonsuppurative otitis media
+A09,H66,33,3.5844,2.4673,5.0338,0.032052,2.1944,1.0777e-08,False,Other gastroenteritis and colitis of infectious and unspecified origin,Suppurative and unspecified otitis media
+A09,I10,94,1.6056,1.2975,1.9648,0.019086,2.9115,0.00018669,False,Other gastroenteritis and colitis of infectious and unspecified origin,Essential (primary) hypertension
+A09,J00,293,3.3745,2.9991,3.7839,0.091552,1.8441,1.4715e-73,False,Other gastroenteritis and colitis of infectious and unspecified origin,Acute nasopharyngitis [common cold]
+A09,J01,58,4.8522,3.6844,6.2725,0.054461,4.4461,8.3834e-22,False,Other gastroenteritis and colitis of infectious and unspecified origin,Acute sinusitis
+A09,J02,108,3.5805,2.9372,4.3229,0.058118,2.0985,1.7103e-28,False,Other gastroenteritis and colitis of infectious and unspecified origin,Acute pharyngitis
+A09,J03,265,4.0199,3.5504,4.5342,0.10112,2.5354,4.5073e-83,False,Other gastroenteritis and colitis of infectious and unspecified origin,Acute tonsillitis
+A09,J06,516,4.048,3.7062,4.4129,0.14333,2.2203,7.9549e-169,False,Other gastroenteritis and colitis of infectious and unspecified origin,Acute upper respiratory infections of multiple and unspecified sites
+A09,J09,53,3.7213,2.7875,4.8675,0.04201,2.1124,1.2791e-14,False,Other gastroenteritis and colitis of infectious and unspecified origin,Influenza due to identified zoonotic or pandemic influenza virus
+A09,J11,384,3.6988,3.3381,4.0879,0.11409,2.7562,1.8349e-110,False,Other gastroenteritis and colitis of infectious and unspecified origin,"Influenza, virus not identified"
+A09,J15,39,2.2419,1.5942,3.0647,0.021199,1.3249,9.1624e-05,True,Other gastroenteritis and colitis of infectious and unspecified origin,"Bacterial pneumonia, not elsewhere classified"
+A09,J18,95,2.5796,2.0871,3.1535,0.039352,1.4819,4.8525e-15,False,Other gastroenteritis and colitis of infectious and unspecified origin,"Pneumonia, organism unspecified"
+A09,J20,65,3.4351,2.6512,4.3784,0.043362,1.5553,3.803e-16,True,Other gastroenteritis and colitis of infectious and unspecified origin,Acute bronchitis
+A09,J21,36,3.6671,2.5684,5.0768,0.03416,1.4338,9.2087e-10,True,Other gastroenteritis and colitis of infectious and unspecified origin,Acute bronchiolitis
+A09,J45,67,2.1772,1.6873,2.7649,0.026782,1.5392,1.477e-07,True,Other gastroenteritis and colitis of infectious and unspecified origin,Asthma
+A09,J68,25,4.2008,2.7185,6.2012,0.0319,2.2826,5.0336e-08,False,Other gastroenteritis and colitis of infectious and unspecified origin,"Respiratory conditions due to inhalation of chemicals, gases, fumes and vapours"
+A09,K30,43,2.531,1.8317,3.4093,0.025825,3.6558,1.2703e-06,False,Other gastroenteritis and colitis of infectious and unspecified origin,Functional dyspepsia
+A09,K52,93,4.4922,3.6258,5.5033,0.065064,2.6209,2.7756e-32,False,Other gastroenteritis and colitis of infectious and unspecified origin,Other noninfective gastroenteritis and colitis
+A09,K59,116,3.6605,3.0248,4.3905,0.061433,1.8544,1.5307e-31,False,Other gastroenteritis and colitis of infectious and unspecified origin,Other functional intestinal disorders
+A09,L01,35,3.0718,2.1396,4.2722,0.028594,1.4392,1.9339e-07,True,Other gastroenteritis and colitis of infectious and unspecified origin,Impetigo
+A09,L03,20,2.3975,1.4645,3.7028,0.016496,2.387,0.0066635,True,Other gastroenteritis and colitis of infectious and unspecified origin,Cellulitis
+A09,M54,286,1.2263,1.0883,1.377,0.014647,1.8497,0.0049002,False,Other gastroenteritis and colitis of infectious and unspecified origin,Dorsalgia
+A09,N30,57,2.5126,1.903,3.2553,0.029509,3.0486,1.2996e-08,False,Other gastroenteritis and colitis of infectious and unspecified origin,Cystitis
+A09,N39,170,2.2296,1.907,2.5911,0.044351,2.6489,2.6413e-20,False,Other gastroenteritis and colitis of infectious and unspecified origin,Other disorders of urinary system
+A09,S60,32,2.0901,1.4296,2.9505,0.01745,2.1388,0.0020911,False,Other gastroenteritis and colitis of infectious and unspecified origin,Superficial injury of wrist and hand
+A09,S90,37,2.5345,1.7845,3.4935,0.023985,2.9207,9.7419e-06,False,Other gastroenteritis and colitis of infectious and unspecified origin,Superficial injury of ankle and foot
+A09,T78,119,3.0462,2.5235,3.6453,0.05252,2.0933,6.053e-25,False,Other gastroenteritis and colitis of infectious and unspecified origin,"Adverse effects, not elsewhere classified"
+A30,G80,29,9.0045,6.0304,12.932,0.057582,8.3992,6.3732e-17,False,Leprosy [Hansen disease],Cerebral palsy
+A68,J00,50,8.2702,6.1383,10.903,0.072189,4.87,1.3962e-28,False,Relapsing fevers,Acute nasopharyngitis [common cold]
+A68,J02,20,9.5226,5.8166,14.707,0.049432,5.8138,4.9178e-12,False,Relapsing fevers,Acute pharyngitis
+A68,K59,29,13.143,8.8019,18.875,0.072207,7.3817,2.2415e-21,False,Relapsing fevers,Other functional intestinal disorders
+A68,N39,23,4.3322,2.7462,6.5004,0.030953,5.42,2.6227e-07,False,Relapsing fevers,Other disorders of urinary system
+A86,N20,32,9.2999,6.3611,13.129,0.061756,8.3446,3.5317e-19,False,Unspecified viral encephalitis,Calculus of kidney and ureter
+A90,B34,120,5.3225,4.4129,6.3645,0.083709,5.4287,3.9051e-49,False,Dengue fever [classical dengue],Viral infection of unspecified site
+A90,H10,32,11.577,7.9188,16.344,0.070408,13.008,7.1043e-22,False,Dengue fever [classical dengue],Conjunctivitis
+A90,I10,23,2.3062,1.4619,3.4604,0.016626,2.3153,0.005678,False,Dengue fever [classical dengue],Essential (primary) hypertension
+A90,J00,65,4.3947,3.3917,5.6014,0.052858,6.1666,4.4381e-21,False,Dengue fever [classical dengue],Acute nasopharyngitis [common cold]
+A90,J01,31,15.224,10.344,21.61,0.081214,14.11,9.8532e-25,False,Dengue fever [classical dengue],Acute sinusitis
+A90,J02,23,4.4763,2.8376,6.7166,0.031619,5.9304,1.9339e-07,False,Dengue fever [classical dengue],Acute pharyngitis
+A90,J03,68,6.0555,4.7023,7.6768,0.068362,7.3272,5.7485e-30,False,Dengue fever [classical dengue],Acute tonsillitis
+A90,J06,118,5.4343,4.4981,6.5079,0.084208,7.7041,3.8372e-49,False,Dengue fever [classical dengue],Acute upper respiratory infections of multiple and unspecified sites
+A90,J11,103,5.8242,4.7539,7.0636,0.082362,6.5164,4.6448e-45,False,Dengue fever [classical dengue],"Influenza, virus not identified"
+A90,J18,29,4.6228,3.096,6.6391,0.036447,7.7444,1.0664e-09,False,Dengue fever [classical dengue],"Pneumonia, organism unspecified"
+A90,M25,44,3.6958,2.6854,4.9615,0.037559,3.4611,1.5155e-11,False,Dengue fever [classical dengue],"Other joint disorders, not elsewhere classified"
+A90,M54,115,2.8947,2.3899,3.4747,0.049523,2.5428,6.3163e-23,False,Dengue fever [classical dengue],Dorsalgia
+A90,M79,48,2.854,2.1044,3.7841,0.030843,2.5877,8.0352e-09,False,Dengue fever [classical dengue],"Other soft tissue disorders, not elsewhere classified"
+A90,N30,28,7.2455,4.8146,10.472,0.049207,6.6875,6.6999e-14,False,Dengue fever [classical dengue],Cystitis
+A90,N39,66,5.0815,3.93,6.4649,0.059454,4.6471,8.8172e-25,False,Dengue fever [classical dengue],Other disorders of urinary system
+B17,B18,24,2.6161,1.6762,3.8925,0.019744,2.0641,0.00072158,True,Other acute viral hepatitis,Chronic viral hepatitis
+B18,B24,38,1.9606,1.3874,2.6911,0.017123,1.6648,0.0023218,True,Chronic viral hepatitis,Unspecified human immunodeficiency virus [HIV] disease
+B18,H44,29,9.0988,6.0936,13.067,0.05819,8.939,1.9805e-17,False,Chronic viral hepatitis,Disorders of globe
+B34,G43,20,2.3598,1.4414,3.6446,0.016102,2.4087,0.0085318,True,Viral infection of unspecified site,Migraine
+B34,G44,24,2.3428,1.5011,3.4859,0.017487,2.4122,0.00297,False,Viral infection of unspecified site,Other headache syndromes
+B34,H10,40,3.0478,2.1774,4.1503,0.030202,2.7148,2.892e-08,False,Viral infection of unspecified site,Conjunctivitis
+B34,H60,47,4.1093,3.0194,5.4645,0.042795,3.9527,2.139e-14,False,Viral infection of unspecified site,Otitis externa
+B34,H65,25,3.1649,2.0481,4.672,0.024745,2.7933,1.6162e-05,False,Viral infection of unspecified site,Nonsuppurative otitis media
+B34,I10,92,1.9428,1.5662,2.3827,0.026589,2.246,8.7715e-08,False,Viral infection of unspecified site,Essential (primary) hypertension
+B34,J00,150,2.1359,1.8078,2.5063,0.039187,1.7968,4.179e-16,False,Viral infection of unspecified site,Acute nasopharyngitis [common cold]
+B34,J01,37,3.8269,2.6945,5.2749,0.035761,3.6872,2.0158e-10,False,Viral infection of unspecified site,Acute sinusitis
+B34,J02,67,2.7462,2.1283,3.4876,0.035191,2.3844,1.0631e-11,False,Viral infection of unspecified site,Acute pharyngitis
+B34,J03,155,2.907,2.4674,3.4024,0.057135,2.5635,4.5799e-30,False,Viral infection of unspecified site,Acute tonsillitis
+B34,J06,275,2.6673,2.3613,3.0019,0.070151,2.2422,2.1526e-47,False,Viral infection of unspecified site,Acute upper respiratory infections of multiple and unspecified sites
+B34,J09,31,2.6911,1.8284,3.8197,0.023359,2.3121,2.6736e-05,False,Viral infection of unspecified site,Influenza due to identified zoonotic or pandemic influenza virus
+B34,J11,415,4.9422,4.4781,5.4414,0.14912,4.5663,1.1494e-165,False,Viral infection of unspecified site,"Influenza, virus not identified"
+B34,J15,32,2.2743,1.5556,3.2106,0.019463,1.9876,0.00051469,False,Viral infection of unspecified site,"Bacterial pneumonia, not elsewhere classified"
+B34,J18,69,2.3165,1.8024,2.9317,0.029345,2.0127,8.8388e-09,False,Viral infection of unspecified site,"Pneumonia, organism unspecified"
+B34,J45,52,2.0891,1.5603,2.7396,0.022172,1.9417,2.4944e-05,False,Viral infection of unspecified site,Asthma
+B34,J68,39,8.1021,5.7614,11.076,0.063333,6.9106,9.2276e-23,False,Viral infection of unspecified site,"Respiratory conditions due to inhalation of chemicals, gases, fumes and vapours"
+B34,K30,39,2.8382,2.0182,3.8799,0.027743,3.0042,3.1326e-07,False,Viral infection of unspecified site,Functional dyspepsia
+B34,K31,35,3.4582,2.4088,4.8095,0.031819,3.6819,1.1716e-08,False,Viral infection of unspecified site,Other diseases of stomach and duodenum
+B34,K52,35,2.0902,1.4559,2.907,0.018175,1.7889,0.0011598,True,Viral infection of unspecified site,Other noninfective gastroenteritis and colitis
+B34,L02,88,1.5074,1.209,1.8571,0.015922,1.5027,0.0028928,False,Viral infection of unspecified site,"Cutaneous abscess, furuncle and carbuncle"
+B34,L03,31,4.5945,3.1217,6.5215,0.037964,4.6616,8.8617e-11,False,Viral infection of unspecified site,Cellulitis
+B34,M54,298,1.5798,1.4055,1.7697,0.033576,1.6793,2.1983e-13,False,Viral infection of unspecified site,Dorsalgia
+B34,N23,34,2.9621,2.0513,4.1392,0.027054,3.0543,9.4573e-07,False,Viral infection of unspecified site,Unspecified renal colic
+B34,N30,65,3.5424,2.7339,4.5151,0.044381,3.6081,1.3954e-16,False,Viral infection of unspecified site,Cystitis
+B34,N39,161,2.6106,2.2229,3.0465,0.051982,2.653,4.9586e-26,False,Viral infection of unspecified site,Other disorders of urinary system
+B34,S60,29,2.3418,1.5683,3.3632,0.01922,2.2906,0.00070976,False,Viral infection of unspecified site,Superficial injury of wrist and hand
+B34,S90,25,2.1173,1.3702,3.1255,0.015626,2.1918,0.0090278,False,Viral infection of unspecified site,Superficial injury of ankle and foot
+B34,S91,44,1.8503,1.3444,2.484,0.016915,1.9124,0.0022666,False,Viral infection of unspecified site,Open wound of ankle and foot
+B34,T78,98,3.1016,2.518,3.7798,0.048265,2.7986,7.9697e-21,False,Viral infection of unspecified site,"Adverse effects, not elsewhere classified"
+B86,J06,26,4.7207,3.0837,6.9169,0.035469,2.6379,2.8006e-09,False,Scabies,Acute upper respiratory infections of multiple and unspecified sites
+C16,K59,25,7.4426,4.8164,10.987,0.047313,5.9884,1.1364e-12,False,Malignant neoplasm of stomach,Other functional intestinal disorders
+C50,D48,30,25.771,17.388,36.79,0.10673,12.041,1.4653e-30,False,Malignant neoplasm of breast,Neoplasm of uncertain or unknown behaviour of other and unspecified sites
+C50,N63,35,29.459,20.519,40.97,0.12389,12.236,6.5474e-38,False,Malignant neoplasm of breast,Unspecified lump in breast
+C53,D06,66,35.001,27.069,44.529,0.18671,12.985,9.3541e-79,False,Malignant neoplasm of cervix uteri,Carcinoma in situ of cervix uteri
+C53,N72,20,9.7345,5.9461,15.034,0.050075,3.7841,3.6096e-12,False,Malignant neoplasm of cervix uteri,Inflammatory disease of cervix uteri
+C53,N87,126,17.169,14.302,20.442,0.17625,6.5945,1.8724e-113,False,Malignant neoplasm of cervix uteri,Dysplasia of cervix uteri
+D06,N72,21,16.972,10.506,25.943,0.07096,6.2281,1.7398e-17,False,Carcinoma in situ of cervix uteri,Inflammatory disease of cervix uteri
+D06,N87,131,29.64,24.782,35.172,0.24193,10.682,1.4128e-155,False,Carcinoma in situ of cervix uteri,Dysplasia of cervix uteri
+D25,N83,21,69.631,43.103,106.44,0.15021,27.483,1.7563e-30,False,Leiomyoma of uterus,"Noninflammatory disorders of ovary, fallopian tube and broad ligament"
+D48,N60,34,32.41,22.445,45.29,0.12845,13.383,3.0505e-38,False,Neoplasm of uncertain or unknown behaviour of other and unspecified sites,Benign mammary dysplasia
+D48,N63,27,19.758,13.021,28.747,0.0876,9.5251,2.4181e-24,False,Neoplasm of uncertain or unknown behaviour of other and unspecified sites,Unspecified lump in breast
+D48,N64,22,24.903,15.607,37.704,0.089678,12.638,6.3368e-22,False,Neoplasm of uncertain or unknown behaviour of other and unspecified sites,Other disorders of breast
+E11,I10,26,10.505,6.862,15.392,0.060073,4.9923,4.7391e-17,False,Type 2 diabetes mellitus,Essential (primary) hypertension
+E11,M54,22,2.2314,1.3984,3.3783,0.015981,1.5133,0.0076415,True,Type 2 diabetes mellitus,Dorsalgia
+F10,F19,27,28.613,18.856,41.631,0.1071,12.541,9.8818e-29,False,Mental and behavioural disorders due to use of alcohol,Mental and behavioural disorders due to multiple drug use and use of other psychoactive substances
+F20,F32,20,5.355,3.271,8.2704,0.033731,4.6736,1.0545e-07,False,Schizophrenia,Depressive episode
+F20,F41,26,4.3657,2.8518,6.3968,0.033011,3.7521,3.2717e-08,False,Schizophrenia,Other anxiety disorders
+F20,F99,22,5.4744,3.4308,8.2883,0.035961,4.6011,1.1939e-08,False,Schizophrenia,"Mental disorder, not otherwise specified"
+F32,F41,40,4.5268,3.234,6.1642,0.0422,3.2482,3.8315e-13,False,Depressive episode,Other anxiety disorders
+F41,J06,60,1.6041,1.2241,2.0648,0.015104,2.5095,0.0066977,False,Other anxiety disorders,Acute upper respiratory infections of multiple and unspecified sites
+F41,M79,52,1.7949,1.3405,2.3537,0.01741,1.6538,0.0013698,True,Other anxiety disorders,"Other soft tissue disorders, not elsewhere classified"
+F41,N39,57,2.5476,1.9295,3.3007,0.029682,1.996,1.3639e-08,False,Other anxiety disorders,Other disorders of urinary system
+F70,F71,48,56.249,41.474,74.578,0.2037,26.845,5.6366e-67,False,Mild mental retardation,Moderate mental retardation
+F70,F84,58,32.169,24.427,41.586,0.16742,14.657,5.7049e-67,False,Mild mental retardation,Pervasive developmental disorders
+F70,F90,38,32.792,23.205,45.009,0.13669,14.011,3.5452e-43,False,Mild mental retardation,Hyperkinetic disorders
+F70,G80,38,15.507,10.974,21.285,0.090984,7.6488,5.7407e-31,False,Mild mental retardation,Cerebral palsy
+F71,F72,26,59.797,39.062,87.617,0.15461,35.203,2.4676e-36,False,Moderate mental retardation,Severe mental retardation
+F71,F84,42,19.035,13.718,25.729,0.1072,10.243,7.4468e-38,False,Moderate mental retardation,Pervasive developmental disorders
+F71,F90,24,16.923,10.843,25.18,0.075764,8.0746,4.8297e-20,False,Moderate mental retardation,Hyperkinetic disorders
+F71,G80,21,7.0025,4.3347,10.704,0.041662,3.955,3.5594e-10,False,Moderate mental retardation,Cerebral palsy
+F72,F84,26,28.302,18.488,41.469,0.10459,19.059,6.8557e-28,False,Severe mental retardation,Pervasive developmental disorders
+F80,F84,20,17.384,10.619,26.848,0.070256,5.9088,5.5085e-17,False,Specific developmental disorders of speech and language,Pervasive developmental disorders
+F83,F84,41,28.942,20.769,39.263,0.13299,10.806,8.2054e-45,False,Mixed specific developmental disorders,Pervasive developmental disorders
+F83,G80,24,12.465,7.9866,18.547,0.063715,5.4043,3.5405e-17,False,Mixed specific developmental disorders,Cerebral palsy
+F84,F90,86,28.701,22.957,35.446,0.19203,11.582,8.6024e-96,False,Pervasive developmental disorders,Hyperkinetic disorders
+F84,G40,37,11.431,8.0485,15.756,0.07517,8.2038,3.7413e-25,False,Pervasive developmental disorders,Epilepsy
+F84,G80,109,17.203,14.125,20.752,0.16384,7.8075,8.385e-97,False,Pervasive developmental disorders,Cerebral palsy
+F84,G82,28,11.647,7.7396,16.834,0.066074,8.965,3.5458e-19,False,Pervasive developmental disorders,Paraplegia and tetraplegia
+F84,H90,22,4.8256,3.0242,7.3061,0.032759,4.5947,1.1288e-07,False,Pervasive developmental disorders,Conductive and sensorineural hearing loss
+F90,G80,51,12.523,9.3243,16.466,0.093269,5.4767,4.2824e-37,False,Hyperkinetic disorders,Cerebral palsy
+G40,G80,48,10.911,8.045,14.467,0.083396,8.1735,4.9446e-32,False,Epilepsy,Cerebral palsy
+G43,M54,32,2.1427,1.4656,3.0249,0.018263,1.8767,0.0010946,True,Migraine,Dorsalgia
+G43,N39,20,4.0963,2.5021,6.3263,0.027578,3.1538,5.5647e-06,False,Migraine,Other disorders of urinary system
+G44,J11,22,2.7378,1.7158,4.1451,0.019952,3.1936,0.00070621,False,Other headache syndromes,"Influenza, virus not identified"
+G44,M54,41,2.2713,1.6299,3.0813,0.022345,1.8973,2.7987e-05,False,Other headache syndromes,Dorsalgia
+G54,M54,39,4.3737,3.1101,5.979,0.041636,3.2814,1.1974e-13,False,Nerve root and plexus disorders,Dorsalgia
+G80,G81,62,18.908,14.497,24.24,0.13,21.021,1.0486e-56,False,Cerebral palsy,Hemiplegia
+G80,G82,74,22.649,17.784,28.433,0.15686,17.662,2.2458e-74,False,Cerebral palsy,Paraplegia and tetraplegia
+G80,G83,28,23.525,15.632,34,0.09837,16.893,4.739e-28,False,Cerebral palsy,Other paralytic syndromes
+G80,H90,20,3.2278,1.9716,4.9851,0.022274,3.0467,0.00020461,False,Cerebral palsy,Conductive and sensorineural hearing loss
+G80,I64,28,6.7214,4.4663,9.7143,0.04684,10.801,3.7909e-13,False,Cerebral palsy,"Stroke, not specified as haemorrhage or infarction"
+G80,I69,20,8.1617,4.9854,12.605,0.044916,11.334,7.172e-11,False,Cerebral palsy,Sequelae of cerebrovascular disease
+G80,M21,25,10.875,7.038,16.054,0.059981,7.381,1.7286e-16,False,Cerebral palsy,Other acquired deformities of limbs
+G80,M25,40,2.4948,1.7824,3.3973,0.024205,3.4504,7.9617e-06,False,Cerebral palsy,"Other joint disorders, not elsewhere classified"
+G81,G82,34,27.33,18.927,38.191,0.1173,23.305,1.1432e-35,False,Hemiplegia,Paraplegia and tetraplegia
+G81,I64,28,17.653,11.73,25.513,0.083819,8.5095,6.1594e-24,False,Hemiplegia,"Stroke, not specified as haemorrhage or infarction"
+G81,I69,30,32.153,21.694,45.9,0.12012,14.194,1.6788e-33,False,Hemiplegia,Sequelae of cerebrovascular disease
+G82,M21,20,22.931,14.007,35.416,0.081751,19.781,3.4657e-19,False,Paraplegia and tetraplegia,Other acquired deformities of limbs
+H10,J00,44,5.1104,3.7132,6.8605,0.048743,3.3664,1.2375e-16,False,Conjunctivitis,Acute nasopharyngitis [common cold]
+H10,J02,22,7.3554,4.6096,11.136,0.044023,5.1577,4.807e-11,False,Conjunctivitis,Acute pharyngitis
+H10,J03,40,6.1191,4.3716,8.3325,0.052718,4.4601,1.2163e-17,False,Conjunctivitis,Acute tonsillitis
+H10,J06,93,7.3576,5.9385,9.0136,0.091946,4.8152,1.5756e-50,False,Conjunctivitis,Acute upper respiratory infections of multiple and unspecified sites
+H10,J11,38,3.6913,2.6122,5.0666,0.034992,3.0065,4.3355e-10,False,Conjunctivitis,"Influenza, virus not identified"
+H10,M54,48,2.0756,1.5304,2.7519,0.02141,2.5065,4.8833e-05,False,Conjunctivitis,Dorsalgia
+H10,M79,28,2.86,1.9005,4.1335,0.023565,3.0373,3.1278e-05,False,Conjunctivitis,"Other soft tissue disorders, not elsewhere classified"
+H10,N39,24,3.1743,2.0338,4.7231,0.024121,3.7617,3.2991e-05,False,Conjunctivitis,Other disorders of urinary system
+H11,H25,42,5.025,3.6216,6.7924,0.046884,2.8222,2.022e-15,False,Other disorders of conjunctiva,Senile cataract
+H11,H40,23,4.9145,3.1154,7.3742,0.033973,3.146,3.5506e-08,False,Other disorders of conjunctiva,Glaucoma
+H25,H26,142,12.068,10.165,14.224,0.15318,2.6202,1.2852e-105,False,Senile cataract,Other cataract
+H25,H35,42,10.385,7.4846,14.038,0.075908,3.7896,1.4406e-27,False,Senile cataract,Other retinal disorders
+H25,H36,29,8.1839,5.4809,11.753,0.054378,2.6985,4.5288e-16,False,Senile cataract,Retinal disorders in diseases classified elsewhere
+H25,H40,100,7.6137,6.1948,9.2603,0.096763,3.1393,1.3045e-53,False,Senile cataract,Glaucoma
+H25,H52,47,2.5853,1.8996,3.4379,0.027345,1.776,2.846e-07,False,Senile cataract,Disorders of refraction and accommodation
+H25,H53,35,15.272,10.638,21.24,0.086834,5.0971,5.0841e-29,False,Senile cataract,Visual disturbances
+H25,H57,23,3.8278,2.4265,5.7436,0.027901,3.1103,2.6198e-06,False,Senile cataract,Other disorders of eye and adnexa
+H26,H35,26,12.816,8.3716,18.778,0.067358,4.7399,7.4544e-19,False,Other cataract,Other retinal disorders
+H26,H36,27,15.189,10.01,22.099,0.0757,5.0205,1.5585e-21,False,Other cataract,Retinal disorders in diseases classified elsewhere
+H26,H40,43,6.5263,4.7231,8.7909,0.056988,2.6614,7.8261e-20,False,Other cataract,Glaucoma
+H26,H52,36,3.9474,2.7647,5.4649,0.035834,2.7602,3.709e-10,False,Other cataract,Disorders of refraction and accommodation
+H26,I10,25,2.2483,1.455,3.3189,0.016786,0.9204,0.0046529,True,Other cataract,Essential (primary) hypertension
+H26,J18,20,2.8594,1.7466,4.4161,0.019763,2.3495,0.0010122,True,Other cataract,"Pneumonia, organism unspecified"
+H35,H40,31,13.689,9.3013,19.431,0.07647,8.2294,1.8848e-23,False,Other retinal disorders,Glaucoma
+H35,H52,25,7.9758,5.1615,11.774,0.049562,6.2713,1.9109e-13,False,Other retinal disorders,Disorders of refraction and accommodation
+H36,H40,44,22.176,16.113,29.77,0.11943,10.97,4.583e-43,False,Retinal disorders in diseases classified elsewhere,Glaucoma
+H40,H52,54,5.3047,3.9851,6.9215,0.055325,3.8161,6.8797e-21,False,Glaucoma,Disorders of refraction and accommodation
+H40,H57,24,7.1334,4.5705,10.614,0.045089,6.0145,8.6082e-12,False,Glaucoma,Other disorders of eye and adnexa
+H52,H57,20,4.2947,2.6233,6.6328,0.028555,3.8595,3.1387e-06,False,Disorders of refraction and accommodation,Other disorders of eye and adnexa
+H54,H57,20,12.398,7.5731,19.148,0.057857,10.845,4.5671e-14,False,Visual impairment including blindness (binocular or monocular),Other disorders of eye and adnexa
+H60,J00,21,2.7988,1.7325,4.2782,0.019906,2.1415,0.00080221,True,Otitis externa,Acute nasopharyngitis [common cold]
+H60,J03,21,3.6863,2.2819,5.635,0.025817,2.9019,1.5758e-05,False,Otitis externa,Acute tonsillitis
+H60,J06,30,2.7235,1.8375,3.8879,0.023261,2.0761,3.1338e-05,False,Otitis externa,Acute upper respiratory infections of multiple and unspecified sites
+H60,J11,42,4.6815,3.374,6.3281,0.044671,4.1384,1.2284e-14,False,Otitis externa,"Influenza, virus not identified"
+H60,N39,24,3.6424,2.3338,5.4196,0.027357,3.5942,3.1387e-06,False,Otitis externa,Other disorders of urinary system
+H60,T78,20,5.9245,3.6188,9.1499,0.036278,4.8135,1.8804e-08,False,Otitis externa,"Adverse effects, not elsewhere classified"
+H65,J00,23,4.4383,2.8135,6.6597,0.0316,2.6458,1.5616e-07,False,Nonsuppurative otitis media,Acute nasopharyngitis [common cold]
+H65,J03,25,6.3542,4.1121,9.38,0.042734,4.215,2.2257e-11,False,Nonsuppurative otitis media,Acute tonsillitis
+H65,J06,50,6.5722,4.878,8.6647,0.062458,3.8844,1.7267e-24,False,Nonsuppurative otitis media,Acute upper respiratory infections of multiple and unspecified sites
+H65,J11,34,5.4873,3.8001,7.668,0.045219,4.2822,6.9976e-14,False,Nonsuppurative otitis media,"Influenza, virus not identified"
+H66,J00,20,4.094,2.5007,6.3228,0.027606,2.282,5.2456e-06,True,Suppurative and unspecified otitis media,Acute nasopharyngitis [common cold]
+H66,J06,38,5.2985,3.7495,7.2726,0.046776,2.9357,3.1405e-15,False,Suppurative and unspecified otitis media,Acute upper respiratory infections of multiple and unspecified sites
+H66,J11,23,3.9376,2.4961,5.9083,0.028739,2.9653,1.2089e-06,False,Suppurative and unspecified otitis media,"Influenza, virus not identified"
+H90,H91,87,44.665,35.774,55.094,0.24379,35.79,4.8701e-116,False,Conductive and sensorineural hearing loss,Other hearing loss
+H90,H93,24,17.22,11.033,25.622,0.076565,16.033,2.4189e-20,False,Conductive and sensorineural hearing loss,"Other disorders of ear, not elsewhere classified"
+I10,I50,20,8.2628,5.0472,12.761,0.045393,4.1959,4.029e-11,False,Essential (primary) hypertension,Heart failure
+I10,J06,76,1.6664,1.3129,2.0858,0.01843,3.63,0.00041988,False,Essential (primary) hypertension,Acute upper respiratory infections of multiple and unspecified sites
+I10,J11,117,3.1499,2.605,3.775,0.053451,4.1917,2.8866e-25,False,Essential (primary) hypertension,"Influenza, virus not identified"
+I10,J18,29,2.201,1.474,3.1609,0.017595,2.4877,0.0022934,False,Essential (primary) hypertension,"Pneumonia, organism unspecified"
+I10,K29,46,2.2854,1.6732,3.0483,0.023347,1.9534,1.2105e-05,False,Essential (primary) hypertension,Gastritis and duodenitis
+I10,K30,22,3.6193,2.2682,5.4797,0.025984,2.8989,1.2229e-05,False,Essential (primary) hypertension,Functional dyspepsia
+I10,M25,59,2.3595,1.7961,3.0436,0.027583,1.6754,1.0856e-07,False,Essential (primary) hypertension,"Other joint disorders, not elsewhere classified"
+I10,M54,178,2.1332,1.8313,2.4706,0.043134,1.5287,1.1542e-19,False,Essential (primary) hypertension,Dorsalgia
+I10,M79,72,2.0383,1.5948,2.5668,0.025153,1.8945,7.612e-07,False,Essential (primary) hypertension,"Other soft tissue disorders, not elsewhere classified"
+I10,N23,23,4.5298,2.8715,6.7969,0.031989,4.0312,1.3655e-07,False,Essential (primary) hypertension,Unspecified renal colic
+I10,N30,22,2.7104,1.6986,4.1036,0.019625,2.6858,0.00091151,False,Essential (primary) hypertension,Cystitis
+I10,N39,73,2.6759,2.0975,3.3646,0.035552,2.7761,5.1236e-12,False,Essential (primary) hypertension,Other disorders of urinary system
+I64,I69,39,32.901,23.396,44.976,0.13873,11.624,1.9724e-44,False,"Stroke, not specified as haemorrhage or infarction",Sequelae of cerebrovascular disease
+J00,J01,40,6.3064,4.5054,8.5876,0.053973,5.6249,2.4178e-18,False,Acute nasopharyngitis [common cold],Acute sinusitis
+J00,J02,134,8.3723,7.0148,9.9158,0.11946,4.3985,5.9238e-79,False,Acute nasopharyngitis [common cold],Acute pharyngitis
+J00,J03,185,5.2888,4.5541,6.1083,0.10332,3.0178,6.422e-75,False,Acute nasopharyngitis [common cold],Acute tonsillitis
+J00,J06,292,4.3171,3.8361,4.8418,0.11222,2.0887,8.615e-99,False,Acute nasopharyngitis [common cold],Acute upper respiratory infections of multiple and unspecified sites
+J00,J11,195,3.5398,3.0604,4.0731,0.077247,2.4472,1.5875e-50,False,Acute nasopharyngitis [common cold],"Influenza, virus not identified"
+J00,J15,41,4.4417,3.1874,6.0257,0.042267,2.3351,2.152e-13,False,Acute nasopharyngitis [common cold],"Bacterial pneumonia, not elsewhere classified"
+J00,J18,76,3.8893,3.0643,4.868,0.051783,1.9789,1.8675e-21,False,Acute nasopharyngitis [common cold],"Pneumonia, organism unspecified"
+J00,J20,77,7.669,6.0523,9.585,0.085437,2.9703,7.5474e-42,False,Acute nasopharyngitis [common cold],Acute bronchitis
+J00,J21,23,4.4153,2.7989,6.6252,0.031471,1.462,1.7195e-07,True,Acute nasopharyngitis [common cold],Acute bronchiolitis
+J00,J45,64,3.9194,3.0184,5.005,0.047785,2.543,3.4642e-18,False,Acute nasopharyngitis [common cold],Asthma
+J00,K52,62,5.644,4.3273,7.2354,0.062248,2.9183,7.607e-26,False,Acute nasopharyngitis [common cold],Other noninfective gastroenteritis and colitis
+J00,K59,115,6.8392,5.6464,8.2094,0.097001,3.0128,1.5989e-57,False,Acute nasopharyngitis [common cold],Other functional intestinal disorders
+J00,L01,33,5.4583,3.7573,7.6655,0.044269,2.2165,2.8348e-13,False,Acute nasopharyngitis [common cold],Impetigo
+J00,N30,32,2.6583,1.8183,3.7528,0.023276,3.6344,2.871e-05,False,Acute nasopharyngitis [common cold],Cystitis
+J00,N39,106,2.62,2.145,3.1688,0.042039,3.4332,6.1374e-17,False,Acute nasopharyngitis [common cold],Other disorders of urinary system
+J00,T14,81,3.6554,2.9029,4.5433,0.050719,3.4322,3.4112e-21,False,Acute nasopharyngitis [common cold],Injury of unspecified body region
+J00,T78,60,2.8946,2.2089,3.7259,0.034984,1.8194,3.0387e-11,False,Acute nasopharyngitis [common cold],"Adverse effects, not elsewhere classified"
+J01,J03,33,6.8528,4.7171,9.6239,0.051698,6.2552,5.3506e-16,False,Acute sinusitis,Acute tonsillitis
+J01,J06,59,6.3362,4.8234,8.1732,0.066194,5.7303,5.0055e-28,False,Acute sinusitis,Acute upper respiratory infections of multiple and unspecified sites
+J01,J11,48,6.3293,4.6667,8.3918,0.059434,5.9818,2.2918e-22,False,Acute sinusitis,"Influenza, virus not identified"
+J01,M54,42,2.4653,1.7768,3.3324,0.025018,2.4978,2.3924e-06,False,Acute sinusitis,Dorsalgia
+J01,M79,27,3.7437,2.4671,5.4468,0.029815,3.744,2.6137e-07,False,Acute sinusitis,"Other soft tissue disorders, not elsewhere classified"
+J01,N39,34,6.1043,4.2274,8.5301,0.048569,5.9083,4.8525e-15,False,Acute sinusitis,Other disorders of urinary system
+J02,J03,83,6.8304,5.4404,8.4673,0.082043,4.132,1.0606e-40,False,Acute pharyngitis,Acute tonsillitis
+J02,J06,124,5.2773,4.3894,6.2921,0.084525,2.7801,3.0933e-50,False,Acute pharyngitis,Acute upper respiratory infections of multiple and unspecified sites
+J02,J11,82,4.2849,3.4079,5.3187,0.05836,3.1151,4.2218e-26,False,Acute pharyngitis,"Influenza, virus not identified"
+J02,J18,28,4.1247,2.7408,5.9613,0.032713,2.3348,2.7606e-08,False,Acute pharyngitis,"Pneumonia, organism unspecified"
+J02,J20,35,10.035,6.9894,13.956,0.067609,4.3438,6.1905e-22,False,Acute pharyngitis,Acute bronchitis
+J02,J45,25,4.4071,2.8521,6.5058,0.032576,3.0345,5.9593e-08,False,Acute pharyngitis,Asthma
+J02,K59,29,4.9646,3.3248,7.1299,0.038471,2.4236,2.0399e-10,False,Acute pharyngitis,Other functional intestinal disorders
+J02,N39,51,3.6286,2.7017,4.7709,0.039846,4.4016,4.2159e-13,False,Acute pharyngitis,Other disorders of urinary system
+J02,T14,25,3.2476,2.1017,4.7942,0.025077,3.0112,1.5615e-05,False,Acute pharyngitis,Injury of unspecified body region
+J02,T78,20,2.7774,1.6965,4.2895,0.019172,1.8368,0.0014557,True,Acute pharyngitis,"Adverse effects, not elsewhere classified"
+J03,J06,294,5.7252,5.0894,6.4184,0.13882,3.2652,1.644e-132,False,Acute tonsillitis,Acute upper respiratory infections of multiple and unspecified sites
+J03,J11,180,4.3038,3.698,4.9805,0.087263,3.2816,6.2573e-59,False,Acute tonsillitis,"Influenza, virus not identified"
+J03,J18,43,2.8984,2.0976,3.9041,0.029547,1.8374,4.9216e-08,False,Acute tonsillitis,"Pneumonia, organism unspecified"
+J03,J20,42,5.5097,3.9709,7.4475,0.050173,2.6637,7.0614e-17,False,Acute tonsillitis,Acute bronchitis
+J03,J45,37,2.9845,2.1013,4.1137,0.028209,2.1832,3.0178e-07,False,Acute tonsillitis,Asthma
+J03,K52,44,5.2757,3.8333,7.0824,0.049771,3.2025,5.7009e-17,False,Acute tonsillitis,Other noninfective gastroenteritis and colitis
+J03,K59,50,3.9165,2.9069,5.1635,0.042076,2.108,4.7139e-14,False,Acute tonsillitis,Other functional intestinal disorders
+J03,L02,50,1.7195,1.2763,2.267,0.015767,1.6816,0.0047738,True,Acute tonsillitis,"Cutaneous abscess, furuncle and carbuncle"
+J03,M54,139,1.4794,1.2437,1.7468,0.019387,2.2132,9.6993e-05,False,Acute tonsillitis,Dorsalgia
+J03,M79,67,1.6845,1.3055,2.1393,0.017617,1.9556,0.00091782,False,Acute tonsillitis,"Other soft tissue disorders, not elsewhere classified"
+J03,N23,21,3.6731,2.2737,5.6148,0.025737,4.9347,1.6623e-05,False,Acute tonsillitis,Unspecified renal colic
+J03,N30,28,3.0637,2.0358,4.4279,0.025155,3.7612,9.9802e-06,False,Acute tonsillitis,Cystitis
+J03,N39,72,2.344,1.834,2.9518,0.030288,2.7776,2.8587e-09,False,Acute tonsillitis,Other disorders of urinary system
+J03,S60,20,3.2425,1.9806,5.0078,0.02243,3.0859,0.00017881,False,Acute tonsillitis,Superficial injury of wrist and hand
+J03,T78,54,3.4313,2.5777,4.4771,0.038989,2.3926,7.225e-13,False,Acute tonsillitis,"Adverse effects, not elsewhere classified"
+J06,J11,357,4.4144,3.9683,4.8969,0.12665,3.0657,3.6568e-125,False,Acute upper respiratory infections of multiple and unspecified sites,"Influenza, virus not identified"
+J06,J15,33,2.4352,1.6763,3.4199,0.021495,1.2946,0.0001036,True,Acute upper respiratory infections of multiple and unspecified sites,"Bacterial pneumonia, not elsewhere classified"
+J06,J18,124,4.3224,3.5952,5.1536,0.072622,2.2159,1.1192e-40,False,Acute upper respiratory infections of multiple and unspecified sites,"Pneumonia, organism unspecified"
+J06,J20,77,5.2239,4.1226,6.5289,0.065994,2.0368,1.3456e-30,False,Acute upper respiratory infections of multiple and unspecified sites,Acute bronchitis
+J06,J21,29,3.7922,2.5397,5.4462,0.031378,1.258,4.517e-08,True,Acute upper respiratory infections of multiple and unspecified sites,Acute bronchiolitis
+J06,J45,114,4.7555,3.9227,5.7128,0.074968,3.0765,1.911e-41,False,Acute upper respiratory infections of multiple and unspecified sites,Asthma
+J06,J68,20,4.3141,2.6352,6.6628,0.02898,2.0608,1.6659e-06,True,Acute upper respiratory infections of multiple and unspecified sites,"Respiratory conditions due to inhalation of chemicals, gases, fumes and vapours"
+J06,K52,85,5.2707,4.2101,6.5173,0.069814,2.7594,3.8137e-34,False,Acute upper respiratory infections of multiple and unspecified sites,Other noninfective gastroenteritis and colitis
+J06,K59,61,2.4711,1.8902,3.1742,0.029804,1.0969,8.3373e-09,True,Acute upper respiratory infections of multiple and unspecified sites,Other functional intestinal disorders
+J06,L01,56,6.3094,4.766,8.1932,0.064295,2.5605,1.8004e-26,False,Acute upper respiratory infections of multiple and unspecified sites,Impetigo
+J06,M54,248,1.3651,1.2005,1.546,0.020732,2.3404,1.5491e-05,False,Acute upper respiratory infections of multiple and unspecified sites,Dorsalgia
+J06,M79,129,1.6773,1.4004,1.993,0.02448,2.1248,4.9192e-07,False,Acute upper respiratory infections of multiple and unspecified sites,"Other soft tissue disorders, not elsewhere classified"
+J06,N30,61,3.4518,2.6403,4.4339,0.041969,4.6365,5.5087e-15,False,Acute upper respiratory infections of multiple and unspecified sites,Cystitis
+J06,N39,143,2.4076,2.0292,2.8361,0.044548,3.1303,8.5617e-20,False,Acute upper respiratory infections of multiple and unspecified sites,Other disorders of urinary system
+J06,S00,25,3.0777,1.9917,4.5433,0.024067,2.6818,2.722e-05,False,Acute upper respiratory infections of multiple and unspecified sites,Superficial injury of head
+J06,S09,25,4.3513,2.8159,6.4233,0.032631,2.9171,3.526e-08,False,Acute upper respiratory infections of multiple and unspecified sites,Other and unspecified injuries of head
+J06,S60,34,2.8507,1.9742,3.9836,0.025996,2.9584,2.3924e-06,False,Acute upper respiratory infections of multiple and unspecified sites,Superficial injury of wrist and hand
+J06,S90,35,3.0777,2.1438,4.2804,0.028495,3.7824,2.4081e-07,False,Acute upper respiratory infections of multiple and unspecified sites,Superficial injury of ankle and foot
+J06,T78,127,4.1734,3.4792,4.9655,0.071466,2.6267,4.9251e-40,False,Acute upper respiratory infections of multiple and unspecified sites,"Adverse effects, not elsewhere classified"
+J09,J11,35,3.8734,2.698,5.387,0.034991,2.7651,7.3327e-10,False,Influenza due to identified zoonotic or pandemic influenza virus,"Influenza, virus not identified"
+J09,T78,24,7.0586,4.5226,10.503,0.044794,4.6433,1.0197e-11,False,Influenza due to identified zoonotic or pandemic influenza virus,"Adverse effects, not elsewhere classified"
+J11,J15,30,2.7182,1.8339,3.8804,0.023135,2.0246,3.629e-05,False,"Influenza, virus not identified","Bacterial pneumonia, not elsewhere classified"
+J11,J18,85,3.638,2.9059,4.4985,0.05184,2.6432,3.0556e-22,False,"Influenza, virus not identified","Pneumonia, organism unspecified"
+J11,J20,33,2.7489,1.8922,3.8604,0.024566,1.667,9.1655e-06,True,"Influenza, virus not identified",Acute bronchitis
+J11,J21,20,3.2111,1.9614,4.9593,0.022339,1.763,0.00017634,True,"Influenza, virus not identified",Acute bronchiolitis
+J11,J45,94,4.8145,3.8906,5.8918,0.068458,3.9737,4.4831e-34,False,"Influenza, virus not identified",Asthma
+J11,J68,58,15.361,11.664,19.858,0.1129,10.681,1.8023e-51,False,"Influenza, virus not identified","Respiratory conditions due to inhalation of chemicals, gases, fumes and vapours"
+J11,K29,58,1.625,1.2339,2.1007,0.015227,1.9418,0.006312,False,"Influenza, virus not identified",Gastritis and duodenitis
+J11,K30,38,3.5255,2.4949,4.839,0.033604,4.2023,1.6469e-09,False,"Influenza, virus not identified",Functional dyspepsia
+J11,K31,24,3.0231,1.937,4.4982,0.023087,3.5102,6.5915e-05,False,"Influenza, virus not identified",Other diseases of stomach and duodenum
+J11,K52,41,3.1216,2.2401,4.2348,0.03118,2.2544,1.1398e-08,False,"Influenza, virus not identified",Other noninfective gastroenteritis and colitis
+J11,K59,52,2.5864,1.9317,3.3917,0.028895,1.7029,4.0898e-08,False,"Influenza, virus not identified",Other functional intestinal disorders
+J11,L02,103,2.2493,1.8359,2.7279,0.034561,2.2385,2.9207e-12,False,"Influenza, virus not identified","Cutaneous abscess, furuncle and carbuncle"
+J11,L03,23,4.3458,2.7548,6.5208,0.031153,4.2926,1.9741e-07,False,"Influenza, virus not identified",Cellulitis
+J11,M25,76,1.714,1.3504,2.1453,0.01943,1.99,0.00017562,False,"Influenza, virus not identified","Other joint disorders, not elsewhere classified"
+J11,M54,286,1.9329,1.7154,2.1704,0.047628,2.3213,6.9682e-25,False,"Influenza, virus not identified",Dorsalgia
+J11,M79,110,1.7561,1.4433,2.1166,0.024569,1.9153,5.943e-07,False,"Influenza, virus not identified","Other soft tissue disorders, not elsewhere classified"
+J11,N23,26,2.8877,1.8863,4.2312,0.022946,3.3612,6.0067e-05,False,"Influenza, virus not identified",Unspecified renal colic
+J11,N30,54,3.7518,2.8185,4.8953,0.042349,4.1942,1.2825e-14,False,"Influenza, virus not identified",Cystitis
+J11,N39,147,3.0388,2.5674,3.5716,0.058009,3.359,2.5339e-30,False,"Influenza, virus not identified",Other disorders of urinary system
+J11,N93,25,2.3836,1.5426,3.5187,0.018159,2.8159,0.0018574,False,"Influenza, virus not identified",Other abnormal uterine and vaginal bleeding
+J11,S60,22,2.2648,1.4194,3.429,0.015973,2.2295,0.008506,True,"Influenza, virus not identified",Superficial injury of wrist and hand
+J11,S61,46,1.7907,1.311,2.3886,0.016302,1.8737,0.0034558,False,"Influenza, virus not identified",Open wound of wrist and hand
+J11,S80,24,2.8938,1.8541,4.3057,0.02209,3.2344,0.00013517,False,"Influenza, virus not identified",Superficial injury of lower leg
+J11,S90,30,3.2391,2.1854,4.624,0.027607,3.4096,1.0101e-06,False,"Influenza, virus not identified",Superficial injury of ankle and foot
+J11,S91,50,2.6806,1.9896,3.534,0.029473,2.6708,2.6643e-08,False,"Influenza, virus not identified",Open wound of ankle and foot
+J11,T78,124,5.0032,4.1614,5.9652,0.08105,4.0117,4.4913e-47,False,"Influenza, virus not identified","Adverse effects, not elsewhere classified"
+J15,J18,62,15.836,12.142,20.301,0.11772,7.0963,1.2394e-51,False,"Bacterial pneumonia, not elsewhere classified","Pneumonia, organism unspecified"
+J18,J20,32,7.5144,5.1398,10.608,0.053923,3.0084,2.0617e-16,False,"Pneumonia, organism unspecified",Acute bronchitis
+J18,J45,58,8.3745,6.3591,10.826,0.077991,5.306,1.3981e-32,False,"Pneumonia, organism unspecified",Asthma
+J18,J98,20,4.9076,2.9977,7.5794,0.031638,2.6695,4.0688e-07,False,"Pneumonia, organism unspecified",Other respiratory disorders
+J18,N39,49,2.8555,2.1125,3.7751,0.031111,3.9671,5.942e-09,False,"Pneumonia, organism unspecified",Other disorders of urinary system
+J20,J21,23,20.261,12.844,30.401,0.081967,5.0354,5.8074e-21,False,Acute bronchitis,Acute bronchiolitis
+J20,J45,43,12.084,8.745,16.277,0.083786,6.5934,2.2583e-30,False,Acute bronchitis,Asthma
+J20,K59,31,8.4597,5.748,12.008,0.057233,2.9452,2.7712e-17,False,Acute bronchitis,Other functional intestinal disorders
+J21,J45,20,10.833,6.617,16.73,0.053464,5.2195,4.4939e-13,False,Acute bronchiolitis,Asthma
+J44,J45,31,16.878,11.468,23.958,0.086111,17.519,3.6908e-26,False,Other chronic obstructive pulmonary disease,Asthma
+J45,J68,24,21.444,13.739,31.906,0.086495,13.089,9.5051e-23,False,Asthma,"Respiratory conditions due to inhalation of chemicals, gases, fumes and vapours"
+J45,T78,30,4.0835,2.7551,5.8294,0.033598,3.1653,8.8601e-09,False,Asthma,"Adverse effects, not elsewhere classified"
+K01,K04,53,81.521,61.065,106.63,0.25903,34.866,4.2368e-84,False,Embedded and impacted teeth,Diseases of pulp and periapical tissues
+K01,K06,58,120.3,91.349,155.52,0.33031,45.008,1.2255e-103,False,Embedded and impacted teeth,Other disorders of gingiva and edentulous alveolar ridge
+K02,K04,24,18.398,11.788,27.375,0.079376,15.08,7.0597e-21,False,Dental caries,Diseases of pulp and periapical tissues
+K04,K06,43,51.442,37.229,69.292,0.18406,25.493,6.6841e-58,False,Diseases of pulp and periapical tissues,Other disorders of gingiva and edentulous alveolar ridge
+K13,S00,20,7.9004,4.8258,12.202,0.044,7.8528,1.2408e-10,False,Other diseases of lip and oral mucosa,Superficial injury of head
+K13,S01,37,2.8028,1.9735,3.8634,0.026433,2.8195,1.474e-06,False,Other diseases of lip and oral mucosa,Open wound of head
+K13,T07,24,6.5882,4.2212,9.8027,0.042775,5.5713,4.2591e-11,False,Other diseases of lip and oral mucosa,Unspecified multiple injuries
+K20,K25,37,39.743,27.983,54.78,0.14922,27.555,4.1603e-45,False,Oesophagitis,Gastric ulcer
+K29,K30,38,6.5059,4.604,8.9299,0.053522,5.1704,1.4702e-17,False,Gastritis and duodenitis,Functional dyspepsia
+K29,K80,45,4.0975,2.9888,5.4828,0.041385,3.0018,2.7273e-13,False,Gastritis and duodenitis,Cholelithiasis
+K29,N39,71,2.7085,2.1154,3.4164,0.035514,2.2475,6.3016e-12,False,Gastritis and duodenitis,Other disorders of urinary system
+K30,M54,53,2.1889,1.6396,2.8631,0.024218,1.7497,3.0127e-06,False,Functional dyspepsia,Dorsalgia
+K30,N39,23,2.9054,1.8418,4.3595,0.021632,2.4463,0.00021332,False,Functional dyspepsia,Other disorders of urinary system
+K52,K59,34,8.4805,5.873,11.851,0.060048,4.0622,4.8957e-19,False,Other noninfective gastroenteritis and colitis,Other functional intestinal disorders
+K52,N39,33,3.4209,2.3548,4.8043,0.030357,3.9233,7.3583e-08,False,Other noninfective gastroenteritis and colitis,Other disorders of urinary system
+K59,N39,44,2.9798,2.1651,4.0003,0.030768,4.1642,1.3448e-08,False,Other functional intestinal disorders,Other disorders of urinary system
+K59,T14,38,4.6987,3.3251,6.4493,0.042308,4.4757,5.854e-13,False,Other functional intestinal disorders,Injury of unspecified body region
+K80,K81,26,9.5913,6.2654,14.053,0.05665,6.2836,9.0899e-16,False,Cholelithiasis,Cholecystitis
+K80,N20,21,2.5267,1.5641,3.8624,0.017707,2.0906,0.0033091,True,Cholelithiasis,Calculus of kidney and ureter
+K80,N23,22,7.9412,4.9767,12.023,0.046272,5.7399,1.0698e-11,False,Cholelithiasis,Unspecified renal colic
+K80,N39,38,2.553,1.8066,3.5042,0.024232,1.9117,8.7862e-06,False,Cholelithiasis,Other disorders of urinary system
+L02,L03,23,6.2507,3.9624,9.3791,0.04056,5.9036,2.3152e-10,False,"Cutaneous abscess, furuncle and carbuncle",Cellulitis
+L02,L08,20,4.2047,2.5684,6.4939,0.028157,4.1705,3.7604e-06,False,"Cutaneous abscess, furuncle and carbuncle",Other local infections of skin and subcutaneous tissue
+L02,S91,32,2.4675,1.6878,3.4834,0.021352,2.0441,0.00013232,False,"Cutaneous abscess, furuncle and carbuncle",Open wound of ankle and foot
+L02,T14,35,1.9001,1.3235,2.6425,0.015638,1.6104,0.0069284,True,"Cutaneous abscess, furuncle and carbuncle",Injury of unspecified body region
+L03,M54,27,2.2709,1.4966,3.3041,0.018118,2.2383,0.0014988,False,Cellulitis,Dorsalgia
+L03,M79,20,3.9736,2.4272,6.1369,0.026979,3.8036,7.7309e-06,False,Cellulitis,"Other soft tissue disorders, not elsewhere classified"
+M05,M06,20,62.631,38.257,96.729,0.1388,30.685,5.7954e-28,False,Seropositive rheumatoid arthritis,Other rheumatoid arthritis
+M13,M54,21,2.299,1.4231,3.5142,0.016226,1.944,0.0069601,True,Other arthritis,Dorsalgia
+M17,M19,32,13.359,9.1374,18.859,0.076532,6.7568,1.0371e-23,False,Gonarthrosis [arthrosis of knee],Other arthrosis
+M17,M23,30,8.2346,5.5558,11.755,0.055332,6.2826,2.1311e-16,False,Gonarthrosis [arthrosis of knee],Internal derangement of knee
+M17,M25,43,4.6902,3.3944,6.3177,0.045071,3.1689,9.0561e-15,False,Gonarthrosis [arthrosis of knee],"Other joint disorders, not elsewhere classified"
+M17,M54,99,3.236,2.6301,3.9397,0.051235,2.2782,1.8848e-23,False,Gonarthrosis [arthrosis of knee],Dorsalgia
+M17,M62,23,8.2267,5.215,12.344,0.04837,6.47,1.6594e-12,False,Gonarthrosis [arthrosis of knee],Other disorders of muscle
+M17,M75,27,5.1812,3.4144,7.5383,0.038318,2.7144,4.1251e-10,False,Gonarthrosis [arthrosis of knee],Shoulder lesions
+M19,M25,41,5.2569,3.7724,7.1316,0.047931,3.841,8.75e-16,False,Other arthrosis,"Other joint disorders, not elsewhere classified"
+M19,M51,22,10.093,6.3253,15.281,0.053698,6.4246,1.0635e-13,False,Other arthrosis,Other intervertebral disc disorders
+M19,M54,86,3.3044,2.6431,4.0809,0.048677,2.4286,5.392e-21,False,Other arthrosis,Dorsalgia
+M19,M75,42,9.4739,6.828,12.806,0.071592,5.487,1.6097e-25,False,Other arthrosis,Shoulder lesions
+M23,M25,64,5.3954,4.1551,6.8899,0.061125,4.3126,2.2296e-25,False,Internal derangement of knee,"Other joint disorders, not elsewhere classified"
+M23,M54,87,2.1979,1.7605,2.7111,0.031253,1.7088,2.9415e-10,False,Internal derangement of knee,Dorsalgia
+M23,M79,35,2.0887,1.4549,2.9049,0.018078,1.809,0.001279,True,Internal derangement of knee,"Other soft tissue disorders, not elsewhere classified"
+M23,S83,26,7.6828,5.0187,11.257,0.04925,5.8889,1.7777e-13,False,Internal derangement of knee,"Dislocation, sprain and strain of joints and ligaments of knee"
+M24,M25,58,10.113,7.6789,13.073,0.08792,8.4552,7.4468e-38,False,Other specific joint derangements,"Other joint disorders, not elsewhere classified"
+M24,M54,58,3.0305,2.3012,3.9176,0.036753,2.4699,2.0046e-12,False,Other specific joint derangements,Dorsalgia
+M24,M62,29,16.581,11.104,23.813,0.082381,13.718,4.5489e-24,False,Other specific joint derangements,Other disorders of muscle
+M24,M79,32,3.9495,2.7015,5.5756,0.03398,3.494,3.2805e-09,False,Other specific joint derangements,"Other soft tissue disorders, not elsewhere classified"
+M25,M51,31,3.716,2.5248,5.2745,0.031633,2.6889,3.4284e-08,False,"Other joint disorders, not elsewhere classified",Other intervertebral disc disorders
+M25,M54,305,3.062,2.7279,3.4256,0.085907,2.4363,4.3881e-68,False,"Other joint disorders, not elsewhere classified",Dorsalgia
+M25,M62,77,8.4589,6.6757,10.572,0.090775,7.0295,1.4225e-44,False,"Other joint disorders, not elsewhere classified",Other disorders of muscle
+M25,M65,35,8.5694,5.9689,11.918,0.061592,6.6707,3.2534e-20,False,"Other joint disorders, not elsewhere classified",Synovitis and tenosynovitis
+M25,M75,93,5.4811,4.424,6.7148,0.074671,3.9334,8.2678e-38,False,"Other joint disorders, not elsewhere classified",Shoulder lesions
+M25,M77,23,5.8491,3.7078,8.7765,0.038713,4.1004,9.2601e-10,False,"Other joint disorders, not elsewhere classified",Other enthesopathies
+M25,M79,151,3.5809,3.0325,4.1998,0.068436,3.2543,2.8576e-39,False,"Other joint disorders, not elsewhere classified","Other soft tissue disorders, not elsewhere classified"
+M25,M84,22,7.6716,4.8078,11.615,0.045468,6.1638,1.1266e-11,False,"Other joint disorders, not elsewhere classified",Disorders of continuity of bone
+M25,M96,22,7.0815,4.4379,10.721,0.043143,5.9771,5.7e-11,False,"Other joint disorders, not elsewhere classified","Postprocedural musculoskeletal disorders, not elsewhere classified"
+M25,M99,49,6.7127,4.9661,8.8745,0.062216,5.5663,1.7406e-23,False,"Other joint disorders, not elsewhere classified","Biomechanical lesions, not elsewhere classified"
+M25,N39,56,1.7196,1.299,2.233,0.016708,1.8681,0.0021863,False,"Other joint disorders, not elsewhere classified",Other disorders of urinary system
+M25,S82,50,3.5682,2.6484,4.7042,0.038848,3.0584,1.5239e-12,False,"Other joint disorders, not elsewhere classified","Fracture of lower leg, including ankle"
+M25,S83,23,2.7007,1.712,4.0524,0.020015,2.2941,0.00065173,False,"Other joint disorders, not elsewhere classified","Dislocation, sprain and strain of joints and ligaments of knee"
+M25,S93,28,2.318,1.5403,3.3502,0.018498,2.169,0.0013055,False,"Other joint disorders, not elsewhere classified","Dislocation, sprain and strain of joints and ligaments at ankle and foot level"
+M41,M54,34,4.3831,3.0354,6.125,0.038937,4.3695,6.1311e-12,False,Scoliosis,Dorsalgia
+M51,M54,124,4.4543,3.7048,5.3108,0.07548,3.0574,1.0049e-44,False,Other intervertebral disc disorders,Dorsalgia
+M51,M75,22,4.6395,2.9075,7.0242,0.031807,2.7807,2.1247e-07,False,Other intervertebral disc disorders,Shoulder lesions
+M54,M62,88,2.897,2.3235,3.5692,0.043313,2.4218,1.5637e-17,False,Dorsalgia,Other disorders of muscle
+M54,M65,46,3.3751,2.471,4.5019,0.036257,2.5032,1.4196e-11,False,Dorsalgia,Synovitis and tenosynovitis
+M54,M75,191,3.3734,2.9119,3.8872,0.074196,2.3829,1.4253e-48,False,Dorsalgia,Shoulder lesions
+M54,M77,47,3.5818,2.6318,4.7631,0.03867,2.3791,7.9719e-13,False,Dorsalgia,Other enthesopathies
+M54,M79,307,2.1817,1.9445,2.4399,0.058787,1.9482,2.7651e-36,False,Dorsalgia,"Other soft tissue disorders, not elsewhere classified"
+M54,M99,59,2.4221,1.8438,3.1244,0.029057,1.9769,1.4839e-08,False,Dorsalgia,"Biomechanical lesions, not elsewhere classified"
+M54,N23,61,3.0159,2.3069,3.874,0.037515,2.4455,5.7447e-13,False,Dorsalgia,Unspecified renal colic
+M54,N30,85,2.6289,2.0999,3.2507,0.038378,2.5255,2.4787e-14,False,Dorsalgia,Cystitis
+M54,N39,245,2.2545,1.981,2.5552,0.054647,2.1759,7.0567e-31,False,Dorsalgia,Other disorders of urinary system
+M54,O23,33,2.1472,1.478,3.0154,0.0186,2.443,0.00082083,False,Dorsalgia,Infections of genitourinary tract in pregnancy
+M54,S80,43,2.3079,1.6703,3.1088,0.023357,2.0274,1.0421e-05,False,Dorsalgia,Superficial injury of lower leg
+M54,S90,39,1.8744,1.3329,2.5624,0.016506,1.8157,0.0031883,True,Dorsalgia,Superficial injury of ankle and foot
+M62,M75,27,5.2183,3.4389,7.5923,0.038519,4.0493,3.5346e-10,False,Other disorders of muscle,Shoulder lesions
+M62,M79,59,4.5882,3.4927,5.9184,0.052141,4.1308,3.815e-20,False,Other disorders of muscle,"Other soft tissue disorders, not elsewhere classified"
+M62,M99,21,9.4339,5.8397,14.421,0.050336,8.1383,1.6179e-12,False,Other disorders of muscle,"Biomechanical lesions, not elsewhere classified"
+M65,M75,23,9.9071,6.2802,14.865,0.054382,6.4024,2.7168e-14,False,Synovitis and tenosynovitis,Shoulder lesions
+M75,M77,26,11.632,7.5987,17.044,0.063693,6.2301,6.6523e-18,False,Shoulder lesions,Other enthesopathies
+M75,M79,71,2.9622,2.3135,3.7364,0.03904,2.6778,7.6399e-14,False,Shoulder lesions,"Other soft tissue disorders, not elsewhere classified"
+M75,M99,25,6.0253,3.8992,8.8945,0.041066,4.528,9.9466e-11,False,Shoulder lesions,"Biomechanical lesions, not elsewhere classified"
+M79,M99,38,3.6851,2.6078,5.058,0.034917,3.3988,4.8069e-10,False,"Other soft tissue disorders, not elsewhere classified","Biomechanical lesions, not elsewhere classified"
+M79,N23,21,2.4525,1.5182,3.749,0.017205,2.289,0.0043173,True,"Other soft tissue disorders, not elsewhere classified",Unspecified renal colic
+M79,N30,46,3.3607,2.4604,4.4826,0.035399,3.5006,8.9772e-11,False,"Other soft tissue disorders, not elsewhere classified",Cystitis
+M79,N39,108,2.3476,1.9258,2.8343,0.037361,2.4053,4.8222e-14,False,"Other soft tissue disorders, not elsewhere classified",Other disorders of urinary system
+M79,S60,26,2.8145,1.8386,4.124,0.022328,2.4944,9.5506e-05,False,"Other soft tissue disorders, not elsewhere classified",Superficial injury of wrist and hand
+M79,S80,24,3.0428,1.9496,4.5275,0.023219,2.5931,6.0855e-05,False,"Other soft tissue disorders, not elsewhere classified",Superficial injury of lower leg
+M79,S81,28,2.2752,1.5118,3.2883,0.018125,2.0052,0.0016349,True,"Other soft tissue disorders, not elsewhere classified",Open wound of lower leg
+M79,S82,46,2.3238,1.7013,3.0996,0.02391,2.0416,7.1316e-06,False,"Other soft tissue disorders, not elsewhere classified","Fracture of lower leg, including ankle"
+M79,S90,29,3.2924,2.205,4.7285,0.027541,2.8505,1.2332e-06,False,"Other soft tissue disorders, not elsewhere classified",Superficial injury of ankle and foot
+M79,S92,24,2.4438,1.5658,3.6361,0.01832,2.1517,0.0017808,True,"Other soft tissue disorders, not elsewhere classified","Fracture of foot, except ankle"
+M79,T07,31,3.4241,2.3265,4.8602,0.029527,2.8419,1.8139e-07,False,"Other soft tissue disorders, not elsewhere classified",Unspecified multiple injuries
+M99,S82,22,6.4202,4.0235,9.7203,0.040209,5.7599,6.3463e-10,False,"Biomechanical lesions, not elsewhere classified","Fracture of lower leg, including ankle"
+N20,N23,37,10.021,7.0555,13.812,0.06954,8.5081,2.4266e-23,False,Calculus of kidney and ureter,Unspecified renal colic
+N20,N39,46,2.3188,1.6976,3.0929,0.023796,2.2253,8.0556e-06,False,Calculus of kidney and ureter,Other disorders of urinary system
+N23,N30,20,10.165,6.2092,15.699,0.051414,8.3126,1.6517e-12,False,Unspecified renal colic,Cystitis
+N23,N39,48,7.2587,5.352,9.624,0.064913,6.0807,1.3215e-24,False,Unspecified renal colic,Other disorders of urinary system
+N30,N39,133,12.582,10.534,14.911,0.15208,8.5264,1.8286e-102,False,Cystitis,Other disorders of urinary system
+N30,N93,21,9.1628,5.6719,14.006,0.04944,4.8984,2.7756e-12,False,Cystitis,Other abnormal uterine and vaginal bleeding
+N39,N93,45,5.8419,4.2611,7.8169,0.05422,3.3809,3.4211e-19,False,Other disorders of urinary system,Other abnormal uterine and vaginal bleeding
+N39,O20,27,5.0184,3.3071,7.3015,0.037577,2.5896,5.8254e-10,False,Other disorders of urinary system,Haemorrhage in early pregnancy
+N39,O23,36,7.1646,5.018,9.9188,0.055704,3.6218,3.2377e-18,False,Other disorders of urinary system,Infections of genitourinary tract in pregnancy
+N39,O80,22,2.3923,1.4992,3.622,0.017044,1.2026,0.0045787,True,Other disorders of urinary system,Single spontaneous delivery
+N39,T14,37,1.9014,1.3388,2.6209,0.016108,2.445,0.0048246,False,Other disorders of urinary system,Injury of unspecified body region
+N60,N63,24,22.415,14.362,33.352,0.088481,8.0404,7.1612e-23,False,Benign mammary dysplasia,Unspecified lump in breast
+N72,N87,89,18.482,14.843,22.744,0.15418,6.8387,1.3073e-82,False,Inflammatory disease of cervix uteri,Dysplasia of cervix uteri
+N87,N88,26,15.766,10.299,23.101,0.07609,5.4035,1.2049e-21,False,Dysplasia of cervix uteri,Other noninflammatory disorders of cervix uteri
+O80,O98,57,84.465,63.973,109.43,0.27372,22.646,1.0973e-93,False,Single spontaneous delivery,"Maternal infectious and parasitic diseases classifiable elsewhere but complicating pregnancy, childbirth and the puerperium"
+S01,S61,38,2.8244,1.9987,3.8766,0.027007,2.1147,8.1722e-07,False,Open wound of head,Open wound of wrist and hand
+S01,S91,22,2.2519,1.4112,3.4094,0.015765,1.7419,0.0097949,True,Open wound of head,Open wound of ankle and foot
+S42,S52,28,4.2971,2.8554,6.2104,0.033824,3.0552,1.1175e-08,False,Fracture of shoulder and upper arm,Fracture of forearm
+S52,S82,21,2.4084,1.4908,3.6814,0.016735,2.1475,0.0059586,True,Fracture of forearm,"Fracture of lower leg, including ankle"
+S60,S62,20,11.838,7.2307,18.282,0.056307,8.4769,1.0585e-13,False,Superficial injury of wrist and hand,Fracture at wrist and hand level
+S61,S62,21,4.7001,2.9094,7.1846,0.031385,3.2998,3.6387e-07,False,Open wound of wrist and hand,Fracture at wrist and hand level
+S61,S81,24,4.7553,3.0468,7.0755,0.033867,3.1569,2.8895e-08,False,Open wound of wrist and hand,Open wound of lower leg
+S61,S91,28,3.849,2.5576,5.5628,0.03089,2.8894,1.1684e-07,False,Open wound of wrist and hand,Open wound of ankle and foot
+S61,T14,24,2.3226,1.4882,3.4559,0.017125,1.7459,0.0039777,True,Open wound of wrist and hand,Injury of unspecified body region
+S72,S82,30,13.746,9.2743,19.623,0.075387,12.561,1.0434e-22,False,Fracture of femur,"Fracture of lower leg, including ankle"
+S81,S91,22,6.0031,3.7621,9.0888,0.038382,3.9424,2.2676e-09,False,Open wound of lower leg,Open wound of ankle and foot
+S81,T14,23,4.4184,2.8009,6.6298,0.031316,3.1157,2.3493e-07,False,Open wound of lower leg,Injury of unspecified body region
+S82,S92,26,7.9669,5.2042,11.673,0.050431,6.0447,7.2493e-14,False,"Fracture of lower leg, including ankle","Fracture of foot, except ankle"
+S82,S93,27,4.7616,3.1379,6.9279,0.035959,3.9247,2.6909e-09,False,"Fracture of lower leg, including ankle","Dislocation, sprain and strain of joints and ligaments at ankle and foot level"
+S83,S93,26,7.5446,4.9284,11.055,0.048675,6.1513,2.6652e-13,False,"Dislocation, sprain and strain of joints and ligaments of knee","Dislocation, sprain and strain of joints and ligaments at ankle and foot level"
+S91,T14,40,5.3311,3.8086,7.2594,0.047702,3.9158,1.9585e-15,False,Open wound of ankle and foot,Injury of unspecified body region
+S92,S93,21,7.4648,4.6209,11.411,0.043417,5.9924,1.1939e-10,False,"Fracture of foot, except ankle","Dislocation, sprain and strain of joints and ligaments at ankle and foot level"
