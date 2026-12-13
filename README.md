@@ -8,7 +8,8 @@ system (SIA database), for residents of Brazil, 2014–2023. Each node is an ICD
 (3 characters). Two diseases are linked when they appear in the same patient more often than chance
 explains. On the site you can switch the population (all, sex, age at event, region, race/skin
 colour), search for a disease by code or name in English or Portuguese, hide the links explained by
-age and sex, and download each graph's tables of diseases and links as CSV. The page
+age and sex, and download each graph's tables of diseases and links as CSV. Each disease has its own
+link, such as [hypertension among women](https://jolurf.github.io/sus-disease-network/#sexo_F/I10). The page
 [How the map is made](https://jolurf.github.io/sus-disease-network/method.html) explains the method
 in plain language.
 
@@ -147,6 +148,11 @@ The site loads its data with `fetch`, so it needs a server:
 ```bash
 python -m http.server 8000   # then open http://localhost:8000
 ```
+
+## How to cite
+Freitas JLR. *SUS disease network* [dataset]. https://jolurf.github.io/sus-disease-network/
+(preliminary version; please add the date you accessed it). The same reference is in
+[`CITATION.cff`](CITATION.cff), which GitHub reads in "Cite this repository".
 
 ## References
 - Hidalgo CA et al. A dynamic network approach for the study of human phenotypes.

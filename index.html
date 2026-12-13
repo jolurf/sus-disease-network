@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SUS disease map</title>
 <meta name="description" content="Interactive disease network built from 67 million patients in Brazil's public specialty-care records (SUS/SIA), 2014–2023.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SUS disease network">
+<meta property="og:description" content="Interactive disease network built from 67 million patients in Brazil's public specialty-care records (SUS/SIA), 2014–2023.">
+<meta property="og:url" content="https://jolurf.github.io/sus-disease-network/">
+<meta property="og:image" content="https://jolurf.github.io/sus-disease-network/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Map of 1,435 diseases coloured by community">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
 <style>
@@ -86,7 +96,7 @@ input[type="search"] { width: 210px; font-family: var(--mono); }
 label.chk { display: inline-flex; gap: 6px; align-items: center; font-size: 13px; color: var(--ink-2); cursor: pointer; padding-bottom: 5px; }
 button:focus-visible, select:focus-visible, input:focus-visible, .lnk:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .main { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 16px; align-items: start; }
-.stage { position: relative; background: var(--surface); border: 1px solid var(--ring); border-radius: 8px; overflow: hidden; height: min(78vh, 820px); min-height: 420px; touch-action: none; }
+.stage { position: relative; background: var(--surface); border: 1px solid var(--ring); border-radius: 8px; overflow: hidden; height: min(78vh, 820px); min-height: 420px; touch-action: pan-x pan-y; }
 canvas { display: block; width: 100%; height: 100%; cursor: grab; }
 canvas.dragging { cursor: grabbing; }
 .zoom { position: absolute; right: 10px; top: 10px; display: grid; gap: 4px; }
@@ -98,6 +108,8 @@ canvas.dragging { cursor: grabbing; }
 .ramp i { flex: 1; }
 .ends { display: flex; justify-content: space-between; width: 160px; font-size: 11px; color: var(--muted); }
 .tip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--ring); box-shadow: 0 4px 16px rgba(0,0,0,0.12); border-radius: 6px; padding: 7px 9px; font-size: 12px; max-width: 280px; color: var(--ink-2); z-index: 3; }
+.aviso-gesto { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; text-align: center; font-size: 15px; font-weight: 600; color: #fff; background: rgba(0, 0, 0, 0.5); opacity: 0; transition: opacity 0.2s; pointer-events: none; z-index: 4; }
+.aviso-gesto.on { opacity: 1; }
 .tip b { font-family: var(--mono); color: var(--ink); }
 .panel { background: var(--surface); border: 1px solid var(--ring); border-radius: 8px; padding: 14px; display: grid; gap: 12px; max-height: min(78vh, 820px); overflow: auto; }
 .panel h2 { margin: 0; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; }
@@ -217,6 +229,7 @@ tr.click:hover td { background: var(--accent-soft); }
       </div>
       <div class="legend" id="legenda"></div>
       <div class="tip" id="tip" hidden></div>
+      <div class="aviso-gesto" id="gesto" aria-hidden="true"></div>
     </div>
     <div class="legend fora" id="legenda-fora"></div>
     <aside class="panel" id="painel" aria-live="polite"></aside>
@@ -253,7 +266,7 @@ tr.click:hover td { background: var(--accent-soft); }
   "ph": "I10, diabetes…",
   "tip": "{n} patients · community {c}",
   "cap_abrev": "ch.",
-  "dica": "Click a dot to see which diseases it is linked to and what usually comes before and after it. Drag to move; scroll to zoom.",
+  "dica": "Click a dot to see which diseases it is linked to and what usually comes before and after it. Drag to move. To zoom, click the map and scroll, or hold Ctrl (⌘ on a Mac). On a phone, use two fingers.",
   "explorar": "Explore",
   "p_pontes": "Most central bridges",
   "voltar": "← Back to overview",
@@ -301,6 +314,11 @@ tr.click:hover td { background: var(--accent-soft); }
   "centrais": "Central diseases: {x}",
   "sug_mais": "{n} more; keep typing to narrow the list",
   "sug_zero": "No disease in this graph matches",
+  "g_roda": "Click the map, or hold Ctrl (⌘ on a Mac), to zoom",
+  "g_dedo": "Use two fingers to move the map",
+  "copiar": "Copy link",
+  "copiado": "Link copied",
+  "fora": "{c} is not in this graph. A disease needs at least 100 patients and one link to appear in a population.",
   "err_t": "Could not load the data",
   "err_1": "When the file is opened straight from disk, the browser blocks the data files. In the site folder, run:",
   "err_2": "then open"
@@ -348,7 +366,7 @@ tr.click:hover td { background: var(--accent-soft); }
   "ph": "I10, diabetes…",
   "tip": "{n} pacientes · comunidade {c}",
   "cap_abrev": "cap.",
-  "dica": "Clique num ponto para ver com quais doenças ele se liga e o que costuma vir antes e depois. Arraste para mover; role para aproximar.",
+  "dica": "Clique num ponto para ver com quais doenças ele se liga e o que costuma vir antes e depois. Arraste para mover. Para aproximar, clique no mapa e role, ou segure Ctrl (⌘ no Mac). No celular, use dois dedos.",
   "explorar": "Explorar",
   "p_pontes": "Pontes mais centrais",
   "voltar": "← Voltar à visão geral",
@@ -396,6 +414,11 @@ tr.click:hover td { background: var(--accent-soft); }
   "centrais": "Doenças centrais: {x}",
   "sug_mais": "mais {n}; continue digitando para reduzir a lista",
   "sug_zero": "Nenhuma doença deste grafo corresponde",
+  "g_roda": "Clique no mapa, ou segure Ctrl (⌘ no Mac), para aproximar",
+  "g_dedo": "Use dois dedos para mover o mapa",
+  "copiar": "Copiar link",
+  "copiado": "Link copiado",
+  "fora": "{c} não está neste grafo. Uma doença precisa de pelo menos 100 pacientes e uma ligação para aparecer numa população.",
   "err_t": "Não foi possível carregar os dados",
   "err_1": "Abrindo o arquivo direto do disco, o navegador bloqueia a leitura dos dados. Rode, na pasta do site:",
   "err_2": "e abra"
@@ -630,39 +653,76 @@ tr.click:hover td { background: var(--accent-soft); }
   }
 
   // ---- interação no canvas --------------------------------------------------------
-  function maisPerto(px, py) {
+  function maisPerto(px, py, folga = 5) {
     let best = -1, bd = Infinity; const rk = Math.max(1, Math.sqrt(st.k));
     for (let i = 0; i < N; i++) {
-      const dx = sx(i) - px, dy = sy(i) - py, d = dx * dx + dy * dy, r = raio[i] * rk + 5;
+      const dx = sx(i) - px, dy = sy(i) - py, d = dx * dx + dy * dy, r = raio[i] * rk + folga;
       if (d < r * r && d < bd && (st.sel >= 0 || !(st.fcom || st.fcap) || ativo(i))) { bd = d; best = i; }
     }
     return best;
   }
-  let arrasto = null;
-  cv.addEventListener("pointerdown", (e) => { cv.setPointerCapture(e.pointerId); arrasto = { x: e.clientX, y: e.clientY, tx: st.tx, ty: st.ty, moveu: false }; });
+  // Mouse: arrastar move. Toque: um dedo rola a página e toca nas doenças; dois dedos movem e aproximam.
+  let arrasto = null, pinca = null, mapaAtivo = false, gestoT = 0;
+  function avisoGesto(chave) {
+    $("gesto").textContent = t(chave); $("gesto").classList.add("on");
+    clearTimeout(gestoT); gestoT = setTimeout(() => $("gesto").classList.remove("on"), 1100);
+  }
+  document.addEventListener("pointerdown", (e) => { mapaAtivo = stage.contains(e.target); });
+  cv.addEventListener("pointerdown", (e) => {
+    if (e.pointerType === "touch") { if (e.isPrimary) arrasto = { x: e.clientX, y: e.clientY, moveu: false, toque: true }; return; }
+    cv.setPointerCapture(e.pointerId); arrasto = { x: e.clientX, y: e.clientY, tx: st.tx, ty: st.ty, moveu: false };
+  });
   cv.addEventListener("pointermove", (e) => {
     const r = cv.getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top;
     if (arrasto) {
       const dx = e.clientX - arrasto.x, dy = e.clientY - arrasto.y;
-      if (Math.abs(dx) + Math.abs(dy) > 3) { arrasto.moveu = true; cv.classList.add("dragging"); }
-      if (arrasto.moveu) { st.tx = arrasto.tx + dx; st.ty = arrasto.ty + dy; esconderTip(); desenhar(); return; }
+      if (Math.abs(dx) + Math.abs(dy) > (arrasto.toque ? 10 : 3)) arrasto.moveu = true;
+      if (arrasto.toque) return;
+      if (arrasto.moveu) { cv.classList.add("dragging"); st.tx = arrasto.tx + dx; st.ty = arrasto.ty + dy; esconderTip(); desenhar(); return; }
     }
+    if (e.pointerType === "touch") return;
     const i = maisPerto(px, py);
     if (i !== st.hover) { st.hover = i; desenhar(); }
     if (i >= 0) mostrarTip(i, px, py); else esconderTip();
   });
   cv.addEventListener("pointerup", (e) => {
     cv.classList.remove("dragging");
-    if (arrasto && !arrasto.moveu) {
-      const r = cv.getBoundingClientRect(); const i = maisPerto(e.clientX - r.left, e.clientY - r.top);
+    if (arrasto && !arrasto.moveu && !pinca && (!arrasto.toque || e.isPrimary)) {
+      const r = cv.getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top;
+      const i = maisPerto(px, py, arrasto.toque ? 14 : 5);
       selecionar(i);
+      if (arrasto.toque) { if (i >= 0) mostrarTip(i, px, py); else esconderTip(); }  // o painel fica abaixo da tela
     }
     arrasto = null;
   });
-  cv.addEventListener("pointerleave", () => { st.hover = -1; esconderTip(); desenhar(); });
+  cv.addEventListener("pointercancel", () => { arrasto = null; cv.classList.remove("dragging"); });
+  cv.addEventListener("pointerleave", (e) => { if (e.pointerType === "touch") return; st.hover = -1; esconderTip(); desenhar(); });
+  // Eventos de toque, e não de ponteiro: só eles impedem o navegador de rolar com dois dedos.
+  function doisDedos(e) {
+    const [a, b] = e.touches, r = cv.getBoundingClientRect();
+    return { x: (a.clientX + b.clientX) / 2 - r.left, y: (a.clientY + b.clientY) / 2 - r.top, d: Math.max(1, Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY)) };
+  }
+  cv.addEventListener("touchstart", (e) => {
+    if (e.touches.length !== 2) return;
+    if (e.cancelable) e.preventDefault();
+    arrasto = null; esconderTip(); $("gesto").classList.remove("on"); pinca = doisDedos(e);
+  }, { passive: false });
+  cv.addEventListener("touchmove", (e) => {
+    if (pinca && e.touches.length === 2) {
+      if (e.cancelable) e.preventDefault();
+      const p = doisDedos(e); st.tx += p.x - pinca.x; st.ty += p.y - pinca.y;
+      zoom(p.d / pinca.d, p.x, p.y); pinca = p;
+    } else if (!pinca && e.touches.length === 1 && arrasto?.moveu) avisoGesto("g_dedo");
+  }, { passive: false });
+  // a pinça só acaba quando sai o último dedo: o que sobra na tela não vira toque numa doença
+  for (const ev of ["touchend", "touchcancel"]) cv.addEventListener(ev, (e) => { if (!e.touches.length) setTimeout(() => { pinca = null; }, 0); else if (pinca && e.touches.length === 2) pinca = doisDedos(e); });
   cv.addEventListener("wheel", (e) => {
+    if (!(e.ctrlKey || e.metaKey || mapaAtivo)) { avisoGesto("g_roda"); return; }  // a página rola
     e.preventDefault();
-    const r = cv.getBoundingClientRect(); zoom(Math.exp(-e.deltaY * 0.0015), e.clientX - r.left, e.clientY - r.top);
+    const d = e.deltaY * (e.deltaMode === 1 ? 16 : 1);
+    // a pinça do trackpad chega como Ctrl + roda, em passos pequenos
+    const passo = e.ctrlKey ? Math.max(-25, Math.min(25, d)) * 0.01 : d * 0.0015;
+    const r = cv.getBoundingClientRect(); zoom(Math.exp(-passo), e.clientX - r.left, e.clientY - r.top);
   }, { passive: false });
   function zoom(f, px = W / 2, py = H / 2) {
     const k = Math.min(40, Math.max(0.5, st.k * f)); f = k / st.k;
@@ -690,7 +750,18 @@ tr.click:hover td { background: var(--accent-soft); }
   function selecionar(i, recentrar = false) {
     st.sel = i; vizSel = new Set(i >= 0 ? viz[i].slice(0, 60).map(v => v[0]) : []);
     if (i >= 0 && recentrar) centrar(i);
-    painel(); desenhar();
+    endereco(); painel(); desenhar();
+  }
+  // Endereço: #população ou #população/CID (ex.: #sexo_F/I10).
+  function endereco() {
+    if (!INDICE || !D) return;  // arquivo único: sem populações
+    try { history.replaceState(null, "", "#" + D.id_site + (st.sel >= 0 ? "/" + D.nos.id[st.sel] : "")); } catch (_) { /* moldura sem history */ }
+  }
+  function lerEndereco() {
+    let h = location.hash.slice(1);
+    try { h = decodeURIComponent(h); } catch (_) { /* % solto: usa como veio */ }  // #raca_Indígena
+    const k = h.indexOf("/");
+    return k < 0 ? [h, ""] : [h.slice(0, k), h.slice(k + 1).trim().toUpperCase()];
   }
   function linhaNo(j, direita, titulo = "") {
     return `<button type="button" class="lnk" data-i="${j}" title="${esc(titulo)}"><span class="cid">${D.nos.id[j]}</span><span>${esc(desc(j))}</span><span>${direita}</span></button>`;
@@ -708,7 +779,7 @@ tr.click:hover td { background: var(--accent-soft); }
       const cor = c < 8 ? css.series[c] : css.outras;
       const pct = (a, b) => Math.round(100 * a / (a + b)) + "%";
       P.innerHTML = `<button type="button" class="clear" id="limpar">${t("voltar")}</button>
-        <div><div class="big">${n.id[i]}</div><div class="desc">${esc(desc(i))}</div></div>
+        <div><div class="big">${n.id[i]}</div><div class="desc">${esc(desc(i))}</div>${INDICE ? `<button type="button" class="clear" id="copiar">${t("copiar")}</button>` : ""}</div>
         <dl class="facts">
           <dt>${t("f_com")}</dt><dd><span class="sw" style="display:inline-block;background:${cor};margin-right:6px"></span>${esc(nomeCom(c))}${clinicoCom(c) ? `<div class="muted">${t("centrais", { x: esc(codigosCom(c)) })}</div>` : ""}</dd>
           <dt>${t("f_cap")}</dt><dd>${n.cap[i] ? esc(n.cap[i] + " · " + capitulo(n.cap[i])) : "—"}</dd>
@@ -726,6 +797,12 @@ tr.click:hover td { background: var(--accent-soft); }
         <div class="lst">${entra[i].slice(0, 8).map(([j, a, b]) => linhaNo(j, `${fmt.format(a)} · ${pct(a, b)}`, t("ordem", { a: fmt.format(a), b: fmt.format(b) }))).join("") || `<p class="hint">${t("sem_traj")}</p>`}</div>
         <p class="muted">${t("nota_traj")}</p>`;
       $("limpar").onclick = () => selecionar(-1);
+      if (INDICE) $("copiar").onclick = async (e) => {
+        const u = new URL(location.href), b = e.currentTarget; u.searchParams.delete("lang");
+        if (L !== "en") u.searchParams.set("lang", L);
+        try { await navigator.clipboard.writeText(u.href); b.textContent = t("copiado"); }
+        catch (_) { window.prompt(t("copiar"), u.href); }
+      };
     }
     P.querySelectorAll(".lnk").forEach(b => b.onclick = () => selecionar(+b.dataset.i, true));
   }
@@ -897,21 +974,34 @@ tr.click:hover td { background: var(--accent-soft); }
     popularControles(); cabecalho(); legenda(); tabelas(); painel();
     tamanho(); pintar();  // síncrono: o 1º quadro não depende de requestAnimationFrame
   }
-  async function carregar(id) {
+  let pedidoN = 0;
+  async function carregar(id, cid = "") {
+    const meu = ++pedidoN;
     const e = INDICE.estratos.find(x => x.id === id) || INDICE.estratos[0];
     marcar(e.id);
-    try { history.replaceState(null, "", "#" + e.id); } catch (_) { /* moldura sem history */ }
     $("painel").innerHTML = `<p class="hint">${t("carregando")}</p>`;
     const [dados, explicaveis] = await Promise.all([e.arquivo, `explicaveis/${e.arquivo}`].map(async (a) => {
       const r = await fetch(`dados/${a}`);
       if (!r.ok) throw new Error(`HTTP ${r.status} · dados/${a}`);
       return r.json();
     }));
+    if (meu !== pedidoN) return;  // outra população foi pedida enquanto esta carregava
     Object.assign(dados, { id_site: e.id, explicaveis });
     usar(dados);
+    irPara(cid);
     $("baixar-nos").href = `tables/${e.id}_diseases.csv`;
     $("baixar-arestas").href = `tables/${e.id}_links.csv`;
   }
+  function irPara(cid) {
+    const i = idx.has(cid) ? idx.get(cid) : -1;
+    selecionar(i, true);
+    if (cid && i < 0) $("painel").insertAdjacentHTML("afterbegin", `<p class="hint" role="status">${t("fora", { c: esc(cid) })}</p>`);
+  }
+  window.addEventListener("hashchange", () => {
+    if (!INDICE) return;
+    const [id, cid] = lerEndereco();
+    if (D && id === D.id_site) irPara(cid); else carregar(id, cid).catch(falhou);
+  });
   let INDICE = null;
 
   // ---- filtros de população (um recorte por vez) ---------------------------------
@@ -926,7 +1016,7 @@ tr.click:hover td { background: var(--accent-soft); }
         ${es.map(e => `<button type="button" class="chip" data-grupo="${esc(g)}" data-id="${e.id}"
             title="${esc(nomeEstrato(e))} · ${t("chip_n", { n: fmt.format(e.n_pacientes) })}">${esc(curto(nomeEstrato(e)))}</button>`).join("")}
       </div>`).join("");
-    $("pops").querySelectorAll(".chip").forEach(b => b.onclick = () => carregar(b.dataset.id));
+    $("pops").querySelectorAll(".chip").forEach(b => b.onclick = () => carregar(b.dataset.id).catch(falhou));
   }
   function marcar(id) {
     const ativo = INDICE.estratos.find(e => e.id === id);
@@ -963,16 +1053,15 @@ tr.click:hover td { background: var(--accent-soft); }
         return r.json();
       }));
       montarFiltros();
-      let pedido = location.hash.slice(1);
-      try { pedido = decodeURIComponent(pedido); } catch (_) { /* % solto: usa como veio */ }  // #raca_Indígena
-      await carregar(pedido);
-    } catch (err) {
+      await carregar(...lerEndereco());
+    } catch (err) { falhou(err); }
+  })();
+  function falhou(err) {
       $("painel").innerHTML = `<h2>${t("err_t")}</h2>
         <p class="hint">${t("err_1")}</p>
         <p class="cid">python -m http.server 8000</p>
         <p class="hint">${t("err_2")} http://localhost:8000. (${esc(err.message)})</p>`;
-    }
-  })();
+  }
 })();
 </script>
 </body>

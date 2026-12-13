@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this site or its tables, please cite it as below."
+title: "SUS disease network"
+type: dataset
+authors:
+  - family-names: "Freitas"
+    given-names: "João Luis Reis"
+url: "https://jolurf.github.io/sus-disease-network/"
+repository-code: "https://github.com/jolurf/sus-disease-network"
+abstract: >-
+  Preliminary disease network built from the outpatient specialty-care records of SUS, Brazil's
+  public health system (SIA), for residents of Brazil, 2014-2023. Aggregated counts only; not peer reviewed.
+keywords: [comorbidity, disease network, SUS, Brazil, ICD-10]
