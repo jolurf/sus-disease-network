@@ -90,8 +90,12 @@ th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: 
 
   <h2>Communities and bridges</h2>
   <p><b>Communities</b> are groups of diseases strongly linked to each other and weakly linked to the rest,
-  found with the Leiden algorithm (Newman modularity). The names shown are the 3 central diseases of each
-  group.</p>
+  found with the Leiden algorithm (Newman modularity). In the overall graph,
+  each name was given by hand after reading the diseases of the group. It is a summary, not a clinical
+  classification, and the groups can change when the algorithm is run again. In the other graphs, a group takes the
+  name only if it shares at least half of its diseases with the overall group (Jaccard index, over the diseases
+  present in both graphs) and keeps a key disease from every area in the name. Otherwise it shows the codes of its
+  3 central diseases.</p>
   <p><b>Bridge diseases</b> are those on the shortest path between many pairs of diseases (betweenness) or
   those whose links are spread across several communities (participation).</p>
   <p><b>Trigger ↔ outcome</b>: for each disease, the balance between directed trajectories that leave it

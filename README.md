@@ -7,7 +7,8 @@ A disease network built from the outpatient specialty-care records of SUS, Brazi
 system (SIA database), for residents of Brazil, 2014–2023. Each node is an ICD-10 category
 (3 characters). Two diseases are linked when they appear in the same patient more often than chance
 explains. On the site you can switch the population (all, sex, age at event, region, race/skin
-colour), search for diseases and download each graph's tables of diseases and links as CSV. The page
+colour), search for a disease by code or name in English or Portuguese, hide the links explained by
+age and sex, and download each graph's tables of diseases and links as CSV. The page
 [How the map is made](https://jolurf.github.io/sus-disease-network/method.html) explains the method
 in plain language.
 
@@ -73,7 +74,8 @@ With tens of millions of patients, almost every pair is significant. A link is t
 
 Each link is also compared with what is expected by age group (5 years) × sex (indirect
 standardisation). A column flags the links explained only by both diseases being common at the same
-age.
+age. In the all-patients graph they are 13,358 of the 102,244 links. The site can hide them; positions,
+communities, bridge measures and directions are still calculated with all links.
 
 **Service artefact.** A link is removed from the map when it is a coding pattern of a few facilities.
 Both conditions must hold:
@@ -92,8 +94,12 @@ in referral centres. The rule removes 1,824 links (1.75%), and one documented ma
   2012–2013 (prevalent).
 
 ### Communities and bridges
-- **Communities:** Leiden algorithm with Newman modularity (resolution γ = 1), weighted by φ. The
-  labels shown are the 3 central diseases of each group.
+- **Communities:** Leiden algorithm with Newman modularity (resolution γ = 1), weighted by φ.
+- **Community names:** in the all-patients graph, each name was given by hand after reading the diseases
+  of the group. It is a summary, not a clinical classification. In the other graphs, a group takes the name
+  only if it shares at least half of its diseases with the overall group (Jaccard index, over the diseases
+  present in both graphs) and keeps a key disease from every area in the name. Otherwise it shows the codes
+  of its 3 central diseases.
 - **Stability:** the partition varies with the algorithm's seed. In the all-patients graph, two seeds
   agree on average with ARI 0.77 at γ = 1, and the number of communities lies between 11 and 13. Read
   the large communities as stable and the small ones as indicative; the exact number of communities
@@ -125,7 +131,7 @@ in referral centres. The rule removes 1,824 links (1.75%), and one documented ma
 - **Aggregated counts only:** no row corresponds to a person.
 - Diseases have at least 100 patients, and links at least 20 patients with both diseases.
 - `tables/<graph>_diseases.csv`: ICD-10 code, name in English and Portuguese, chapter, community,
-  patients, prevalence per 1,000, degree, betweenness, participation and trigger/outcome index.
+  community name (empty when the group has none), patients, prevalence per 1,000, degree, betweenness, participation and trigger/outcome index.
 - `tables/<graph>_links.csv`: pair of codes, patients with both, RR with CI, φ, standardised RR,
   adjusted p and the "explained by age and sex" flag. Decimals are rounded to 5 significant digits.
 - `<graph>` keeps the Portuguese identifiers used in links to the site: `geral` (all), `sexo_F`,

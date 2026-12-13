@@ -91,8 +91,11 @@ th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: 
 
   <h2>Comunidades e pontes</h2>
   <p><b>Comunidades</b> são grupos de doenças muito ligadas entre si e pouco ligadas ao resto, achadas
-  pelo algoritmo de Leiden (modularidade de Newman). Os nomes mostrados são as 3 doenças centrais de
-  cada grupo.</p>
+  pelo algoritmo de Leiden (modularidade de Newman). No grafo geral, cada nome foi dado à
+  mão depois de ler as doenças do grupo. É um resumo, não uma classificação clínica, e os grupos podem mudar quando o
+  algoritmo roda de novo. Nos outros grafos, um grupo só recebe o nome se tiver pelo menos metade das doenças em comum
+  com o do grafo geral (índice de Jaccard, sobre as doenças presentes nos dois grafos) e mantiver uma doença-chave de
+  cada área citada no nome. Senão, aparecem os códigos das 3 doenças centrais.</p>
   <p><b>Doenças-ponte</b> são as que ficam no caminho mais curto entre muitos pares de doenças
   (betweenness) ou que dividem as ligações entre várias comunidades (participação).</p>
   <p><b>Gatilho ↔ desfecho</b>: para cada doença, a proporção das trajetórias dirigidas que saem dela

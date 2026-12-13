@@ -138,7 +138,18 @@ tr.click:hover td { background: var(--accent-soft); }
   input[type="search"] { width: 100%; }
   .ctl { width: 100%; }
 }
+.legend.fora { display: none; }
+@media (max-width: 600px) {
+  .legend.com { display: none; }
+  .legend.fora.com { display: grid; position: static; max-width: none; }
+}
 .langs { justify-self: end; }
+.bar .ctl.srch { position: relative; }
+.sug { position: absolute; top: 100%; left: 0; z-index: 5; margin: 4px 0 0; padding: 4px; list-style: none; width: min(420px, 88vw); max-height: 320px; overflow: auto; background: var(--surface); border: 1px solid var(--ring); border-radius: 6px; box-shadow: 0 4px 16px rgba(0,0,0,0.14); font-size: 13px; }
+.sug.dir { left: auto; right: 0; }
+.sug li { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 8px; padding: 5px 6px; border-radius: 4px; cursor: pointer; }
+.sug li[aria-selected="true"], .sug li[role="option"]:hover { background: var(--accent-soft); }
+.sug li.info { display: block; color: var(--muted); font-size: 12px; cursor: default; }
 .wrap > *, header > *, .ctl, .card, .scroll { min-width: 0; }
 .ctl select { width: 100%; max-width: 300px; text-overflow: ellipsis; }
 </style>
@@ -188,11 +199,12 @@ tr.click:hover td { background: var(--accent-soft); }
     <div class="ctl"><span data-t="d_cap">Highlight ICD-10 chapter</span>
       <select id="fcap" aria-label="Highlight chapter" data-t-aria="a_cap"></select>
     </div>
-    <div class="ctl"><span data-t="buscar">Search</span>
-      <input type="search" id="busca" placeholder="I10, diabetes…" list="lista-cid" aria-label="Search by ICD-10 code or name" data-t-aria="a_busca" autocomplete="off">
-      <datalist id="lista-cid"></datalist>
+    <div class="ctl srch"><span data-t="buscar">Search</span>
+      <input type="search" id="busca" placeholder="I10, diabetes…" role="combobox" aria-expanded="false" aria-controls="sug" aria-autocomplete="list" aria-label="Search by ICD-10 code or name" data-t-aria="a_busca" autocomplete="off">
+      <ul class="sug" id="sug" role="listbox" hidden></ul>
     </div>
     <label class="chk"><input type="checkbox" id="esq" checked> <span data-t="fortes">Strong links</span></label>
+    <label class="chk" id="ctl-exp"><input type="checkbox" id="semexp"> <span data-t="semexp">Hide links explained by age and sex</span> <span class="muted" id="n-exp"></span></label>
   </div>
 
   <div class="main">
@@ -206,6 +218,7 @@ tr.click:hover td { background: var(--accent-soft); }
       <div class="legend" id="legenda"></div>
       <div class="tip" id="tip" hidden></div>
     </div>
+    <div class="legend fora" id="legenda-fora"></div>
     <aside class="panel" id="painel" aria-live="polite"></aside>
   </div>
 
@@ -225,6 +238,8 @@ tr.click:hover td { background: var(--accent-soft); }
     <p data-t="nota0"><b>How to read it.</b> In the Network layout, positions come from a force-directed layout over the 8 strongest links of each disease. In UMAP, two diseases sit close together when they co-occur with the same diseases, even without a direct link.</p>
     <p data-t="nota1"><b>Order.</b> “Usually leads to” and “Usually comes after” compare, among patients with both diseases first recorded 1–60 months apart, how many had each order (binomial test, FDR 1%). First occurrence means the first SIA record, not disease onset.</p>
     <p data-t="nota2"><b>Limits.</b> Primary care is not in SIA: diabetes and hypertension enter late, through their complications (which is why N18 and H36 appear before E11). Some very strong links between chapters may reflect the service that does the coding, not the clinical picture.</p>
+    <p data-t="nota3"><b>Community names.</b> Each name summarises one group of the overall graph and was given by hand after reading its diseases; it is not a clinical classification, and the groups can change when the algorithm is run again. In the other graphs, a group takes the name only if it shares at least half of its diseases with the overall group and keeps a key disease from every area in the name. Otherwise it shows the codes of its three central diseases.</p>
+    <p data-t="nota4"><b>Explained by age and sex.</b> These are links that no longer stand out from chance when patients are compared within the same age group and sex. Hiding them changes the links on the map and the lists of associations. Positions, communities, bridge measures and the order of diseases are still calculated with all links.</p>
     <p data-t="fonte_cid">English disease names: ICD-10 Version 2019, © World Health Organization (<a href="https://icd.who.int/browse10/2019/en">icd.who.int</a>), reproduced verbatim (A90, A91 and I84 from the 2010 version, B59 from 2016). Portuguese names: CID-10, DATASUS.</p>
   </div>
 </div>
@@ -267,7 +282,7 @@ tr.click:hover td { background: var(--accent-soft); }
   "l_pos": "+1 outcome",
   "todas": "All",
   "todos": "All",
-  "th_nuc": "Core (5 most prevalent below)",
+  "th_nuc": "Name, central and most common diseases",
   "th_cid": "Diseases",
   "th_cap": "Dominant chapter",
   "th_cod": "ICD-10",
@@ -280,6 +295,12 @@ tr.click:hover td { background: var(--accent-soft); }
   "n_com": "communities (Leiden, γ = 1)",
   "carregando": "Loading…",
   "chip_n": "{n} patients",
+  "n_exp": "({n} of {m})",
+  "n_ass_f": "of {m} associations shown",
+  "h_lig_f": "(of {m})",
+  "centrais": "Central diseases: {x}",
+  "sug_mais": "{n} more; keep typing to narrow the list",
+  "sug_zero": "No disease in this graph matches",
   "err_t": "Could not load the data",
   "err_1": "When the file is opened straight from disk, the browser blocks the data files. In the site folder, run:",
   "err_2": "then open"
@@ -313,6 +334,9 @@ tr.click:hover td { background: var(--accent-soft); }
   "a_zres": "Enquadrar tudo",
   "a_cv": "Mapa das doenças; use a busca ou as tabelas abaixo para navegar por teclado",
   "fortes": "Ligações fortes",
+  "semexp": "Ocultar ligações explicadas por idade e sexo",
+  "nota3": "<b>Nomes das comunidades.<\/b> Cada nome resume um grupo do grafo geral e foi dado à mão depois de ler as doenças dele; não é uma classificação clínica, e os grupos podem mudar quando o algoritmo roda de novo. Nos outros grafos, um grupo só recebe o nome se tiver pelo menos metade das doenças em comum com o do grafo geral e mantiver uma doença-chave de cada área citada no nome. Senão, aparecem os códigos das três doenças centrais.",
+  "nota4": "<b>Explicadas por idade e sexo.<\/b> São ligações que deixam de se destacar do acaso quando se comparam pacientes da mesma faixa de idade e do mesmo sexo. Ocultá-las muda as ligações no mapa e as listas de associações. Posições, comunidades, medidas de ponte e a ordem das doenças continuam calculadas com todas as ligações.",
   "h_com": "Comunidades",
   "h_pon": "Doenças-ponte",
   "pon_nota": "Maior betweenness: por onde passam os caminhos mais curtos entre as especialidades (distância = 1/φ).",
@@ -353,7 +377,7 @@ tr.click:hover td { background: var(--accent-soft); }
   "l_pos": "+1 desfecho",
   "todas": "Todas",
   "todos": "Todos",
-  "th_nuc": "Núcleo (5 mais prevalentes abaixo)",
+  "th_nuc": "Nome, doenças centrais e mais frequentes",
   "th_cid": "Doenças",
   "th_cap": "Capítulo dominante",
   "th_cod": "CID",
@@ -366,6 +390,12 @@ tr.click:hover td { background: var(--accent-soft); }
   "n_com": "comunidades (Leiden, γ = 1)",
   "carregando": "Carregando…",
   "chip_n": "{n} pacientes",
+  "n_exp": "({n} de {m})",
+  "n_ass_f": "de {m} associações à vista",
+  "h_lig_f": "(de {m})",
+  "centrais": "Doenças centrais: {x}",
+  "sug_mais": "mais {n}; continue digitando para reduzir a lista",
+  "sug_zero": "Nenhuma doença deste grafo corresponde",
   "err_t": "Não foi possível carregar os dados",
   "err_1": "Abrindo o arquivo direto do disco, o navegador bloqueia a leitura dos dados. Rode, na pasta do site:",
   "err_2": "e abra"
@@ -418,13 +448,19 @@ tr.click:hover td { background: var(--accent-soft); }
   };
 
   // ---- dados do estrato ativo (trocados pelo seletor) ---------------------
-  let D = null, N = 0, idx, viz, sai, entra, raio, porBet, rankBet, comunidades, capDom;
+  let D = null, N = 0, idx, viz, sai, entra, raio, porBet, rankBet, comunidades, membros, capDom;
+  let arestas = [];  // as ligações à vista: todas, ou sem as explicadas por idade e sexo
+  function ligar() {
+    const fora = st.semexp && D.explicaveis ? new Set(D.explicaveis) : null;
+    arestas = fora ? D.arestas.filter((_, k) => !fora.has(k)) : D.arestas;
+    viz = Array.from({ length: N }, () => []);       // associações [j, phi, rr, c, esq]
+    for (const [i, j, p, rr, c, e] of arestas) { viz[i].push([j, p / 1000, rr, c, e]); viz[j].push([i, p / 1000, rr, c, e]); }
+    viz.forEach(l => l.sort((a, b) => b[1] - a[1]));
+  }
   function indexar() {
     N = D.nos.id.length;
     idx = new Map(D.nos.id.map((c, i) => [c, i]));
-    viz = Array.from({ length: N }, () => []);       // associações [j, phi, rr, c, esq]
-    for (const [i, j, p, rr, c, e] of D.arestas) { viz[i].push([j, p / 1000, rr, c, e]); viz[j].push([i, p / 1000, rr, c, e]); }
-    viz.forEach(l => l.sort((a, b) => b[1] - a[1]));
+    ligar();
     sai = Array.from({ length: N }, () => []); entra = Array.from({ length: N }, () => []);
     for (const [o, d, a, b, rr] of D.arcos) { sai[o].push([d, a, b, rr]); entra[d].push([o, a, b, rr]); }
     sai.forEach(l => l.sort((x, y) => y[1] - x[1])); entra.forEach(l => l.sort((x, y) => y[1] - x[1]));
@@ -433,6 +469,7 @@ tr.click:hover td { background: var(--accent-soft); }
     porBet = [...Array(N).keys()].sort((a, b) => (D.nos.bet[b] ?? 0) - (D.nos.bet[a] ?? 0));
     rankBet = new Int32Array(N); porBet.forEach((i, r) => rankBet[i] = r + 1);
     comunidades = [...new Set(D.nos.com)].sort((a, b) => a - b);
+    membros = {}; D.nos.com.forEach((c, i) => (membros[c] ||= []).push(i));
     capDom = {};
     for (const c of comunidades) {
       const cont = {};
@@ -440,15 +477,17 @@ tr.click:hover td { background: var(--accent-soft); }
       capDom[c] = Object.entries(cont).sort((a, b) => b[1] - a[1])[0]?.[0] ?? "";
     }
   }
-  const nomeCom = (c) => `${c + 1} · ${D.comunidades[String(c)]}`;
+  const codigosCom = (c) => D.comunidades[String(c)];  // as 3 doenças centrais
+  const clinicoCom = (c) => R?.comunidades?.[D.id_site]?.[String(c)]?.[L];
+  const nomeCom = (c) => `${c + 1} · ${clinicoCom(c) || codigosCom(c)}`;
 
   // ---- estado ------------------------------------------------------------
-  const st = { geo: "rede", cor: "com", fcom: "", fcap: "", esq: true, sel: -1, hover: -1, k: 1, tx: 0, ty: 0 };
+  const st = { geo: "rede", cor: "com", fcom: "", fcap: "", esq: true, semexp: false, sel: -1, hover: -1, k: 1, tx: 0, ty: 0 };
   let css = {};
   function lerCores() {
     const s = getComputedStyle(document.documentElement);
     const g = (n) => s.getPropertyValue(n).trim();
-    css = { surface: g("--surface"), ink: g("--ink"), ink2: g("--ink-2"), muted: g("--muted"), edge: g("--edge"),
+    css = { mono: g("--mono") || "monospace", surface: g("--surface"), ink: g("--ink"), ink2: g("--ink-2"), muted: g("--muted"), edge: g("--edge"),
       accent: g("--accent"), outras: g("--outras"), series: [1,2,3,4,5,6,7,8].map(k => g(`--s${k}`)),
       seq: [1,2,3,4,5].map(k => g(`--seq-${k}`)), neg: g("--div-neg"), mid: g("--div-mid"), pos: g("--div-pos") };
   }
@@ -494,7 +533,7 @@ tr.click:hover td { background: var(--accent-soft); }
     // ligações do esqueleto
     if (st.esq && st.sel < 0) {
       ctx.strokeStyle = css.edge; ctx.lineWidth = 0.6; ctx.beginPath();
-      for (const [i, j, , , , e] of D.arestas) {
+      for (const [i, j, , , , e] of arestas) {
         if (!e) continue;
         if (filtrando && !(ativo(i) && ativo(j))) continue;
         ctx.moveTo(sx(i), sy(i)); ctx.lineTo(sx(j), sy(j));
@@ -528,35 +567,66 @@ tr.click:hover td { background: var(--accent-soft); }
       ctx.beginPath(); ctx.arc(sx(i), sy(i), raio[i] * rk + 3, 0, 2 * Math.PI);
       ctx.lineWidth = 2; ctx.strokeStyle = css.ink; ctx.stroke();
     }
-    // rótulos de CID: os maiores ativos, mais conforme o zoom
-    ctx.font = `500 11px ${getComputedStyle(document.body).getPropertyValue("--mono") || "monospace"}`;
+    const fonte = getComputedStyle(document.body).fontFamily;
     ctx.textBaseline = "middle";
+    const ocupado = [];  // [x0, y0, x1, y1] dos rótulos já postos
+    const livre = (c) => !ocupado.some(b => c[0] < b[2] && c[2] > b[0] && c[1] < b[3] && c[3] > b[1]);
+    const fundo = (c, a) => { ctx.fillStyle = css.surface; ctx.globalAlpha = a; ctx.fillRect(c[0], c[1], c[2] - c[0], c[3] - c[1]); ctx.globalAlpha = 1; ctx.fillStyle = css.ink; };
+    // nomes das comunidades: do maior grupo ao menor, descendo ou subindo até achar lugar;
+    // de perto saem, e quem orienta são os nomes das doenças
+    const perto = st.k >= ZOOM_NOMES;
+    if (st.sel < 0 && st.cor === "com" && st.fcap === "" && !(perto && st.fcom === "")) {
+      const px = 12, alt = px + 3;
+      ctx.font = `600 ${px}px ${fonte}`; ctx.textAlign = "center";
+      for (const c of comunidades) {
+        if (st.fcom !== "" && c !== +st.fcom) continue;
+        const m = membros[c];
+        const xs = m.map(sx).sort((a, b) => a - b), ys = m.map(sy).sort((a, b) => a - b);
+        const lin = quebrar(estreito.matches ? String(c + 1) : nomeCom(c), 150);
+        const w = Math.max(...lin.map(l => ctx.measureText(l).width)) + 10, h = lin.length * alt + 6;
+        const xm = xs[xs.length >> 1], x = Math.max(w / 2, Math.min(W - w / 2, xm));
+        const y = ys[ys.length >> 1];
+        if (xm < 0 || xm > W || y < 0 || y > H) continue;
+        for (const dy of [0, 1, -1, 2, -2, 3, -3, 4, -4, 5, -5, 6, -6].map(v => v * 13)) {
+          const cx = [x - w / 2, y + dy - h / 2, x + w / 2, y + dy + h / 2];
+          if (cx[1] < 0 || cx[3] > H || !livre(cx)) continue;
+          ocupado.push(cx); fundo(cx, 0.88);
+          lin.forEach((l, k) => ctx.fillText(l, x, cx[1] + 3 + alt * (k + 0.5)));
+          break;
+        }
+      }
+      ctx.textAlign = "left";
+    }
+    // doenças: só o código de longe; código e nome de perto ou com uma doença selecionada
+    ctx.font = `500 11px ${perto || st.sel >= 0 ? fonte : css.mono}`;
     const limite = st.sel >= 0 ? 25 : Math.round(30 * st.k * st.k);
     const cand = [...Array(N).keys()].filter(i => (!filtrando || ativo(i)))
       .sort((a, b) => D.nos.c[b] - D.nos.c[a]).slice(0, limite);
-    if (st.sel >= 0 && !cand.includes(st.sel)) cand.unshift(st.sel);
-    const ocupado = [];
-    for (const i of cand) {
-      const x = sx(i) + raio[i] * rk + 3, y = sy(i), w = ctx.measureText(D.nos.id[i]).width;
+    if (st.sel >= 0) cand.unshift(st.sel);  // a escolhida primeiro, para nunca perder o lugar
+    for (const i of new Set(cand)) {
+      const x = sx(i) + raio[i] * rk + 3, y = sy(i);
       if (x < 0 || x > W || y < 0 || y > H) continue;
-      if (ocupado.some(b => x < b[0] + b[2] && x + w > b[0] && Math.abs(y - b[1]) < 12)) continue;
-      ocupado.push([x, y, w]);
-      ctx.fillStyle = css.surface; ctx.globalAlpha = 0.8; ctx.fillRect(x - 1, y - 7, w + 2, 14); ctx.globalAlpha = 1;
-      ctx.fillStyle = css.ink; ctx.fillText(D.nos.id[i], x, y);
-    }
-    // nomes das comunidades (sem seleção e colorindo por comunidade)
-    if (st.sel < 0 && st.cor === "com" && st.fcap === "") {
-      ctx.font = `600 12px ${getComputedStyle(document.body).fontFamily}`;
-      for (const c of comunidades) {
-        if (st.fcom !== "" && c !== +st.fcom) continue;
-        const m = [...Array(N).keys()].filter(i => D.nos.com[i] === c);
-        const xs = m.map(sx).sort((a, b) => a - b), ys = m.map(sy).sort((a, b) => a - b);
-        const x = xs[xs.length >> 1], y = ys[ys.length >> 1], rot = nomeCom(c), w = ctx.measureText(rot).width;
-        ctx.fillStyle = css.surface; ctx.globalAlpha = 0.88;
-        ctx.fillRect(x - w / 2 - 5, y - 10, w + 10, 20); ctx.globalAlpha = 1;
-        ctx.fillStyle = css.ink; ctx.textAlign = "center"; ctx.fillText(rot, x, y); ctx.textAlign = "left";
+      const cod = D.nos.id[i];
+      // sem lugar para o nome, tenta só o código
+      for (const r of perto || st.sel >= 0 ? [cod + " " + cortar(desc(i), estreito.matches ? 18 : 34), cod] : [cod]) {
+        const cx = [x - 1, y - 7, x + ctx.measureText(r).width + 1, y + 7];
+        if (!livre(cx)) continue;
+        ocupado.push(cx); fundo(cx, 0.8); ctx.fillText(r, x, y);
+        break;
       }
     }
+  }
+  const ZOOM_NOMES = 2;
+  const estreito = window.matchMedia("(max-width: 600px)");  // o mesmo corte do CSS
+  // O título da CID não é reescrito: passa do tamanho, é cortado com reticências.
+  const cortar = (s, n) => s.length <= n ? s : s.slice(0, n - 1).trimEnd() + "…";
+  function quebrar(s, larg) {
+    const lin = [""];
+    for (const p of s.split(" ")) {
+      const tenta = (lin.at(-1) + " " + p).trim();
+      if (lin.at(-1) && ctx.measureText(tenta).width > larg) lin.push(p); else lin[lin.length - 1] = tenta;
+    }
+    return lin;
   }
 
   // ---- interação no canvas --------------------------------------------------------
@@ -608,7 +678,7 @@ tr.click:hover td { background: var(--accent-soft); }
   const tip = $("tip");
   function mostrarTip(i, px, py) {
     const n = D.nos;
-    tip.innerHTML = `<b>${n.id[i]}</b> ${esc(desc(i))}<br>${t("tip", { n: fmt.format(n.c[i]), c: n.com[i] + 1 })}${n.cap[i] ? " · " + t("cap_abrev") + " " + n.cap[i] : ""}`;
+    tip.innerHTML = `<b>${n.id[i]}</b> ${esc(desc(i))}<br>${t("tip", { n: fmt.format(n.c[i]), c: esc(nomeCom(n.com[i])) })}${n.cap[i] ? " · " + t("cap_abrev") + " " + n.cap[i] : ""}`;
     tip.hidden = false;
     const tw = tip.offsetWidth, th = tip.offsetHeight;
     tip.style.left = Math.min(W - tw - 8, px + 14) + "px"; tip.style.top = Math.max(8, Math.min(H - th - 8, py + 14)) + "px";
@@ -640,10 +710,10 @@ tr.click:hover td { background: var(--accent-soft); }
       P.innerHTML = `<button type="button" class="clear" id="limpar">${t("voltar")}</button>
         <div><div class="big">${n.id[i]}</div><div class="desc">${esc(desc(i))}</div></div>
         <dl class="facts">
-          <dt>${t("f_com")}</dt><dd><span class="sw" style="display:inline-block;background:${cor};margin-right:6px"></span>${esc(nomeCom(c))}</dd>
+          <dt>${t("f_com")}</dt><dd><span class="sw" style="display:inline-block;background:${cor};margin-right:6px"></span>${esc(nomeCom(c))}${clinicoCom(c) ? `<div class="muted">${t("centrais", { x: esc(codigosCom(c)) })}</div>` : ""}</dd>
           <dt>${t("f_cap")}</dt><dd>${n.cap[i] ? esc(n.cap[i] + " · " + capitulo(n.cap[i])) : "—"}</dd>
           <dt>${t("f_pac")}</dt><dd>${fmt.format(n.c[i])} (${t("por_mil", { x: fmt2(n.prev[i], 2) })})</dd>
-          <dt>${t("f_lig")}</dt><dd>${fmt.format(n.grau[i])}</dd>
+          <dt>${t("f_lig")}</dt><dd>${fmt.format(viz[i].length)}${viz[i].length === n.grau[i] ? "" : ` <span class="muted">${t("h_lig_f", { m: fmt.format(n.grau[i]) })}</span>`}</dd>
           <dt>Betweenness</dt><dd>${fmt2(n.bet[i], 4)} · ${t("rank", { r: fmt.format(rankBet[i]), n: fmt.format(N) })}</dd>
           <dt>${t("f_part")}</dt><dd>${fmt2(n.part[i], 2)} <span class="muted">${t("h_part")}</span></dd>
           <dt>${t("f_desf")}</dt><dd>${n.desf[i] == null ? "—" : fmt2(n.desf[i], 2)} <span class="muted">${t("h_desf")}</span></dd>
@@ -663,6 +733,8 @@ tr.click:hover td { background: var(--accent-soft); }
   // ---- legenda ---------------------------------------------------------------
   function legenda() {
     const L = $("legenda");
+    for (const x of [L, $("legenda-fora")]) x.classList.toggle("com", st.cor === "com");
+    $("legenda-fora").innerHTML = comunidades.map(c => `<div class="row"><span class="sw" style="background:${c < 8 ? css.series[c] : css.outras}"></span>${esc(nomeCom(c))}</div>`).join("");
     if (st.cor === "com") {
       const linhas = comunidades.slice(0, 8).map(c => `<div class="row"><span class="sw" style="background:${css.series[c]}"></span>${esc(nomeCom(c))}</div>`);
       if (comunidades.length > 8) linhas.push(`<div class="row"><span class="sw" style="background:${css.outras}"></span>${t("outras")} (${comunidades.slice(8).map(c => c + 1).join(", ")})</div>`);
@@ -697,15 +769,92 @@ tr.click:hover td { background: var(--accent-soft); }
     const caps = [...new Set(D.nos.cap.filter(Boolean))].sort((a, b) => romano(a) - romano(b));
     $("fcap").innerHTML = `<option value="">${t("todos")}</option>` +
       caps.map(c => `<option value="${c}">${c} · ${esc(capitulo(c))}</option>`).join("");
-    $("lista-cid").innerHTML = D.nos.id.map((c, i) => `<option value="${c} — ${esc(desc(i))}"></option>`).join("");
+    fecharSug();
   }
-  $("busca").addEventListener("change", (e) => {
-    const q = e.target.value.trim(); if (!q) return;
-    const cod = q.split(/\s|—/)[0].toUpperCase();
-    let i = idx.has(cod) ? idx.get(cod) : -1;
-    if (i < 0) { const ql = q.toLowerCase(); i = D.nos.id.findIndex((_, k) => desc(k).toLowerCase().includes(ql)); }
-    if (i >= 0) { st.fcom = ""; st.fcap = ""; $("fcom").value = ""; $("fcap").value = ""; selecionar(i, true); }
+  $("semexp").onchange = (e) => {
+    st.semexp = e.target.checked; ligar(); cabecalho(); selecionar(st.sel);
+  };
+
+  // ---- busca: código ou partes do nome, sem acento, nos dois idiomas ----------------
+  const MAX_SUG = 12;
+  const limpo = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  // Nome popular que a CID escreve de outro jeito → trechos do título ou códigos (@). Só para achar:
+  // o que aparece na lista é sempre o título oficial.
+  const APELIDOS = {
+    "cancer": ["malign", "leuk", "leuc", "lymphoma", "linfoma"], "tumor": ["neopl"], "tumour": ["neopl"],
+    "depressao": ["depress"], "depression": ["depress"], "autismo": ["@F84"], "autism": ["@F84"],
+    "tdah": ["@F90"], "adhd": ["@F90"], "avc": ["@I60", "@I61", "@I63", "@I64"], "derrame cerebral": ["@I60", "@I61", "@I63", "@I64"],
+    "stroke": ["@I60", "@I61", "@I63", "@I64"], "heart attack": ["@I21"], "ataque cardiaco": ["@I21"],
+    "aids": ["@B20", "@B21", "@B22", "@B23", "@B24"], "dpoc": ["@J44"], "copd": ["@J44"],
+    "gripe": ["influenza"], "flu": ["influenza"], "pressao alta": ["@I10"], "high blood pressure": ["@I10"],
+    "colesterol": ["@E78"], "cholesterol": ["@E78"], "pedra no rim": ["@N20"], "kidney stone": ["@N20"],
+    "pedra na vesicula": ["@K80"], "gallstone": ["@K80"], "dor nas costas": ["@M54"], "back pain": ["@M54"],
+    "infeccao urinaria": ["@N39", "@N30"], "urinary tract infection": ["@N39", "@N30"],
+  };
+  let achados = [], foco = -1;
+  // Cada parte da busca vira uma lista de alternativas; a palavra digitada é sempre a primeira.
+  function partir(q) {
+    let resto = ` ${limpo(q).split(/[^a-z0-9]+/).filter(Boolean).join(" ")} `; const partes = [];
+    for (const [k, alt] of Object.entries(APELIDOS)) {
+      const inicio = resto.trim().length >= 4 && k.startsWith(resto.trim());  // ainda digitando
+      if (!inicio && !resto.includes(` ${k} `)) continue;
+      partes.push([inicio ? resto.trim() : k, ...alt]);
+      resto = inicio ? " " : resto.replace(` ${k} `, " ");
+    }
+    const soltas = resto.split(" ").filter(Boolean), uteis = soltas.filter(p => !/^(de|da|do|das|dos|e|no|na|of|the|and|in)$/.test(p));
+    return partes.concat((partes.length || uteis.length ? uteis : soltas).map(p => [p]));
+  }
+  function procurar(q) {
+    const partes = partir(q);
+    if (!partes.length) return [];
+    const r = [];
+    for (let i = 0; i < N; i++) {
+      const cod = D.nos.id[i];
+      const nomes = [desc(i), D.nos.desc[i], R?.cid?.[cod] || ""].map(limpo);
+      let nota = partes.length === 1 && cod.toLowerCase().startsWith(partes[0][0]) ? 0 : 9;
+      for (const n of nomes) {
+        const pal = n.split(/[^a-z0-9]+/);
+        const casa = (p, f) => p.some(a => a[0] === "@" ? a.slice(1) === cod : f(a));
+        if (!partes.every(p => casa(p, a => n.includes(a)))) continue;
+        nota = Math.min(nota, n.startsWith(partes[0][0]) ? 1 : partes.every(p => casa(p, a => a.split(" ").every(x => pal.some(w => w.startsWith(x))))) ? 2 : 3);
+      }
+      if (nota < 9) r.push([nota, -D.nos.c[i], i]);  // empate: a doença com mais pacientes
+    }
+    return r.sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
+  }
+  function fecharSug() { $("sug").hidden = true; achados = []; foco = -1; $("busca").setAttribute("aria-expanded", "false"); $("busca").removeAttribute("aria-activedescendant"); }
+  function listar() {
+    const q = $("busca").value.trim();
+    if (!q || !D) return fecharSug();
+    achados = procurar(q); foco = achados.length ? 0 : -1;
+    const resto = achados.length - MAX_SUG;
+    $("sug").innerHTML = achados.slice(0, MAX_SUG).map((i, k) => `<li role="option" id="sug-${k}" data-i="${i}" aria-selected="${k === 0}"><span class="cid">${D.nos.id[i]}</span><span>${esc(desc(i))}</span></li>`).join("")
+      + (achados.length ? resto > 0 ? `<li class="info" role="presentation">${t("sug_mais", { n: fmt.format(resto) })}</li>` : "" : `<li class="info" role="presentation">${t("sug_zero")}</li>`);
+    $("sug").hidden = false; $("sug").classList.remove("dir");
+    if ($("sug").getBoundingClientRect().right > document.documentElement.clientWidth - 8) $("sug").classList.add("dir");
+    $("busca").setAttribute("aria-expanded", "true"); focar(foco);
+  }
+  function focar(k) {
+    foco = k;
+    $("sug").querySelectorAll("[role=option]").forEach((li, j) => { li.setAttribute("aria-selected", j === k); if (j === k) li.scrollIntoView({ block: "nearest" }); });
+    if (k >= 0) $("busca").setAttribute("aria-activedescendant", "sug-" + k); else $("busca").removeAttribute("aria-activedescendant");
+  }
+  function escolher(i) {
+    st.fcom = ""; st.fcap = ""; $("fcom").value = ""; $("fcap").value = "";
+    fecharSug(); $("busca").value = D.nos.id[i]; selecionar(i, true);
+  }
+  $("busca").addEventListener("input", listar);
+  $("busca").addEventListener("focus", listar);
+  $("busca").addEventListener("blur", fecharSug);
+  $("busca").addEventListener("keydown", (e) => {
+    const n = Math.min(achados.length, MAX_SUG);
+    if (e.key === "Enter" && foco >= 0) { e.preventDefault(); escolher(achados[foco]); }
+    else if ((e.key === "ArrowDown" || e.key === "ArrowUp") && n) { e.preventDefault(); focar((foco + (e.key === "ArrowDown" ? 1 : n - 1)) % n); }
+    else if (e.key === "Escape" && !$("sug").hidden) { e.preventDefault(); e.stopPropagation(); fecharSug(); }
   });
+  // pointerdown chega antes do blur, que fecharia a lista
+  $("sug").addEventListener("pointerdown", (e) => { e.preventDefault(); });
+  $("sug").addEventListener("click", (e) => { const li = e.target.closest("[data-i]"); if (li) escolher(+li.dataset.i); });
   window.addEventListener("keydown", (e) => { if (e.key === "Escape" && st.sel >= 0) selecionar(-1); });
 
   // ---- tabelas ---------------------------------------------------------------
@@ -715,7 +864,7 @@ tr.click:hover td { background: var(--accent-soft); }
       const cor = c < 8 ? css.series[c] : css.outras;
       return `<tr class="click" data-c="${c}"><td class="num">${c + 1}</td>
         <td><span class="sw" style="display:inline-block;background:${cor}"></span></td>
-        <td><span class="cid">${esc(D.comunidades[String(c)])}</span><div class="muted">${m.slice(0, 5).map(i => esc(D.nos.id[i] + " " + desc(i))).join(" · ")}</div></td>
+        <td>${clinicoCom(c) ? `<b>${esc(clinicoCom(c))}</b> <span class="muted cid">${esc(codigosCom(c))}</span>` : `<span class="cid">${esc(codigosCom(c))}</span>`}<div class="muted">${m.slice(0, 5).map(i => esc(D.nos.id[i] + " " + desc(i))).join(" · ")}</div></td>
         <td class="num">${m.length}</td><td>${esc(capDom[c] + " · " + capitulo(capDom[c]))}</td></tr>`;
     });
     $("t-com").innerHTML = `<thead><tr><th>#</th><th></th><th>${t("th_nuc")}</th><th>${t("th_cid")}</th><th>${t("th_cap")}</th></tr></thead><tbody>${linhas.join("")}</tbody>`;
@@ -724,7 +873,7 @@ tr.click:hover td { background: var(--accent-soft); }
       stage.scrollIntoView({ behavior: "smooth", block: "center" });
     });
     $("t-pontes").innerHTML = `<thead><tr><th>${t("th_cod")}</th><th>${t("th_doe")}</th><th>Betw.</th><th>Partic.</th><th>Com.</th></tr></thead><tbody>${
-      porBet.slice(0, 20).map(i => `<tr class="click" data-i="${i}"><td class="cid">${D.nos.id[i]}</td><td>${esc(desc(i))}</td><td class="num">${fmt2(D.nos.bet[i], 3)}</td><td class="num">${fmt2(D.nos.part[i], 2)}</td><td class="num">${D.nos.com[i] + 1}</td></tr>`).join("")}</tbody>`;
+      porBet.slice(0, 20).map(i => `<tr class="click" data-i="${i}"><td class="cid">${D.nos.id[i]}</td><td>${esc(desc(i))}</td><td class="num">${fmt2(D.nos.bet[i], 3)}</td><td class="num">${fmt2(D.nos.part[i], 2)}</td><td class="num" title="${esc(nomeCom(D.nos.com[i]))}">${D.nos.com[i] + 1}</td></tr>`).join("")}</tbody>`;
     $("t-pontes").querySelectorAll("tr.click").forEach(tr => tr.onclick = () => { selecionar(+tr.dataset.i, true); stage.scrollIntoView({ behavior: "smooth", block: "center" }); });
   }
 
@@ -732,10 +881,12 @@ tr.click:hover td { background: var(--accent-soft); }
   function cabecalho() {
     const nome = nomeEstrato({ id: D.id_site ?? D.estrato, nome: D.estrato_nome || D.estrato });
     const rec = (L === "en" && R?.recorte_nome) || D.recorte_nome || "";
+    $("ctl-exp").hidden = !D.explicaveis;  // arquivo único: sem a lista ao lado
+    if (D.explicaveis) $("n-exp").textContent = t("n_exp", { n: fmt.format(D.explicaveis.length), m: fmt.format(D.arestas.length) });
     $("titulo").textContent = `${t("titulo")}${rec ? " · " + rec : ""} · ${nome}`;
     document.title = `${t("titulo")} · ${rec ? rec + " · " : ""}${nome}`;
     $("recorte-txt").textContent = (L === "en" && R?.recorte_txt) || D.recorte_txt || "";
-    $("nums").innerHTML = `<span><b>${fmt.format(D.n_pacientes || 0)}</b> ${t("n_pac")}</span><span><b>${fmt.format(N)}</b> ${t("n_cat")}</span><span><b>${fmt.format(D.arestas.length)}</b> ${t("n_ass")}</span><span><b>${fmt.format(D.arcos.length)}</b> ${t("n_traj")}</span><span><b>${comunidades.length}</b> ${t("n_com")}</span>`;
+    $("nums").innerHTML = `<span><b>${fmt.format(D.n_pacientes || 0)}</b> ${t("n_pac")}</span><span><b>${fmt.format(N)}</b> ${t("n_cat")}</span><span><b>${fmt.format(arestas.length)}</b> ${arestas.length === D.arestas.length ? t("n_ass") : t("n_ass_f", { m: fmt.format(D.arestas.length) })}</span><span><b>${fmt.format(D.arcos.length)}</b> ${t("n_traj")}</span><span><b>${comunidades.length}</b> ${t("n_com")}</span>`;
   }
 
   // ---- troca de estrato --------------------------------------------------------------
@@ -751,9 +902,12 @@ tr.click:hover td { background: var(--accent-soft); }
     marcar(e.id);
     try { history.replaceState(null, "", "#" + e.id); } catch (_) { /* moldura sem history */ }
     $("painel").innerHTML = `<p class="hint">${t("carregando")}</p>`;
-    const r = await fetch(`dados/${e.arquivo}`);
-    if (!r.ok) throw new Error(`HTTP ${r.status} · dados/${e.arquivo}`);
-    const dados = await r.json(); dados.id_site = e.id;
+    const [dados, explicaveis] = await Promise.all([e.arquivo, `explicaveis/${e.arquivo}`].map(async (a) => {
+      const r = await fetch(`dados/${a}`);
+      if (!r.ok) throw new Error(`HTTP ${r.status} · dados/${a}`);
+      return r.json();
+    }));
+    Object.assign(dados, { id_site: e.id, explicaveis });
     usar(dados);
     $("baixar-nos").href = `tables/${e.id}_diseases.csv`;
     $("baixar-arestas").href = `tables/${e.id}_links.csv`;
